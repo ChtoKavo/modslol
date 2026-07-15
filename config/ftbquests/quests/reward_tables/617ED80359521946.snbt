@@ -1,0 +1,15 @@
+{
+	id: "617ED80359521946"
+	loot_size: 1
+	order_index: 93
+	rewards: [
+		{
+			command: "/fill ~ ~ ~ ~ ~ ~ born_in_chaos_v1:hound_trap replace air"
+			id: "4C820AEE5E3A23CA"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "61FEE32BBBED3708", item: { count: 1, id: "born_in_chaos_v1:elixir_of_vampirism" } }
+	]
+}

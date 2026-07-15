@@ -1,0 +1,22 @@
+{
+	id: "2DA030EB3C5EF70E"
+	loot_size: 1
+	order_index: 49
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "0794EFB0A7EB5F57"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "6439027374796AA7", item: { components: { "minecraft:stored_enchantments": { levels: { "apothic_enchanting:knowledge_of_the_ages": 2 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{
+			command: "/summon born_in_chaos_v1:krampus"
+			id: "54BB375AFE7C7208"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	hide_tooltip: true
+	id: "6989E3A786B6488D"
+	loot_size: 1
+	order_index: 22
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "421677204F6C3A9E"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "7D135184FD01CEAC"
+			item: {
+				count: 1
+				id: "mynethersdelight:roast_stuffed_hoglin"
+			}
+			weight: 25.0f
+		}
+		{
+			command: "/summon mowziesmobs:umvuthana_raptor"
+			id: "26D60D9DAC2241E0"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

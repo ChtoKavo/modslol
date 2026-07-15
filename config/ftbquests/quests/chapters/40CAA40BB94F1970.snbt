@@ -1,0 +1,471 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "40CAA40BB94F1970"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "relics:textures/abilities/hunter_belt/slots.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "40CAA40BB94F1970"
+	images: [
+		{
+			height: 1.0d
+			image: "irons_jewelry:item/base/skull_ring"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			image: "irons_jewelry:item/base/aggressive_ring"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			height: 1.0d
+			image: "irons_jewelry:item/base/band_stoneplate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			image: "irons_jewelry:item/base/band_barbed"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			image: "irons_jewelry:item/base/cool_gem"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "irons_jewelry:item/base/band_stalwart"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			image: "irons_jewelry:item/base/gem_band"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "irons_jewelry:item/base/band_tearstone"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: 0.0d
+		}
+	]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "629BFAB3C2DE11FE"
+			min_width: 400
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "01579A838FD259F6"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "61A84F61875529D6"
+				item: { count: 1, id: "irons_jewelry:jewelcrafting_station" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["629BFAB3C2DE11FE"]
+			id: "4F414D2EFB05B432"
+			tasks: [{
+				id: "734449435CF3B34F"
+				item: { components: { "irons_jewelry:jewelry_data": { parts: { "irons_jewelry:chain_simple": "irons_jewelry:copper" }, pattern: "irons_jewelry:simple_chain" }, "minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.simple_chain.item\",\"with\":[{\"translate\":\"material.irons_jewelry.copper\"}]}" }, count: 1, id: "irons_jewelry:necklace" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["629BFAB3C2DE11FE"]
+			id: "3F96AB217D1DDC75"
+			tasks: [{
+				id: "0E1A452F62694954"
+				item: { components: { "irons_jewelry:jewelry_data": { parts: { "irons_jewelry:band_simple": "irons_jewelry:copper" }, pattern: "irons_jewelry:simple_band" }, "minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.simple_band.item\",\"with\":[{\"translate\":\"material.irons_jewelry.copper\"}]}" }, count: 1, id: "irons_jewelry:ring" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F96AB217D1DDC75"]
+			id: "6446CFFCC6F360D8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "41184D429275F20E"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1C20B1F8A664581B"
+				item: { components: { "irons_jewelry:stored_pattern": "irons_jewelry:stalwart_ring" }, count: 1, id: "irons_jewelry:recipe" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3F96AB217D1DDC75"]
+			id: "1465430ADFFC6B8D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4F1C2ACA36685845"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "75479953F9C85B75"
+				item: { components: { "irons_jewelry:stored_pattern": "irons_jewelry:sharpshooter_loop" }, count: 1, id: "irons_jewelry:recipe" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3F96AB217D1DDC75"]
+			id: "68E158E6EA0ACB1B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "64673F8C9376ECC2"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4425911F8EA527A7"
+				item: { components: { "irons_jewelry:stored_pattern": "irons_jewelry:improved_gemset_ring" }, count: 1, id: "irons_jewelry:recipe" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3F96AB217D1DDC75"]
+			id: "01664599A6B29CFD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3BCD77952ACF29BA"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0DF07929A54D6801"
+				item: { components: { "irons_jewelry:stored_pattern": "irons_jewelry:amulet_of_protection" }, count: 1, id: "irons_jewelry:recipe" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3F96AB217D1DDC75"]
+			id: "7C21366247B7CF3E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0AC785BDBC3BC5B5"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "276B737B25922DF3"
+				item: { components: { "irons_jewelry:stored_pattern": "irons_jewelry:tearstone_ring" }, count: 1, id: "irons_jewelry:recipe" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3F96AB217D1DDC75"]
+			id: "14FF8EE57EB62367"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5253959B0D1162E1"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7F77BAC63C85E53C"
+				item: { components: { "irons_jewelry:stored_pattern": "irons_jewelry:superior_gemset_ring" }, count: 1, id: "irons_jewelry:recipe" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3F96AB217D1DDC75"]
+			id: "2C520ADDDC570E9F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0B77A1E5E7053A05"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1F66FE6509CFF947"
+				item: { components: { "irons_jewelry:stored_pattern": "irons_jewelry:piglin_signet_ring" }, count: 1, id: "irons_jewelry:recipe" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -7.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3F96AB217D1DDC75"]
+			id: "3C1113195013A6E9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "15B265052CC0B27B"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6850DC9699242EFA"
+				item: { components: { "irons_jewelry:stored_pattern": "irons_jewelry:barbed_band" }, count: 1, id: "irons_jewelry:recipe" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3F96AB217D1DDC75"]
+			id: "14027C4521563CFD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "287AE1C325522512"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "751BFF7C10920EAE"
+				item: { components: { "irons_jewelry:stored_pattern": "irons_spellbooks:rune_inscribed_ring" }, count: 1, id: "irons_jewelry:recipe" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4F414D2EFB05B432"]
+			id: "7F0C5EDE1D98A8AB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4AB481648C210D77"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "173E222A1B66C004"
+				item: { count: 1, id: "irons_jewelry:ruby" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4F414D2EFB05B432"]
+			id: "2483C0F6FC3D8DCB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6356723BB364689A"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "61D04D3922165B65"
+				item: { count: 1, id: "irons_jewelry:sapphire" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4F414D2EFB05B432"]
+			id: "37151BDF48ECD6E9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "557B811DE48D75D5"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7F7199732F8FEDE9"
+				item: { count: 1, id: "irons_jewelry:topaz" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4F414D2EFB05B432"]
+			id: "38B5531E6F026113"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "79665B63E4FB18EB"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "45E852E4BF48E852"
+				item: { count: 1, id: "irons_jewelry:moonstone" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F414D2EFB05B432"]
+			id: "4C10E26CD1E71D37"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E7640CCFEC2BD60"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5FAA65B642C98586"
+				item: { count: 1, id: "irons_jewelry:peridot" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4F414D2EFB05B432"]
+			id: "2F0C0E93089B3850"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "352AAD56F716A16D"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "11341E134C6200F4"
+				item: { count: 1, id: "irons_jewelry:onyx" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4F414D2EFB05B432"]
+			id: "21AD0DAE65CAA268"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5323EEC07882BD47"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "05033A489C823E09"
+				item: { count: 1, id: "irons_jewelry:garnet" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3F96AB217D1DDC75"]
+			id: "2A30E37614135A41"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "492A716A4F2504DA"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "202E6E019FD1024E"
+				item: { components: { "irons_jewelry:stored_pattern": "irons_jewelry:haggler_ring" }, count: 1, id: "irons_jewelry:recipe" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3F96AB217D1DDC75"]
+			id: "3FA3F9BF43DC42A1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1287E7491DF64886"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "01D23954A9734B80"
+				item: { components: { "irons_jewelry:stored_pattern": "irons_jewelry:bane_ring" }, count: 1, id: "irons_jewelry:recipe" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3F96AB217D1DDC75"]
+			id: "65A718D745A30E1F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3D88948D38EE9E03"
+				table_id: 6572916814824322596L
+				type: "random"
+			}]
+			tasks: [{
+				id: "18FE29CA30CCBE3B"
+				item: { components: { "irons_jewelry:stored_pattern": "irons_jewelry:rhinestone_amulet" }, count: 1, id: "irons_jewelry:recipe" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["629BFAB3C2DE11FE"]
+			id: "0F8E187D0ADEFD40"
+			tasks: [{
+				id: "0BA430A52A2EF8AA"
+				item: { count: 1, id: "irons_jewelry:jewelcrafting_guide" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.5d
+		}
+	]
+}

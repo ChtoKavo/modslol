@@ -1,0 +1,119 @@
+# Default base value for any item, that doesn't have any valuable tags.
+defaultBaseItemValue: 0.33
+# Difficulty threshold for spawning locks. Locks with difficulty below this value will not spawn.
+difficultyThreshold: 0.1
+# Disables rendering of locks for players.
+disableLockRendering: false
+# Multiplies every difficulty by this value before clamping, simple as that.
+globalDifficultyMultiplier: 1.0
+# Linearly maps calculated item values within this range to a 0% – 100% difficulty scale.
+itemValueRange:
+    max: 224.0
+    min: 0.0
+# Multiplies the difficulty for the loot table by the value provided below (before clamping).
+lootTableMultiplier:
+    minecraft:chests/example: 1.5
+    minecraft:chests/ancient_city: 1.75
+    minecraft:chests/simple_dungeon: 2.5
+    irons_spellbooks:chests/catacombs/crypt_loot: 1.5
+    irons_spellbooks:chests/catacombs/coffin_loot: 1.5
+    irons_spellbooks:chests/generic_magic_treasure: 1.5
+    minecraft:chests/end_city_treasure: 1.25
+    irons_spellbooks:chests/citadel/citadel_bookshelf: 2.5
+    minecraft:chests/bastion_other: 1.5
+    bosses_of_mass_destruction:chests/obsidilith: 0.001
+    bosses_of_mass_destruction:chests/gauntlet: 0.001
+    artifacts:chests/campsite_barrel/cobblestone: 0.5
+    artifacts:chests/campsite_barrel/cobwebs: 0.5
+    artifacts:chests/campsite_barrel/tnt: 0.5
+    artifacts:chests/campsite_barrel/rails: 0.5
+    artifacts:chests/campsite_barrel/ores: 2.0
+    artifacts:chests/campsite_barrel/minecarts: 0.5
+    artifacts:chests/campsite_barrel/ingots: 1.5
+    artifacts:chests/campsite_barrel/gems: 1.5
+    artifacts:chests/campsite_chest: 1.0
+    artifacts:chests/campsite_barrel: 0.75
+    iceandfire:chest/fire_dragon_male_cave: 1.25
+    iceandfire:chest/ice_dragon_male_cave: 1.25
+    iceandfire:chest/lightning_dragon_male_cave: 1.25
+    relicsofrain:ancient_remnants: 0.001
+    relicsofrain:spaceship_ruins: 0.001
+    iceandfire:chest/fire_dragon_roost: 0.001
+    iceandfire:chest/ice_dragon_roost: 0.001
+    iceandfire:chest/lightning_dragon_roost: 0.001
+    irons_spellbooks:chests/wheat: 0.001
+    minecraft:chests/village/village_fisher: 0.5
+    minecraft:chests/village/village_butcher: 0.5
+    minecraft:chests/village/village_desert_house: 0.5
+    minecraft:chests/village/village_fletcher: 0.5
+    minecraft:chests/village/village_jungle_house: 0.5
+    minecraft:chests/village/village_mason: 0.5
+    minecraft:chests/village/village_plains_house: 0.5
+    minecraft:chests/village/village_savanna_house: 0.5
+    minecraft:chests/village/village_shepherd: 0.5
+    minecraft:chests/village/village_swamp_house: 0.5
+    minecraft:chests/village/village_snowy_house: 0.5
+    minecraft:chests/village/village_taiga_house: 0.5
+    minecraft:chests/village/village_tannery: 0.25
+    ctov:chests/village/village_swamp_house: 0.5
+    ctov:chests/village/village_mushroom_house: 0.5
+    ctov:chests/village/village_mountain_house: 0.5
+    ctov:chests/village/village_library: 1.0
+    ctov:chests/village/village_jungle_house: 0.5
+    ctov:chests/village/village_farm: 0.25
+    ctov:chests/village/village_dark_forest_house: 0.5
+    ctov:chests/village/village_beach_house: 0.5
+    ctov:chests/village/village_bakery: 0.5
+    ctov:chests/village/village_badlands_house: 0.5
+    irons_spellbooks:chests/priest_house: 1.5
+# Minigame type by dimension.
+minigameType:
+    minecraft:overworld: clavis:gear
+    minecraft:the_end: clavis:mirror
+# Additional value multipliers. Added on top of item value
+modifiers:
+    # Added to the total multiplier if the item is equippable in curios or trinkets.
+    isCuriosOrTrinkets: 50.0
+    # Added to the total multiplier if the item's max stack size is less than 16.
+    lowStackSize: 1.25
+    # Added to the total multiplier per an enchantment level.
+    perEnchantmentLevel: 1.0
+    # Added to the total multiplier if the item is of one of specified rarities.
+    rarity:
+        RARE: 2.0
+        UNCOMMON: 1.5
+        EPIC: 2.5
+# Penalty for losing HP.
+qualityPenaltyPerHit: 0.2
+# Starting quality of a minigame.
+startingQuality: # 0.0 - 10.0
+    1.8
+# Determines whether losing the minigame unlocks the lock.
+unlocksAfterLosing: true
+# Clamps the difficulty to this value.
+upperDifficultyClamp: 1.5
+# A collection of valuable items and tags and its values. If an item isn't in the list and doesn't have any of these tags, it will use the base item value above. Item IDs are prioritized over tags.
+valuableItems:
+    minecraft:enchanted_book: 10.0
+    minecraft:wheat: 0.25
+    irons_jewelry:recipe: 12.0
+    irons_spellbooks:legendary_ink: 16.0
+    irons_spellbooks:epic_ink: 12.0
+    irons_spellbooks:rare_ink: 8.0
+    irons_spellbooks:uncommon_ink: 4.0
+    irons_spellbooks:blank_rune: 8.0
+    irons_spellbooks:ancient_knowledge_fragment: 8.0
+    irons_spellbooks:scroll: 8.0
+    '#simplyswords:lootable_uniques': 50.0
+    '#c:ingots': 4.0
+    '#c:gems': 8.0
+    '#c:storage_blocks': 16.0
+    '#c:ores': 4.0
+    '#c:raw_materials': 4.0
+    '#c:rods': 6.0
+    '#c:alloys': 6.0
+    '#c:circuits': 8.0
+    '#c:dusts': 1.0
+    '#c:foods/golden': 16.0
+    '#c:tools': 4.0
+    '#c:armors': 8.0

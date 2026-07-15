@@ -1,0 +1,33 @@
+{
+	hide_tooltip: true
+	id: "0D27E163BBDA0C5B"
+	loot_size: 1
+	order_index: 17
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "3615F91B5E0EE00F"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			count: 8
+			id: "75B508B953FF4DAA"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:coffee_candy"
+			}
+			weight: 25.0f
+		}
+		{
+			command: "/effect give @s irons_spellbooks:antigravity 1 1"
+			id: "21CD07FC271E57A9"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

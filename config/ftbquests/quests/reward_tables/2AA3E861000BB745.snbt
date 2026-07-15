@@ -1,0 +1,33 @@
+{
+	hide_tooltip: true
+	id: "2AA3E861000BB745"
+	loot_size: 1
+	order_index: 24
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "7106CCE42032338B"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "369A6BB29FB98453"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:dark_atrium"
+			}
+			weight: 25.0f
+		}
+		{
+			auto: "invisible"
+			command: "/summon mowziesmobs:sunstrike"
+			id: "5F6509D3DAC9A658"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

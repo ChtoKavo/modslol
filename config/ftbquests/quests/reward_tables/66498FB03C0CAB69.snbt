@@ -1,0 +1,215 @@
+{
+	id: "66498FB03C0CAB69"
+	loot_size: 1
+	order_index: 12
+	rewards: [
+		{
+			count: 2
+			id: "09E3484B358A3740"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			weight: 70.0f
+		}
+		{
+			id: "24DE99DB9BDE8368"
+			item: {
+				count: 1
+				id: "create:blaze_cake"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 2
+			id: "1D35F4A9DCE47F1B"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 5
+			id: "1B7D6A0B0559D258"
+			item: {
+				count: 1
+				id: "create:experience_nugget"
+			}
+			weight: 100.0f
+		}
+		{
+			id: "1F08E740112D65A5"
+			item: {
+				count: 1
+				id: "create:handheld_worldshaper"
+			}
+			weight: 0.001f
+		}
+		{
+			id: "20EC2F21A5D45B26"
+			item: {
+				count: 1
+				id: "create:creative_motor"
+			}
+			weight: 0.010000001f
+		}
+		{
+			id: "18B307FB145C769E"
+			item: {
+				count: 1
+				id: "create:creative_fluid_tank"
+			}
+			weight: 0.1f
+		}
+		{
+			id: "4F67C508D3A7329F"
+			item: {
+				count: 1
+				id: "create:creative_blaze_cake"
+			}
+			weight: 0.3f
+		}
+		{
+			id: "73A7AF6042075FE6"
+			item: {
+				count: 1
+				id: "create:honeyed_apple"
+			}
+			weight: 80.0f
+		}
+		{
+			id: "696517B316DD5CD2"
+			item: {
+				count: 1
+				id: "create:chocolate_glazed_berries"
+			}
+			weight: 85.0f
+		}
+		{
+			id: "794C84A0BB051D35"
+			item: {
+				count: 1
+				id: "create:sweet_roll"
+			}
+			weight: 90.0f
+		}
+		{
+			count: 2
+			id: "25CBAB76AEC7885B"
+			item: {
+				count: 1
+				id: "minecraft:copper_ingot"
+			}
+			weight: 75.0f
+		}
+		{
+			id: "5D3CE9EF09CE4327"
+			item: {
+				components: {
+					"create:symmetry_wand": {
+						enable: 1b
+						orientation_index: 0
+						position: [
+							0.0d
+							0.0d
+							0.0d
+						]
+						type: "empty"
+					}
+					"create:symmetry_wand_enable": 0b
+				}
+				count: 1
+				id: "create:wand_of_symmetry"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "2BD91D51A60D51BD"
+			item: {
+				count: 1
+				id: "create:bar_of_chocolate"
+			}
+			weight: 95.0f
+		}
+		{
+			id: "452E8AEF253E454A"
+			item: {
+				count: 1
+				id: "create:mechanical_crafter"
+			}
+			weight: 30.0f
+		}
+		{
+			count: 2
+			id: "4AC814320D0ADA5C"
+			item: {
+				count: 1
+				id: "create:zinc_ingot"
+			}
+			weight: 65.0f
+		}
+		{
+			id: "0C609600204A5402"
+			item: {
+				count: 1
+				id: "create:potato_cannon"
+			}
+			weight: 15.0f
+		}
+		{
+			count: 5
+			id: "37621DF873982638"
+			item: {
+				count: 1
+				id: "minecraft:potato"
+			}
+			weight: 60.0f
+		}
+		{
+			id: "775C999D9742041A"
+			item: {
+				count: 1
+				id: "create:creative_crate"
+			}
+			weight: 0.2f
+		}
+		{
+			id: "564C3F05D0C060E4"
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			weight: 55.0f
+		}
+		{
+			count: 2
+			id: "3D1D2B196D73D1DF"
+			item: {
+				count: 1
+				id: "create:experience_block"
+			}
+			weight: 40.0f
+		}
+		{
+			count: 2
+			id: "4A36EEA281B921FB"
+			item: {
+				count: 1
+				id: "create_ironworks:steel_ingot"
+			}
+			weight: 25.0f
+		}
+		{
+			id: "6312592928FD8C02"
+			item: {
+				components: {
+					"tiered:tiered_modifier": "tiered:standard_tools/epic"
+				}
+				count: 1
+				id: "create_ironworks:steel_paxel"
+			}
+			weight: 5.0f
+		}
+	]
+}

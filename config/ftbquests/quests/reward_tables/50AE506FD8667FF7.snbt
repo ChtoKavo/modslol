@@ -1,0 +1,15 @@
+{
+	id: "50AE506FD8667FF7"
+	loot_size: 1
+	order_index: 122
+	rewards: [
+		{ id: "24B36CCB946BA024", item: { components: { "minecraft:damage": 3269, "minecraft:enchantments": { levels: { "apothic_enchanting:life_mending": 3, "enigmaticlegacyplus:nemesis_curse": 1, "minecraft:vanishing_curse": 1, "mynethersdelight:poaching": 1 } }, "minecraft:repair_cost": 19, "simplyswords:gem_power": { has_nether_power: 0b, has_runic_power: 0b, nether_power: "simplyswords:empty_power", runic_power: "simplyswords:empty_power" }, "tiered:tiered_modifier": "tiered:melee_weapons/broken" }, count: 1, id: "simplyswords:emberblade" } }
+		{
+			command: "/effect give Symraaak cataclysm:ghost_form 900 0"
+			id: "3F20811BDCA0397F"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

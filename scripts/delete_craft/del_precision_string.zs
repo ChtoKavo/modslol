@@ -1,0 +1,1 @@
+craftingTable.remove(<item:launchers_and_arrows:precision_string>);

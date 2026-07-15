@@ -1,0 +1,17 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"hybrid-aquatic:black_pearl"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tiered:weaponsmiths_hammer"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"archers_expansion:war_archer_feet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"archers_expansion:netherite_war_archer_feet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"archers:netherite_shortbow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"archers:ranger_armor_chest"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_spellbooks:fireward_ring"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tide:luminescent_jellyfish"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tide:elytrout"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tide:voidseeker"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tide:shooting_starfish"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tide:inferno_guppy"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"archers_expansion:war_archer_chest"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"archers_expansion:netherite_war_archer_chest"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

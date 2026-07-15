@@ -1,0 +1,33 @@
+{
+	hide_tooltip: true
+	id: "70193FE3C6FFBA7A"
+	loot_size: 1
+	order_index: 37
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "783B5F40BDE8D708"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			count: 3
+			id: "51F7F7B74FD95971"
+			item: {
+				count: 1
+				id: "skyarena:desert_key"
+			}
+			weight: 25.0f
+		}
+		{
+			command: "/fill ~2 ~2 ~2 ~-2 ~-2 ~-2 cobweb replace air"
+			id: "1E0DD476A47B55C1"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

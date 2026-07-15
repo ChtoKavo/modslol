@@ -1,0 +1,22 @@
+{
+	id: "765FD1E2681809A2"
+	loot_size: 1
+	order_index: 99
+	rewards: [
+		{
+			count: 3
+			id: "0AF8265202DAF822"
+			item: {
+				count: 1
+				id: "skyarena:ice_key"
+			}
+		}
+		{
+			command: "/effect give @s born_in_chaos_v1:cursed_mark 3"
+			id: "3379C660C3B8FFD1"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

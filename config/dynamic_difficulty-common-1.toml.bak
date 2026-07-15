@@ -1,0 +1,111 @@
+[base_leveling]
+	#Base level for all entities
+	starting_level = 1
+	#Maximum level cap (0 for unlimited)
+	maximum_level = 0
+	#Random bonus levels added to entities (0-value)
+	random_level_bonus = 0
+	#Additional experience multiplier per level
+	experience_bonus_per_level = 0.1
+
+[environmental_leveling]
+	#How many levels to add per block from world spawn
+	levels_per_block_from_spawn = 0.0
+	#How many levels to add per block below sea level (default sea level is Y=64, can be overridden per dimension)
+	levels_per_depth = 0.0
+	#How many levels to add per in-game day passed
+	levels_per_day = 0.0
+	#Exponential level scaling with distance from spawn
+	distance_power_scaling = 0.0
+	#Exponential level scaling with depth
+	depth_power_scaling = 0.0
+	#How many levels to add per block above sea level (default sea level is Y=64, can be overridden per dimension)
+	levels_per_height = 0.0
+
+[player_based_bonus_scaling]
+	#Radius to search for players when calculating level bonuses
+	player_search_radius = 128.0
+	#Multiplier for player level bonuses applied to mobs
+	#This scales the bonus that nearby players add to mob levels
+	#1.0 = normal scaling, 0.5 = half effect, 2.0 = double effect
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	player_level_multiplier = 1.0
+	#Whether to factor in player levels when calculating mob levels
+	enable_player_based_leveling = true
+	#How to aggregate multiple player level providers for display purposes
+	#This only affects what level is shown above the player's head.
+	#Mob scaling uses each provider's calculateBonusLevels() method instead.
+	#HIGHEST_PRIORITY: Use the provider with the highest priority (defined by the provider itself)
+	#MAX: Use the maximum level from all providers
+	#SUM: Add all provider levels together
+	#AVERAGE: Average all provider levels
+	#FIRST: Use only the first registered provider
+	#Allowed Values: HIGHEST_PRIORITY, MAX, SUM, AVERAGE, FIRST
+	player_level_display_strategy = "HIGHEST_PRIORITY"
+	#How often (in ticks) to update player levels as a fallback (20 ticks = 1 second)
+	#Providers can trigger immediate updates via events, this is just a safety net
+	#Set to 0 to disable periodic updates (only event-driven updates will occur)
+	# Default: 600
+	# Range: 0 ~ 1200
+	player_level_update_interval = 600
+
+[puffish_skills_integration]
+	#List of Puffish Skills tree IDs that should be excluded from player level calculations
+	#Trees in this list will not contribute their points to player-based mob level scaling
+	#Example: ["puffish_skills:mining", "puffish_skills:combat"]
+	#Leave empty to include all trees in mob scaling
+	puffish_skills_tree_blacklist = []
+
+[entity_filtering]
+	#Whether passive mobs (animals) should be prevented from leveling
+	disable_passive_mob_leveling = true
+	#Entities that cannot level up
+	#Example: ["minecraft:zombie", "minecraft:skeleton"]
+	blacklisted_entities = []
+	#If not empty, only these entities can level up
+	whitelisted_entities = ["minecraft:blaze", "minecraft:bogged", "minecraft:breeze", "minecraft:creaking", "minecraft:creeper", "minecraft:drowned", "minecraft:elder_guardian", "minecraft:ender_dragon", "minecraft:endermite", "minecraft:evoker", "minecraft:ghast", "minecraft:guardian", "minecraft:hoglin", "minecraft:husk", "minecraft:magma_cube", "minecraft:phantom", "minecraft:piglin_brute", "minecraft:pillager", "minecraft:ravager", "minecraft:shulker", "minecraft:silverfish", "minecraft:skeleton", "minecraft:slime", "minecraft:stray", "minecraft:vex", "minecraft:vindicator", "minecraft:warden", "minecraft:witch", "minecraft:wither", "minecraft:wither_skeleton", "minecraft:zoglin", "minecraft:zombie", "minecraft:zombie_villager", "minecraft:zombified_piglin", "mutantmonsters:mutant_zombie", "mutantmonsters:mutant_skeleton", "mutantmonsters:mutant_creeper", "mutantmonsters:mutant_enderman", "irons_spellbooks:summoned_claymore", "irons_spellbooks:summoned_rapier", "irons_spellbooks:summoned_sword", "irons_spellbooks:summoned_polar_bear", "irons_spellbooks:summoned_vex", "irons_spellbooks:summoned_skeleton", "irons_spellbooks:summoned_zombie", "ess_requiem:hopping_skull", "ess_requiem:skull_mass", "born_in_chaos_v1:decrepit_skeleton", "born_in_chaos_v1:skeleton_demoman", "born_in_chaos_v1:baby_skeleton", "born_in_chaos_v1:bone_imp", "born_in_chaos_v1:siamese_skeletons", "born_in_chaos_v1:skeleton_thrasher", "born_in_chaos_v1:bonescaller", "born_in_chaos_v1:supreme_bonescaller", "born_in_chaos_v1:spirit_guide", "born_in_chaos_v1:lifestealer_true_form", "born_in_chaos_v1:decaying_zombie", "born_in_chaos_v1:barrel_zombie", "born_in_chaos_v1:door_knight", "born_in_chaos_v1:zombie_clown", "born_in_chaos_v1:zombie_fisherman", "born_in_chaos_v1:zombie_lumberjack", "born_in_chaos_v1:zombie_bruiser", "born_in_chaos_v1:fallen_chaos_knight", "born_in_chaos_v1:maggot", "born_in_chaos_v1:corpse_fly", "born_in_chaos_v1:bloody_gadfly", "born_in_chaos_v1:swarmer", "born_in_chaos_v1:diamond_termite", "born_in_chaos_v1:firelight", "born_in_chaos_v1:baby_spider", "born_in_chaos_v1:mother_spider", "born_in_chaos_v1:dread_hound", "born_in_chaos_v1:dire_hound_leader", "born_in_chaos_v1:thornshell_crab", "born_in_chaos_v1:corpse_fish", "born_in_chaos_v1:glutton_fish", "born_in_chaos_v1:restless_spirit", "born_in_chaos_v1:scarlet_persecutor", "born_in_chaos_v1:phantom_creeper", "born_in_chaos_v1:dark_vortex", "born_in_chaos_v1:spiritof_chaos", "born_in_chaos_v1:nightmare_stalker", "born_in_chaos_v1:missioner", "born_in_chaos_v1:seared_spirit", "born_in_chaos_v1:krampus_henchman", "born_in_chaos_v1:krampus", "born_in_chaos_v1:mr_pumpkin", "born_in_chaos_v1:sir_pumpkinhead", "born_in_chaos_v1:senor_pumpkin", "born_in_chaos_v1:lord_pumpkinhead", "cataclysm:symbiocto", "cataclysm:drowned_host", "cataclysm:urchinkin", "cataclysm:cindaria", "cataclysm:hippocamtus", "cataclysm:draugr", "cataclysm:royal_draugr", "cataclysm:elite_draugr", "cataclysm:koboleton", "cataclysm:wadjet", "cataclysm:kobolediator", "cataclysm:amethyst_crab", "cataclysm:deepling", "cataclysm:deepling_angler", "cataclysm:deepling_priest", "cataclysm:deepling_warlock", "cataclysm:deepling_brute", "cataclysm:coral_golem", "cataclysm:coralssus", "cataclysm:the_watcher", "cataclysm:endermaptera", "block_factorys_bosses:soul_knight_wither_skeleton", "block_factorys_bosses:soul_skeleton", "cataclysm:coralssus", "cataclysm:the_watcher", "cataclysm:endermaptera", "block_factorys_bosses:soul_knight_wither_skeleton", "block_factorys_bosses:soul_skeleton", "iceandfire:cyclops", "iceandfire:troll", "friendsandfoes:wildfire", "friendsandfoes:illusioner", "friendsandfoes:iceologer", "endermanoverhaul:badlands_enderman", "endermanoverhaul:cave_enderman", "endermanoverhaul:crimson_forest_enderman", "endermanoverhaul:dark_oak_enderman", "endermanoverhaul:desert_enderman", "endermanoverhaul:end_enderman", "endermanoverhaul:end_islands_enderman", "endermanoverhaul:ice_spikes_enderman", "endermanoverhaul:mushroom_fields_enderman", "endermanoverhaul:nether_wastes_enderman", "endermanoverhaul:spirit", "endermanoverhaul:coral_enderman", "endermanoverhaul:savanna_enderman", "endermanoverhaul:snowy_enderman", "endermanoverhaul:soulsand_valley_enderman", "endermanoverhaul:swamp_enderman", "endermanoverhaul:warped_forest_enderman", "endermanoverhaul:windswept_hills_enderman", "endermanoverhaul:scarab", "takesapillage:archer", "takesapillage:skirmisher", "takesapillage:legioner", "mowziesmobs:foliaath", "mowziesmobs:umvuthana", "mowziesmobs:umvuthana_crane", "mowziesmobs:frostmaw", "mowziesmobs:naga", "mowziesmobs:bluff", "irons_spellbooks:citadel_keeper", "irons_spellbooks:archevoker", "irons_spellbooks:necromancer", "irons_spellbooks:cryomancer", "irons_spellbooks:pyromancer", "irons_spellbooks:priest", "irons_spellbooks:apothecarist", "irons_spellbooks:ice_spider", "fdbosses:ice_malkuth_warrior", "fdbosses:fire_malkuth_warrior"]
+
+[attribute_bonuses]
+	#List of [attribute_id, bonus_per_level, operation] triplets
+	#attribute_id: The resource location of the attribute (e.g., "minecraft:generic.attack_damage")
+	#bonus_per_level: The amount to add per entity level
+	#operation: add_value (flat addition), add_multiplied_base (percentage of base), or add_multiplied_total (percentage of final value)
+	#Leave empty to disable all attribute bonuses
+	level_bonus_per_attribute = [["minecraft:generic.attack_damage", 0.01, "add_multiplied_base"], ["minecraft:generic.armor", 0.1, "add_value"], ["minecraft:generic.max_health", 0.01, "add_multiplied_base"], ["dynamic_difficulty:projectile_damage_bonus", 0.01, "add_multiplied_base"], ["dynamic_difficulty:explosion_damage_bonus", 0.01, "add_multiplied_base"]]
+
+[level_up_items]
+	#Maximum level that Potion of Growth can raise an entity to
+	# Default: 20
+	# Range: 1 ~ 10000
+	potion_of_growth_max_level = 20
+	#Maximum level that Elixir of Nurturing can raise an entity to
+	# Default: 40
+	# Range: 1 ~ 10000
+	elixir_of_nurturing_max_level = 40
+	#Maximum level that Draught of Ascension can raise an entity to
+	# Default: 60
+	# Range: 1 ~ 10000
+	draught_of_ascension_max_level = 60
+	#Maximum level that Essence of Vitality can raise an entity to
+	# Default: 80
+	# Range: 1 ~ 10000
+	essence_of_vitality_max_level = 80
+	#Maximum level that Crystal of Awakening can raise an entity to
+	# Default: 100
+	# Range: 1 ~ 10000
+	crystal_of_awakening_max_level = 100
+
+[level_based_drops]
+	#Whether mobs should drop level-up items based on their level
+	#The drops are defined in data/dynamic_difficulty/loot_tables/inject/level_based_drops.json
+	#Users can edit that file to customize drop rates, level ranges, and add custom items
+	enable_level_based_drops = false
+
+[reskillable_integration]
+	#List of Reskillable skill names that should be excluded from player level calculations
+	#Skills in this list will not contribute their levels to player-based mob level scaling
+	#Valid skill names: MINING, GATHERING, ATTACK, DEFENSE, BUILDING, FARMING, AGILITY, MAGIC
+	#Default: ["GATHERING", "MINING", "FARMING", "BUILDING"]
+	#Leave empty to include all skills in mob scaling
+	reskillable_skill_blacklist = ["GATHERING", "MINING", "FARMING", "BUILDING"]

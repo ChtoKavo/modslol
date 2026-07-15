@@ -1,0 +1,12 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"skyarena:gold_trophy"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"skyarena:altar_battle"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"skyarena:netherite_trophy"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"friendsandfoes:illusioner_spawn_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"friendsandfoes:totem_of_illusion"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"skyarena:ice_eye"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"skyarena:crimson_eye"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"skyarena:desert_key"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"skyarena:ice_key"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

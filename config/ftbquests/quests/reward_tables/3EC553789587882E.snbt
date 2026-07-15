@@ -1,0 +1,15 @@
+{
+	id: "3EC553789587882E"
+	loot_size: 1
+	order_index: 94
+	rewards: [
+		{ id: "0AD40755A48D7A2F", item: { count: 1, id: "minersdelight:weird_caviar" } }
+		{
+			command: "/summon minecraft:silverfish"
+			id: "370CFD5B58207731"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

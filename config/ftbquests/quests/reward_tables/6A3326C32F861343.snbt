@@ -1,0 +1,32 @@
+{
+	hide_tooltip: true
+	id: "6A3326C32F861343"
+	loot_size: 1
+	order_index: 15
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "4583C6BE501F4C8F"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			command: "/effect give @s born_in_chaos_v1:rotten_smell 180"
+			id: "7FFD1F017BF97A7D"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "2D9F903F85B27B6C"
+			item: {
+				count: 1
+				id: "mynethersdelight:ghasta_with_cream"
+			}
+			weight: 25.0f
+		}
+	]
+}

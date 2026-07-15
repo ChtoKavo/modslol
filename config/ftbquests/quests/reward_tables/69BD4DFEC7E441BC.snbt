@@ -1,0 +1,22 @@
+{
+	id: "69BD4DFEC7E441BC"
+	loot_size: 1
+	order_index: 81
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "63CF50FB493D0F2F"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "223571BDF351D140", item: { components: { "simplyswords:gem_power": { has_nether_power: 1b, has_runic_power: 1b, nether_power: "simplyswords:empty_power", runic_power: "simplyswords:empty_power" }, "tiered:tiered_modifier": "tiered:melee_weapons/extraterrestrial" }, count: 1, id: "simplyswords:tempest" } }
+		{
+			command: "/summon cataclysm:ender_guardian ~ ~ ~ {Health:10000f,CustomName:'{\"text\":\"ЭНДЕР-ХРАНИТЕЛЬ ХАОСА\",\"color\":\"light_purple\",\"bold\":true}',CustomNameVisible:1b}"
+			id: "0C2B5B93D7F247D5"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

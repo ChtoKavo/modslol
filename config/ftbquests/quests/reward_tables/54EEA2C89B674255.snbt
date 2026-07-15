@@ -1,0 +1,15 @@
+{
+	id: "54EEA2C89B674255"
+	loot_size: 1
+	order_index: 108
+	rewards: [
+		{
+			command: "/fill ~10 ~-1 ~10 ~-10 ~-50 ~-10 minecraft:powder_snow"
+			id: "3DE044C9E26419AE"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "50617F941BDC0968", item: { components: { "minecraft:potion_contents": { potion: "apothic_attributes:long_knowledge" } }, count: 1, id: "minecraft:potion" } }
+	]
+}

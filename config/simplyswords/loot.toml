@@ -1,0 +1,55 @@
+# Don't change this! Version used to track needed updates.
+version = 0
+enableLootDrops = true
+enableLootInVillages = false
+standardLootTableWeight = 2.5
+rareLootTableWeight = 1.5
+runicLootTableWeight = 1.0
+uniqueLootTableWeight = 0.3
+enableContainedRemnants = true
+disabledUniqueWeaponLoot = [
+    "simplyswords:hearthflame",
+    "simplyswords:watching_warglaive",
+    "simplyswords:slumbering_lichblade",
+    "simplyswords:icewhisper",
+    "simplyswords:soulrender",
+    "simplyswords:soulstealer",
+    "simplyswords:thunderbrand",
+    "simplyswords:mjolnir",
+    "simplyswords:soulpyre",
+    "simplyswords:bramblethorn",
+    "simplyswords:brimstone_claymore",
+    "simplyswords:livyatan",
+    "simplyswords:emberblade",
+    "simplyswords:frostfall",
+    "simplyswords:caelestis",
+    "simplyswords:stormbringer",
+    "simplyswords:ribboncleaver",
+    "simplyswords:watcher_claymore",
+    "simplyswords:storms_edge",
+    "simplyswords:tempest",
+    "simplyswords:waxweaver",
+    "simplyswords:arcanethyst",
+    "simplyswords:dormant_relic"
+]
+
+[uniqueLootTableOptions]
+"minecraft:entities/wither" = 5.0
+"minecraft:entities/ender_dragon" = 50.0
+"minecraft:chests/ruined_portal" = 0.0
+"minecraft:chests/village/village_armorer" = 0.0
+"minecraft:chests/village/village_butcher" = 0.0
+"minecraft:chests/village/village_cartographer" = 0.0
+"minecraft:chests/village/village_desert_house" = 0.0
+"minecraft:chests/village/village_fisher" = 0.0
+"minecraft:chests/village/village_fletcher" = 0.0
+"minecraft:chests/village/village_mason" = 0.0
+"minecraft:chests/village/village_plains_house" = 0.0
+"minecraft:chests/village/village_savanna_house" = 0.0
+"minecraft:chests/village/village_shepherd" = 0.0
+"minecraft:chests/village/village_snowy_house" = 0.0
+"minecraft:chests/village/village_taiga_house" = 0.0
+"minecraft:chests/village/village_tannery" = 0.0
+"minecraft:chests/village/village_temple" = 0.0
+"minecraft:chests/village/village_toolsmith" = 0.0
+"minecraft:chests/village/village_weaponsmith" = 0.0

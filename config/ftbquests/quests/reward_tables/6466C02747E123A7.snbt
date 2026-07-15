@@ -1,0 +1,32 @@
+{
+	hide_tooltip: true
+	id: "6466C02747E123A7"
+	loot_size: 1
+	order_index: 36
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "5DD7522D30970F38"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "795649BD62DA673D"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:advanced_feeding_upgrade"
+			}
+			weight: 25.0f
+		}
+		{
+			command: "/puresuffering add night primary default puresuffering:super_storm max "
+			id: "0E66F93A0F012D1C"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

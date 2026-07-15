@@ -1,0 +1,33 @@
+{
+	hide_tooltip: true
+	id: "16A5495B1881F758"
+	loot_size: 1
+	order_index: 25
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "172E384B063DE410"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			count: 3
+			id: "37E6B4AAB1258EA5"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:potion_of_rampage"
+			}
+			weight: 25.0f
+		}
+		{
+			command: "/effect give @s cataclysm:curse_of_desert 300"
+			id: "390D3683D72EC9BC"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

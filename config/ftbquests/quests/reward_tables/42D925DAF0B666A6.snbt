@@ -1,0 +1,15 @@
+{
+	id: "42D925DAF0B666A6"
+	loot_size: 1
+	order_index: 96
+	rewards: [
+		{ id: "06595A61E81F37A7", item: { count: 1, id: "minersdelight:bat_soup" } }
+		{
+			command: "/effect give @s minecraft:poison 15"
+			id: "772A7F37AD24AB77"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

@@ -1,0 +1,22 @@
+{
+	id: "094D5D4000A63C77"
+	loot_size: 1
+	order_index: 83
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "67134F9B5641344F"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/execute summon irons_spellbooks:dead_king summon gametechbcs_spellbooks:hard_dead_king summon bosses_of_mass_destruction:void_blossom summon minecraft:warden summon cataclysm:ignis summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:frostmaw summon cataclysm:ender_guardian summon born_in_chaos_v1:krampus summon born_in_chaos_v1:nightmare_stalker summon born_in_chaos_v1:missioner summon born_in_chaos_v1:lifestealer summon born_in_chaos_v1:mother_spider summon born_in_chaos_v1:dire_hound_leader summon irons_spellbooks:fire_boss summon born_in_chaos_v1:supreme_bonescaller run summon born_in_chaos_v1:skeleton_thrasher"
+			id: "41011ED90BAC3CD7"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "7F0AE18C45055F63", item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b }, "minecraft:attribute_modifiers": { modifiers: [ { amount: 32.0d, id: "minecraft:1763385285841", operation: "add_value", slot: "chest", type: "minecraft:generic.armor" }, { amount: 8.0d, id: "minecraft:1763385285842", operation: "add_value", slot: "chest", type: "minecraft:generic.armor_toughness" }, { amount: 0.1d, id: "minecraft:1763385285843", operation: "add_multiplied_total", slot: "chest", type: "minecraft:generic.attack_damage" }, { amount: 0.1d, id: "minecraft:1763385285844", operation: "add_multiplied_total", slot: "chest", type: "apothic_attributes:arrow_damage" }, { amount: 0.1d, id: "minecraft:1763385285845", operation: "add_multiplied_total", slot: "chest", type: "irons_spellbooks:spell_power" }, { amount: 200.0d, id: "minecraft:1763385285846", operation: "add_value", slot: "chest", type: "irons_spellbooks:max_mana" } ] }, "minecraft:custom_name": "{\"extra\":[{\"bold\":true,\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Нагрудник Хаоса\"}],\"text\":\"\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Данный нагрудник защитит своего владельца от всех опасностей этого мира...\"}],\"text\":\"\"}", "\"\"", "{\"extra\":[{\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Предмет Абсолютного Хаоса\"}],\"text\":\"\"}" ], "minecraft:max_damage": 4096, "minecraft:rarity": "epic", "tiered:tiered_modifier": "tiered:standard_armors/common" }, count: 1, id: "crystal_chronicles:rogue_chestplate" } }
+	]
+}

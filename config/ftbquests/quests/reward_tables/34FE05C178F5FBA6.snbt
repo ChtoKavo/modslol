@@ -1,0 +1,29 @@
+{
+	id: "34FE05C178F5FBA6"
+	loot_size: 1
+	order_index: 80
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "1C21FEB4BEC8DCD1"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/summon fdbosses:malkuth_floor ~ ~ ~15"
+			id: "55386FD93BE3A4CA"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			count: 8
+			id: "258370B42D34D62E"
+			item: {
+				count: 1
+				id: "irons_spellbooks:pyrium_ingot"
+			}
+		}
+	]
+}

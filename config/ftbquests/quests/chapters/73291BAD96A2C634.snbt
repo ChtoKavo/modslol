@@ -1,0 +1,1766 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "73291BAD96A2C634"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "relics:textures/abilities/novelty_drinking_hat/drinking.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "73291BAD96A2C634"
+	images: [{
+		height: 0.8d
+		image: "minecraft:block/seagrass"
+		rotation: 0.0d
+		width: 0.8d
+		x: 1.0d
+		y: -6.5d
+	}]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			id: "57C614204825FB58"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/say Загляни в раздел рыбалки, там много нового!"
+					id: "4CBA26D8900E9AEA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C5F10033D4BAA0C"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0110A7E1A66BE7E1"
+				item: { count: 1, id: "minecraft:fishing_rod" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["57C614204825FB58"]
+			id: "476C0AA08A408391"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "05C8CB9D081542F9"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "335D5DD4CBA3E490"
+				item: { count: 1, id: "tide:iron_fishing_rod" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["57C614204825FB58"]
+			id: "134ECA69D59D53C0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2DC110E63E273E76"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "36CD4AD58B456358"
+				item: { count: 1, id: "tide:diamond_fishing_rod" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["134ECA69D59D53C0"]
+			id: "6E5C2BD4131887EB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4E5499600E43783C"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "49E9C87F24A00D06"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0E1D7B19AE3E98A6"
+				item: { count: 1, id: "tide:netherite_fishing_rod" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			id: "02065EB1B07F9374"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7707ADA854D05DC8"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "4C3749D1958562A2"
+					item: { count: 1, id: "minecraft:cod" }
+					type: "item"
+				}
+				{
+					id: "58CFE733AEAA111C"
+					item: { count: 1, id: "minecraft:salmon" }
+					type: "item"
+				}
+				{
+					id: "43C38A33509BEDBA"
+					item: { count: 1, id: "minecraft:tropical_fish" }
+					type: "item"
+				}
+				{
+					id: "6F4729EA8B859F5C"
+					item: { count: 1, id: "minecraft:pufferfish" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7B3DA5B52C4616BC"]
+			id: "160EC1318984B481"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4175DD10B7882897"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3D80FA50CF2A298F"
+				item: { count: 1, id: "crabbersdelight:crab_trap" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["285194B91DF978AC"]
+			id: "4E35E62FAE4D64B1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "201F24A6BF96012F"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7D3A0E3E5A77900F"
+				item: { count: 1, id: "crabbersdelight:clawster" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["51286EDBBD18098A"]
+			id: "0C2B0E4B02D10BDD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "68BACD095AE98E99"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "099D9C56D16CC3A1"
+				item: { count: 1, id: "crabbersdelight:crab" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["78434C6AF1AD1FC9"]
+			id: "2A0922F6B1A518D3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0537151D7EC2855F"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "233C65FC69C63DB1"
+				item: { count: 1, id: "crabbersdelight:shrimp" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["33EFC2E82B7DC0AE"]
+			id: "16E82D10AEF10B94"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5344A9A48B1A7E9D"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "37257520857677C2"
+				item: { count: 1, id: "crabbersdelight:clam" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["160EC1318984B481"]
+			id: "51286EDBBD18098A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "29CC9200BF83A3D4"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5DCB7BA2FE31ADDE"
+				item: { count: 1, id: "crabbersdelight:bucket_of_crab_chum" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["160EC1318984B481"]
+			id: "285194B91DF978AC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "69C1ACF3BC09C28D"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "09008665AADEB71A"
+				item: { count: 1, id: "crabbersdelight:bucket_of_clawster_chum" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["160EC1318984B481"]
+			id: "33EFC2E82B7DC0AE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3DC64D06CCE1B758"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "58A26B34BEF49EED"
+				item: { count: 1, id: "crabbersdelight:bucket_of_clam_chum" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["160EC1318984B481"]
+			id: "78434C6AF1AD1FC9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B09F2136C8C8D9E"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0478A71EC4A58B61"
+				item: { count: 1, id: "crabbersdelight:bucket_of_shrimp_chum" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0C2B0E4B02D10BDD"]
+			id: "6398E601275E3E09"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34318ABF8DB0E69E"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "32B39725FA29B77D"
+				item: { count: 1, id: "crabbersdelight:cooked_crab" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["4E35E62FAE4D64B1"]
+			id: "5B73F2FE04E8179C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "21371E8D09EBE857"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1553568B83C2FF93"
+				item: { count: 1, id: "crabbersdelight:cooked_clawster" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2A0922F6B1A518D3"]
+			id: "56B970AD104FE6AC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "46692D50D09DC592"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "794B265692A43A80"
+				item: { count: 1, id: "crabbersdelight:cooked_shrimp" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["16E82D10AEF10B94"]
+			id: "7233C8AFC73B7EB7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "141D5B51C5CCCFBC"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0BAA9E026B86AACF"
+				item: { count: 1, id: "crabbersdelight:cooked_clam_meat" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"2D8039BB27C842A4"
+				"3B1A385ABD8EC348"
+				"0971FA672617C605"
+				"65E73891E8F897E6"
+			]
+			id: "16D5365981055C32"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3FDE8377EF0D17E6"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "44009C60F349E798"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "42AF607738AE7296"
+				item: { count: 1, id: "crabbersdelight:surf_and_turf" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6398E601275E3E09"]
+			id: "2D8039BB27C842A4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "611A454BDBBD95E1"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "60ECE19402D24C10"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0D8F1359FC8BD0C2"
+				item: { count: 1, id: "crabbersdelight:crab_cakes" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"56B970AD104FE6AC"
+				"7233C8AFC73B7EB7"
+				"5B73F2FE04E8179C"
+			]
+			id: "3B1A385ABD8EC348"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "758EC60EC1C0A1D1"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A80726488BBD9EC"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5FDF8764E93182F1"
+				item: { count: 1, id: "crabbersdelight:clam_bake" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["56B970AD104FE6AC"]
+			id: "0971FA672617C605"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "59AB08C8EAE5751C"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C7CC51878C408D9"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "46705065A82D69B2"
+				item: { count: 1, id: "crabbersdelight:shrimp_skewer" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7233C8AFC73B7EB7"]
+			id: "65E73891E8F897E6"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "18EC18488E28E2F5"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "278E82DB12348235"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3EC548323126ED92"
+				item: { count: 1, id: "crabbersdelight:clam_chowder" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -4.5d
+		}
+		{
+			id: "7B3DA5B52C4616BC"
+			rewards: [{
+				auto: "invisible"
+				command: "/say Загляни в раздел рыбалки, там много нового!"
+				id: "75B6B2EB6E40284E"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "3CEFB3EA775D5565"
+				item: { count: 1, id: "farmersdelight:rope" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -6.0d
+		}
+		{
+			id: "6A95CCD8D9D8DA30"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5595B65C37DAD4CF"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "00D59A276681845E"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3B91F9C2718FBE5C"
+				item: { count: 1, id: "stardew_fishing:goliath_grouper" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			id: "0DB27B272246CF23"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "644A352CDB64445B"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7E7A4D4EDA3110E2"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6F558939187BA1F0"
+				item: { count: 1, id: "stardew_fishing:vampire_payara" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			id: "4F693DF8D5F4408C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1F7967562D737CAB"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "588D24FACAE48D32"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6213B967E44C3FA1"
+				item: { count: 1, id: "stardew_fishing:golden_snook" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			id: "290136E5FEFAC679"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4CB4F1E187ECDF6C"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "02C788A1D2F57D8A"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "560886B53BD7E2DC"
+				item: { count: 1, id: "stardew_fishing:sabretoothed_tigerfish" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			id: "7F8E2CAC26D4C54F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "482A5065DF5B1B5D"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "48969BEE00EE5DB7"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1D86CA742F34A255"
+				item: { count: 1, id: "stardew_fishing:chromatic_arapaima" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			id: "290F3346D78F87EB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "025782533F363B8A"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "78E4B2CDF056C132"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "60F72DA0CBAB26CE"
+				item: { count: 1, id: "stardew_fishing:cyclops_mahimahi" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			id: "3224CD31BBC8A6D3"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "04B3DA6B2048E133"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "63DF0B5D8345360C"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5F387EA1BF52E837"
+				item: { count: 1, id: "stardew_fishing:storm_tarpon" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 3.5d
+		}
+		{
+			id: "776177C652FDD5B2"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4CFDEAFC0DFE2F72"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2A3A63EFDB558C11"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6F07801577410DF1"
+				item: { count: 1, id: "stardew_fishing:blazing_oarfish" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 6.5d
+		}
+		{
+			id: "77317BB47D251327"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3E7E58047F76B68D"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4FE0BE1D5D15AB75"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3855CD74A2C2862B"
+				item: { count: 1, id: "stardew_fishing:crystalline_snakehead" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			id: "5B0570C12C78979F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "34DEABCA154B19A4"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "20E62520FCC8F6B7"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "41DA1BF4EFBE4FF7"
+				item: { count: 1, id: "stardew_fishing:demon_gar" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["57C614204825FB58"]
+			id: "61F72B87EC5B98C3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "40E42CF6DB9C72D3"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1803F80E5000DA43"
+				item: { count: 1, id: "tide:golden_fishing_rod" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["57C614204825FB58"]
+			id: "4659357503C8C35C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6CC3480A9BD934AD"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2A409AB600855EBD"
+				item: { count: 1, id: "tide:crystal_fishing_rod" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			id: "1E66D99F87D4607E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "170EAA2FDE954711"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3F8DED1BF884B7F9"
+				item: { count: 1, id: "tide:angling_table" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -3.0d
+		}
+		{
+			id: "12CBFA5DA73B7B68"
+			tasks: [{
+				id: "458A4CA76D072472"
+				item: { count: 1, id: "tide:fishing_journal" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1E66D99F87D4607E"]
+			id: "721DB8E26BF91534"
+			tasks: [{
+				id: "45B4A08D8398FF77"
+				item: { count: 1, id: "tide:fishing_line" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["721DB8E26BF91534"]
+			id: "793D03B57B61B17B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "408C4D0924B16AA1"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3F606C198D390181"
+				item: { count: 1, id: "tide:braided_line" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["721DB8E26BF91534"]
+			id: "477867ABB223A93E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7F227C51EAFD0B03"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "33FAEEC410CACC33"
+				item: { count: 1, id: "tide:reinforced_line" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["721DB8E26BF91534"]
+			id: "0AD9946B52D387B3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3B426E852251ED30"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7E89B96D5C82BE0B"
+				item: { count: 1, id: "tide:golden_line" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.0d
+		}
+		{
+			id: "5F71BAB0F2BBFB08"
+			tasks: [{
+				id: "53768FBA788A9D34"
+				item: { count: 1, id: "tide:bait" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5F71BAB0F2BBFB08"]
+			id: "4B971C984989EA49"
+			tasks: [{
+				id: "2888CBDD9CAAD6A8"
+				item: { count: 1, id: "tide:lucky_bait" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5F71BAB0F2BBFB08"]
+			id: "75054CB392451197"
+			tasks: [{
+				id: "3CD03EE73194DE32"
+				item: { count: 1, id: "tide:magnetic_bait" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "73E8F48B38EED011"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4C9D6C8BB08C2592"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7933F087354FDE9C"
+				item: { count: 1, id: "stardew_fishing:trap_bobber" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			id: "30D00C255DF069D4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "258F1FD405C49613"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1BBC4A089FDDB2D6"
+				item: { count: 1, id: "stardew_fishing:cork_bobber" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			id: "2F0CDB8E2B70712F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "49B29B2813C2A7EF"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "77EB89DE3FDC2959"
+				item: { count: 1, id: "stardew_fishing:sonar_bobber" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "3BD986888EC370D7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5460999441879D74"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3C369D6AEC146DCB"
+				item: { count: 1, id: "stardew_fishing:treasure_bobber" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			id: "10BA5B68C593A48E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3B52B09B345886CA"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "666CDF33E7B523F9"
+				item: { count: 1, id: "stardew_fishing:quality_bobber" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			id: "157DB7747C42B5C3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0DC14E0B0F3B2E68"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2F1B6C2D93DA7969"
+				item: { count: 1, id: "tide:apple_fishing_bobber" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			id: "6EF4E420C31B9298"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "462EB240612D00B3"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "765F5C38286C5EC5"
+				item: { count: 1, id: "tide:golden_apple_fishing_bobber" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			id: "4DC9A2E3A01D0B69"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2D9FC2C40B03AE85"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6707EB64C5FFAC4D"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0463C5D72A9B87FC"
+				item: { count: 1, id: "tide:enchanted_golden_apple_fishing_bobber" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			id: "62CA262D885AB8C3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2793D2B721968809"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6785BF8C5987B94D"
+				item: { count: 1, id: "tide:iron_fishing_bobber" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			id: "15E2AE12A0C3CC17"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4AD1E97B837721E5"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "764615C47862DDD4"
+				item: { count: 1, id: "tide:golden_fishing_bobber" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			id: "1018189112894AF0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "536405A469B64708"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "75E0BECBA9BA8EE2"
+				item: { count: 1, id: "tide:diamond_fishing_bobber" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			id: "1B164BF645934C2C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "38E23D20526D59D6"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7512B16538F4BB6E"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "53984D052CDE0F1A"
+				item: { count: 1, id: "tide:netherite_fishing_bobber" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			id: "56722BF22E818BCC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7FFF4A1D12F3FF99"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "74D6DE82DD54A79B"
+				item: { count: 1, id: "tide:iron_fishing_hook" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			id: "57EADC6ABE716A82"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "589DE2350DB2D1B5"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "018EE338A737B460"
+				item: { count: 1, id: "tide:lavaproof_fishing_hook" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			id: "30BA410E29B1F66F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "61BC57ACE3CD078F"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4D801B4A9EC01A45"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "46838F9CB30EAFA8"
+					item: { count: 1, id: "tide:ender_glider" }
+					type: "item"
+				}
+				{
+					id: "30230039217D73AD"
+					item: { count: 1, id: "tide:enderfin" }
+					type: "item"
+				}
+				{
+					id: "7C76B657208F8366"
+					item: { count: 1, id: "tide:endergazer" }
+					type: "item"
+				}
+				{
+					id: "64485A339F650A6C"
+					item: { components: { "tide:fish_length": 72.5d }, count: 1, id: "tide:violet_carp" }
+					type: "item"
+				}
+				{
+					id: "33E1213AA87CC175"
+					item: { count: 1, id: "tide:chorus_cod" }
+					type: "item"
+				}
+				{
+					id: "5B78EC2530E95A51"
+					item: { components: { "tide:fish_length": 320.0d }, count: 1, id: "tide:mantyvern" }
+					type: "item"
+				}
+				{
+					id: "032190E51D94BAF1"
+					item: { components: { "tide:fish_length": 140.0d }, count: 1, id: "tide:snatcher_squid" }
+					type: "item"
+				}
+				{
+					id: "71571D3F4BCD90CE"
+					item: { components: { "tide:fish_length": 47.5d }, count: 1, id: "tide:amber_rockfish" }
+					type: "item"
+				}
+				{
+					id: "2ED716ACAC2BF54B"
+					item: { components: { "tide:fish_length": 52.5d }, count: 1, id: "tide:pale_clubfish" }
+					type: "item"
+				}
+				{
+					id: "59300F636CBFA6B9"
+					item: { components: { "tide:fish_length": 18.5d }, count: 1, id: "tide:red_40" }
+					type: "item"
+				}
+				{
+					id: "02565644A9253A66"
+					item: { components: { "tide:fish_length": 5.5d }, count: 1, id: "tide:dutchman_sock" }
+					type: "item"
+				}
+			]
+			x: 11.5d
+			y: 2.0d
+		}
+		{
+			id: "4A403D40E5405305"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1C47BAC5502FCD97"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6B138505DE6356F0"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "56CC904584CBB797"
+					item: { count: 1, id: "tide:ember_koi" }
+					type: "item"
+				}
+				{
+					id: "4F2AFFA22F5CE9CE"
+					item: { count: 1, id: "tide:inferno_guppy" }
+					type: "item"
+				}
+				{
+					id: "6203615C1270DA2D"
+					item: { count: 1, id: "tide:obsidian_pike" }
+					type: "item"
+				}
+				{
+					id: "3A32EAF9B2E302D3"
+					item: { count: 1, id: "tide:volcano_tuna" }
+					type: "item"
+				}
+				{
+					id: "21AAF82DA3F92A4B"
+					item: { components: { "tide:fish_length": 22.5d }, count: 1, id: "tide:ash_perch" }
+					type: "item"
+				}
+				{
+					id: "69B38B87C258FD05"
+					item: { components: { "tide:fish_length": 37.5d }, count: 1, id: "tide:magma_mackerel" }
+					type: "item"
+				}
+			]
+			x: 11.5d
+			y: 1.0d
+		}
+		{
+			id: "59ADB4567F3D91CC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3B20AAE42A0C4E6B"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "787CDE8A14D47922"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1A805A23420A8DE3"
+					item: { count: 1, id: "tide:warped_guppy" }
+					type: "item"
+				}
+				{
+					id: "18BC33D182546813"
+					item: { count: 1, id: "tide:crimson_fangjaw" }
+					type: "item"
+				}
+				{
+					id: "536921255DC586E3"
+					item: { count: 1, id: "tide:witherfin" }
+					type: "item"
+				}
+				{
+					id: "5F75B18FCD7A5F57"
+					item: { count: 1, id: "tide:soulscale" }
+					type: "item"
+				}
+				{
+					id: "43C80F98075CCF63"
+					item: { count: 1, id: "tide:blazing_swordfish" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			id: "3CA5E887546DA880"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0600A9AE8C974EA6"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6B0819530D669EB2"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1109C259E5E49572"
+				item: { count: 1, id: "tide:shooting_starfish" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 4.0d
+		}
+		{
+			id: "2518E51C7C7C5CA6"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2EE3DEA926CF4DFF"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "789D58CCD21EE6CF"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "27DA64F0F108175D"
+				item: { count: 1, id: "tide:voidseeker" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 4.5d
+		}
+		{
+			id: "33A93668601FB90C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "12F145864D1E65E4"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "39B41A3E51413E9A"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2FAF3EE0F0CD01AC"
+				item: { count: 1, id: "tide:midas_fish" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 5.5d
+		}
+		{
+			id: "4D5D021F334DE66D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "66D9768F953C86D2"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4D27E693D74CC74B"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "68688F08A9E431F7"
+				item: { components: { "tide:fish_length": 650.0d }, count: 1, id: "tide:dragon_fish" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			id: "3573595784A1FFA7"
+			tasks: [
+				{
+					id: "2EE1D580F9F22BBE"
+					item: { components: { "tide:fish_length": 3.0d }, count: 1, id: "tide:incandescent_larva" }
+					type: "item"
+				}
+				{
+					id: "304153EB46D1E53C"
+					item: { components: { "tide:fish_length": 3.75d }, count: 1, id: "tide:bedrock_bug" }
+					type: "item"
+				}
+				{
+					id: "0E035275C2288479"
+					item: { components: { "tide:fish_length": 60.0d }, count: 1, id: "tide:sleepy_carp" }
+					type: "item"
+				}
+				{
+					id: "5B07C2BD89AC6437"
+					item: { components: { "tide:fish_length": 27.5d }, count: 1, id: "tide:blue_neonfish" }
+					type: "item"
+				}
+				{
+					id: "6094A0B40A44630A"
+					item: { components: { "tide:fish_length": 60.0d }, count: 1, id: "tide:judgment_fish" }
+					type: "item"
+				}
+				{
+					id: "07C2E16010FCE0A2"
+					item: { components: { "tide:fish_length": 51.5d }, count: 1, id: "tide:deep_blue" }
+					type: "item"
+				}
+				{
+					id: "01ACAAF6B6046DF0"
+					item: { components: { "tide:fish_length": 72.5d }, count: 1, id: "tide:nephrosilu" }
+					type: "item"
+				}
+				{
+					id: "1AAB42672C43EDCA"
+					item: { components: { "tide:fish_length": 65.0d }, count: 1, id: "tide:vengeance" }
+					type: "item"
+				}
+				{
+					id: "1D2CC8AB41A398EC"
+					item: { components: { "tide:fish_length": 60.0d }, count: 1, id: "tide:pentapus" }
+					type: "item"
+				}
+				{
+					id: "2451F0465F1F32C6"
+					item: { components: { "tide:fish_length": 277.5d }, count: 1, id: "tide:shadow_shark" }
+					type: "item"
+				}
+				{
+					id: "4D1DA20A1D47CDD7"
+					item: { components: { "tide:fish_length": 200.0d }, count: 1, id: "tide:darkness_eater" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			id: "307E8F6C28D4141D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "518C796B170CEBF8"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5869405B6208D187"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "251D696581FE42BB"
+				item: { components: { "tide:fish_length": 50.0d }, count: 1, id: "tide:alpha_fish" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 5.0d
+		}
+		{
+			id: "17947A2B1275C8AF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1C5180935E93AC30"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "34408F2F067FD528"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "77F87A8F740DB1FD"
+				item: { components: { "tide:fish_length": 165.0d }, count: 1, id: "tide:coelacanth" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 6.0d
+		}
+		{
+			id: "73EB1324880411FA"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0950A5E2347A4392"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2B0A42747F66A91A"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "000ED3E55B47BC4B"
+				item: { components: { "tide:fish_length": 2.0d }, count: 1, id: "tide:devils_hole_pupfish" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 5.5d
+		}
+		{
+			id: "70434720A023775E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "147FE07E82F986AE"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "214A3430D1EA9F7F"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "312E2446D25751ED"
+					item: { components: { "tide:fish_length": 102.5d }, count: 1, id: "tide:cave_eel" }
+					type: "item"
+				}
+				{
+					id: "73124F5A033828F9"
+					item: { components: { "tide:fish_length": 52.5d }, count: 1, id: "tide:cave_crawler" }
+					type: "item"
+				}
+				{
+					id: "4E29B07DD0A765A7"
+					item: { components: { "tide:fish_length": 65.0d }, count: 1, id: "tide:deep_grouper" }
+					type: "item"
+				}
+				{
+					id: "350073955965871C"
+					item: { components: { "tide:fish_length": 50.0d }, count: 1, id: "tide:shadow_snapper" }
+					type: "item"
+				}
+				{
+					id: "1A7B1951E864343A"
+					item: { components: { "tide:fish_length": 65.0d }, count: 1, id: "tide:glowfish" }
+					type: "item"
+				}
+				{
+					id: "2E29F69EA38DA34F"
+					item: { components: { "tide:fish_length": 27.5d }, count: 1, id: "tide:anglerfish" }
+					type: "item"
+				}
+				{
+					id: "5314B1FEECB22371"
+					item: { components: { "tide:fish_length": 27.5d }, count: 1, id: "tide:abyss_angler" }
+					type: "item"
+				}
+				{
+					id: "74E866A7DC033C36"
+					item: { components: { "tide:fish_length": 3.65d }, count: 1, id: "tide:iron_tetra" }
+					type: "item"
+				}
+				{
+					id: "7C1F7A68D97D700E"
+					item: { components: { "tide:fish_length": 10.0d }, count: 1, id: "tide:lapis_lanternfish" }
+					type: "item"
+				}
+				{
+					id: "7250CF78CEBF100D"
+					item: { components: { "tide:fish_length": 6.0d }, count: 1, id: "tide:crystal_shrimp" }
+					type: "item"
+				}
+				{
+					id: "195167FB49E0EC05"
+					item: { components: { "tide:fish_length": 45.0d }, count: 1, id: "tide:dripstone_darter" }
+					type: "item"
+				}
+				{
+					id: "710504AEC57BC0AF"
+					item: { components: { "tide:fish_length": 45.0d }, count: 1, id: "tide:luminescent_jellyfish" }
+					type: "item"
+				}
+				{
+					id: "5C284CB17069FAB3"
+					item: { components: { "tide:fish_length": 60.0d }, count: 1, id: "tide:crystalline_carp" }
+					type: "item"
+				}
+				{
+					id: "3D7394EEA5ACFC60"
+					item: { components: { "tide:fish_length": 11.5d }, count: 1, id: "tide:gilded_minnow" }
+					type: "item"
+				}
+				{
+					id: "6AE94519929C5E67"
+					item: { components: { "tide:fish_length": 3.65d }, count: 1, id: "tide:bedrock_tetra" }
+					type: "item"
+				}
+				{
+					id: "2C5B082A8E5DAD14"
+					item: { components: { "tide:fish_length": 150.0d }, count: 1, id: "tide:chasm_eel" }
+					type: "item"
+				}
+				{
+					id: "340CEF8CC8F77909"
+					item: { count: 1, id: "hybrid-aquatic:snailfish" }
+					type: "item"
+				}
+				{
+					id: "3B7E0F157BFD0FA2"
+					item: { count: 1, id: "hybrid-aquatic:barreleye" }
+					type: "item"
+				}
+				{
+					id: "5BA848350EB35073"
+					item: { count: 1, id: "hybrid-aquatic:dragonfish" }
+					type: "item"
+				}
+				{
+					id: "66BD7A06724C44E3"
+					item: { components: { "tide:fish_length": 46.0d }, count: 1, id: "tide:windbass" }
+					type: "item"
+				}
+				{
+					id: "508D6342B58EB491"
+					item: { components: { "tide:fish_length": 75.0d }, count: 1, id: "tide:echo_snapper" }
+					type: "item"
+				}
+				{
+					id: "66F46620313EE8DB"
+					item: { count: 1, id: "hybrid-aquatic:oarfish" }
+					type: "item"
+				}
+				{
+					id: "58B3F8D608994389"
+					item: { count: 1, id: "hybrid-aquatic:john_dory" }
+					type: "item"
+				}
+				{
+					id: "7C3D5CD6007F3F2E"
+					item: { count: 1, id: "hybrid-aquatic:ratfish" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 1.0d
+		}
+		{
+			id: "4E7B0EC2BF2D0530"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "07086F4B2F5294E3"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "327D5595F02A2DC1"
+				item: { count: 1, id: "tide:void_fishing_hook" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			id: "765C14D5217851D8"
+			tasks: [{
+				id: "591098C6AC383E23"
+				item: { count: 1, id: "minecraft:pitcher_pod" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			id: "6562CA1BF408D6E2"
+			tasks: [{
+				id: "4FAA923941D13A3B"
+				item: { count: 1, id: "minecraft:torchflower" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			id: "2F70D117EDE656A9"
+			tasks: [{
+				id: "61F7E94EDD382FED"
+				item: { components: { "tide:fish_length": 3.0d }, count: 1, id: "tide:incandescent_larva" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["61F72B87EC5B98C3"]
+			id: "2F02E45E30BE2313"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0E7A86CA1D4855B5"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "525D1E2BDA1E4EC6"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1B4F6E877E61B3BD"
+				item: { count: 1, id: "tide:midas_fishing_rod" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.5d
+		}
+	]
+}

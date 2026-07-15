@@ -1,0 +1,23 @@
+{
+	hide_tooltip: true
+	id: "74D6642C750B156B"
+	loot_size: 1
+	order_index: 16
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "4FEE7066D3BF0C8C"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "1BAE14821C972133", item: { count: 1, id: "mynethersdelight:hot_wings_bucket" } }
+		{
+			command: "/execute summon iceandfire:pixie summon iceandfire:pixie summon iceandfire:pixie summon iceandfire:pixie summon iceandfire:pixie summon iceandfire:pixie run summon iceandfire:pixie"
+			id: "4332047557668997"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"hybrid-aquatic:hybrid_crate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"hybrid-aquatic:karkinos_claw"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"hybrid-aquatic:ominous_hook"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"hybrid-aquatic:oscar"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

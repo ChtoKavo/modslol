@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"delighto_flight:rainy_cloudshroom"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"delighto_flight:rain_stew"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"delighto_flight:mushroom_hotpot"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

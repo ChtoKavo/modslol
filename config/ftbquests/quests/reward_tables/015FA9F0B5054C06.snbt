@@ -1,0 +1,22 @@
+{
+	id: "015FA9F0B5054C06"
+	loot_size: 1
+	order_index: 57
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "6878645D73D90EBD"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "5A139EEE9E56649F", item: { count: 1, id: "fdbosses:lightning_core" } }
+		{
+			command: "/summon bosses_of_mass_destruction:lich ~ ~ ~ {Health:500f,CustomName:'{\"text\":\"НОЧНОЙ ЛИЧ ХАОСА\",\"color\":\"aqua\",\"bold\":true}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.max_health\",base:500}]}"
+			id: "4F2FF4F258918AEA"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

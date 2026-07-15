@@ -1,0 +1,15 @@
+{
+	id: "414414BBA9080235"
+	loot_size: 1
+	order_index: 111
+	rewards: [
+		{
+			command: "/summon irons_spellbooks:fire_boss ~ ~ ~ {active_effects:[{id:\"irons_spellbooks:abyssal_shroud\",amplifier:0b,duration:999999}]}"
+			id: "7FC3D41918026B5C"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "614910FD2486BE62", item: { count: 1, id: "fdbosses:justice_core" } }
+	]
+}

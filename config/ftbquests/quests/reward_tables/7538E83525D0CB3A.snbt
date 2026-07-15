@@ -1,0 +1,113 @@
+{
+	hide_tooltip: true
+	id: "7538E83525D0CB3A"
+	loot_size: 1
+	order_index: 43
+	rewards: [
+		{
+			command: "/playsound symrak:back1 voice @s"
+			id: "2B123D36BF2D7511"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:back2 voice @s"
+			id: "5C1EDF0AC1070AF7"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:back3 voice @s"
+			id: "760771CB24BB33F9"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:back4 voice @s"
+			id: "1D08DF1B41AF90F1"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:back5 voice @s"
+			id: "01505219344793BE"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:back6 voice @s"
+			id: "7663E668E12C32C9"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:back7 voice @s"
+			id: "2C5B414543022C51"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:back8 voice @s"
+			id: "1394691563A2FFCF"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:back9 voice @s"
+			id: "78D8A397A0692E77"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:back10 voice @s"
+			id: "13D85E42E09D3145"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:back11 voice @s"
+			id: "27C330A18C458331"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:back12 voice @s"
+			id: "1DEF66A8EBA14079"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:back13 voice @s"
+			id: "42BF3A4129EC9D5D"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:back14 voice @s"
+			id: "02D865EB3EB4873B"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:back15 voice @s"
+			id: "2800150E18D3D105"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

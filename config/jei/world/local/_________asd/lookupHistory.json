@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"delighto_flight:aerolope_spawn_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"launchers_and_arrows:multishot_bow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"hybrid-aquatic:raw_crayfish"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

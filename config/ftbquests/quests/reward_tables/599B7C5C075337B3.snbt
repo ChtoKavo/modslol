@@ -1,0 +1,22 @@
+{
+	id: "599B7C5C075337B3"
+	loot_size: 1
+	order_index: 106
+	rewards: [
+		{
+			command: "/summon born_in_chaos_v1:lifestealer_true_form"
+			id: "0FCE3B16495CD234"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			count: 2
+			id: "4884084D6F3062AB"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:transforming_easter_cake"
+			}
+		}
+	]
+}

@@ -1,0 +1,8 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"irons_spellbooks:blank_rune"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"alshanex_familiars:sound_rune"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"aero_additions:wind_rune"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"delighto_flight:charged_rose_tea"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"dynamic_difficulty:potion_of_growth"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

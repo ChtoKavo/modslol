@@ -1,0 +1,307 @@
+{
+	id: "10B54C972F9DD431"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			id: "5DE7483514F31D48"
+			item: {
+				components: {
+					"tiered:tiered_modifier": "tiered:melee_weapons/extraterrestrial"
+				}
+				count: 1
+				id: "minecraft:mace"
+			}
+			weight: 0.01f
+		}
+		{
+			id: "341260DBC4DA1B9A"
+			item: {
+				count: 1
+				id: "minecraft:trial_key"
+			}
+			weight: 80.0f
+		}
+		{
+			id: "472B094965231AB7"
+			item: {
+				count: 1
+				id: "minecraft:ominous_trial_key"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "3E50B73B853EBB2D"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 712
+					"minecraft:item_name": "{\"fallback\":\"Creeping Key\",\"translate\":\"item.dnt.creeper_key\"}"
+				}
+				count: 1
+				id: "minecraft:trial_key"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "2C4E11851EB824DE"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 711
+					"minecraft:item_name": "{\"fallback\":\"Shrine Key\",\"translate\":\"item.dnt.shrine_key\"}"
+				}
+				count: 1
+				id: "minecraft:trial_key"
+			}
+			weight: 80.0f
+		}
+		{
+			id: "167B1E59CAD2DDF8"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 713
+					"minecraft:item_name": "{\"fallback\":\"Citadel Key\",\"translate\":\"item.dnt.citadel_key\"}"
+				}
+				count: 1
+				id: "minecraft:trial_key"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "71969E7C48792184"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 722
+					"minecraft:item_name": "{\"fallback\":\"Toxic Key\",\"translate\":\"item.dnt.toxic_key\"}"
+				}
+				count: 1
+				id: "minecraft:trial_key"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "71CBA3C5555E91EF"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 715
+					"minecraft:item_name": "{\"fallback\":\"Trident Trial Key\",\"translate\":\"item.dnt.trident_trial_key\"}"
+				}
+				count: 1
+				id: "minecraft:trial_key"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "1A3E46F3D44E6531"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 711
+					"minecraft:item_name": "{\"fallback\":\"Ominous Shrine Key\",\"translate\":\"item.dnt.ominous_shrine_key\"}"
+				}
+				count: 1
+				id: "minecraft:ominous_trial_key"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "39D0103F0C429157"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 712
+					"minecraft:item_name": "{\"fallback\":\"Ominous Toxic Key\",\"translate\":\"item.dnt.ominous_toxic_key\"}"
+				}
+				count: 1
+				id: "minecraft:ominous_trial_key"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "19296DA480DE362B"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 723
+					"minecraft:item_name": "{\"fallback\":\"Toxic Boss Key\",\"translate\":\"item.dnt.toxic_boss_key\"}"
+				}
+				count: 1
+				id: "minecraft:ominous_trial_key"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "6A69AA2E5A1085FE"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 716
+					"minecraft:item_name": "{\"fallback\":\"Trident Trial Boss Key\",\"translate\":\"item.dnt.trident_trial_boss_key\"}"
+				}
+				count: 1
+				id: "minecraft:ominous_trial_key"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "6B9E2FCEE55F12B4"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 714
+					"minecraft:item_name": "{\"fallback\":\"Citadel Boss Key\",\"translate\":\"item.dnt.citadel_boss_key\"}"
+				}
+				count: 1
+				id: "minecraft:ominous_trial_key"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "1D8588310E4AD0F8"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 718
+					"minecraft:item_name": "{\"fallback\":\"Piglin Outstation Key\",\"translate\":\"item.dnt.piglin_outstation_key\"}"
+				}
+				count: 1
+				id: "minecraft:trial_key"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "56536C2A38787DDC"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 717
+					"minecraft:item_name": "{\"fallback\":\"Piglin Donjon Key\",\"translate\":\"item.dnt.piglin_donjon_key\"}"
+				}
+				count: 1
+				id: "minecraft:trial_key"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "5F9C6F132ABA21B7"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 719
+					"minecraft:item_name": "{\"fallback\":\"Nether Keep Key\",\"translate\":\"item.dnt.nether_keep_key\"}"
+				}
+				count: 1
+				id: "minecraft:trial_key"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "5DF3D121B75488FC"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 721
+					"minecraft:item_name": "{\"fallback\":\"End Castle Key\",\"translate\":\"item.dnt.end_castle_key\"}"
+				}
+				count: 1
+				id: "minecraft:trial_key"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "28198E8C3469B5C7"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 720
+					"minecraft:item_name": "{\"fallback\":\"End Ship Key\",\"translate\":\"item.dnt.end_ship_key\"}"
+				}
+				count: 1
+				id: "minecraft:ominous_trial_key"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "6699B2464BBACA3A"
+			item: {
+				components: {
+					"minecraft:ominous_bottle_amplifier": 4
+				}
+				count: 1
+				id: "minecraft:ominous_bottle"
+			}
+			weight: 100.0f
+		}
+		{
+			id: "4026D4050617CB2E"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 2341668
+					"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Ключ от заражённого храма\"}"
+				}
+				count: 1
+				id: "minecraft:trial_key"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "32AC8A9D53C81612"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 2341670
+					"minecraft:custom_name": "{\"color\":\"light_purple\",\"italic\":false,\"text\":\"Зловещий ключ от зараженного храма\"}"
+					"minecraft:lore": ["{\"italic\":true,\"text\":\"Этот ключ, вызывающий тревогу и невесомость, сам по себе побуждает вас двигаться вперед.\"}"]
+				}
+				count: 1
+				id: "minecraft:ominous_trial_key"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "542791A29846C8F1"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 2341672
+					"minecraft:custom_name": "{\"color\":\"light_purple\",\"italic\":false,\"text\":\"Зловещий ключ святилища Кисеги\"}"
+					"minecraft:lore": ["{\"italic\":true,\"text\":\"Этот ключ, покрытый шелком, словно резонирует с голосами тысячи пауков.\"}"]
+				}
+				count: 1
+				id: "minecraft:ominous_trial_key"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "69DC519335C05DB1"
+			item: {
+				components: {
+					"minecraft:custom_model_data": 2341671
+					"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Ключ святилища Кисеги\"}"
+				}
+				count: 1
+				id: "minecraft:trial_key"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "2AD747814A33FA20"
+			item: {
+				components: {
+					"minecraft:custom_name": "{\"bold\":true,\"color\":\"red\",\"italic\":false,\"text\":\"Ключ испытаний Незера\"}"
+					"minecraft:fire_resistant": { }
+				}
+				count: 1
+				id: "minecraft:trial_key"
+			}
+			weight: 80.0f
+		}
+		{
+			id: "47053615CC27D215"
+			item: {
+				components: {
+					"minecraft:custom_name": "{\"bold\":true,\"color\":\"aqua\",\"italic\":false,\"text\":\"Зловещий ключ испытаний Незера\"}"
+					"minecraft:fire_resistant": { }
+				}
+				count: 1
+				id: "minecraft:ominous_trial_key"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "445C6E35F9674475"
+			item: {
+				count: 1
+				id: "minecraft:heavy_core"
+			}
+			weight: 0.1f
+		}
+	]
+}

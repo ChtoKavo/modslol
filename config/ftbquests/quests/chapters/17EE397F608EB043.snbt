@@ -1,0 +1,1527 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "17EE397F608EB043"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/telekinesis.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "17EE397F608EB043"
+	images: [
+		{
+			height: 0.8d
+			image: "occultism:block/spirit_fire_0"
+			rotation: 0.0d
+			width: 0.8d
+			x: -5.989795918367356d
+			y: -3.025510204081634d
+		}
+		{
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/0"
+			rotation: 0.0d
+			width: 1.0d
+			x: 13.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/1"
+			rotation: 0.0d
+			width: 1.0d
+			x: -11.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/10"
+			rotation: 0.0d
+			width: 1.0d
+			x: -9.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/11"
+			rotation: 0.0d
+			width: 1.0d
+			x: -7.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/12"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/2"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/3"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/4"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/5"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/6"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/7"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/8"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/9"
+			rotation: 0.0d
+			width: 1.0d
+			x: 11.0d
+			y: -5.0d
+		}
+		{
+			height: 5.0d
+			image: "occultism:textures/gui/book/pentagram_rose.png"
+			rotation: 180.0d
+			width: 5.0d
+			x: 16.5d
+			y: 7.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:item/black_candle"
+			rotation: 0.0d
+			width: 1.0d
+			x: 16.5d
+			y: 5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:item/black_candle"
+			rotation: 0.0d
+			width: 1.0d
+			x: 18.5d
+			y: 6.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:item/black_candle"
+			rotation: 0.0d
+			width: 1.0d
+			x: 18.0d
+			y: 9.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:item/black_candle"
+			rotation: 0.0d
+			width: 1.0d
+			x: 15.0d
+			y: 9.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:item/black_candle"
+			rotation: 0.0d
+			width: 1.0d
+			x: 14.5d
+			y: 6.5d
+		}
+		{
+			height: 1.0d
+			image: "irons_spellbooks:item/upgrade_orb_fire"
+			rotation: 0.0d
+			width: 1.0d
+			x: 16.5d
+			y: 4.5d
+		}
+		{
+			height: 1.0d
+			image: "irons_spellbooks:item/upgrade_orb_fire"
+			rotation: 0.0d
+			width: 1.0d
+			x: 18.5d
+			y: 6.0d
+		}
+		{
+			height: 1.0d
+			image: "irons_spellbooks:item/upgrade_orb_fire"
+			rotation: 0.0d
+			width: 1.0d
+			x: 18.0d
+			y: 9.0d
+		}
+		{
+			height: 1.0d
+			image: "irons_spellbooks:item/upgrade_orb_fire"
+			rotation: 0.0d
+			width: 1.0d
+			x: 15.0d
+			y: 9.0d
+		}
+		{
+			height: 1.0d
+			image: "irons_spellbooks:item/upgrade_orb_fire"
+			rotation: 0.0d
+			width: 1.0d
+			x: 14.5d
+			y: 6.0d
+		}
+	]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "72C5A004B0084069"
+			tasks: [{
+				id: "5361661321DD0B62"
+				item: { count: 1, id: "occultism:datura_seeds" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["72C5A004B0084069"]
+			id: "5922C5185C926D6C"
+			tasks: [{
+				id: "50CA674EF7F3CDE0"
+				item: { components: { "modonomicon:book_id": "occultism:dictionary_of_spirits" }, count: 1, id: "occultism:dictionary_of_spirits" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5922C5185C926D6C"]
+			icon: {
+				id: "occultism:datura"
+			}
+			id: "00ACFE8FBB8FEB0C"
+			rewards: [{
+				count: 3
+				id: "090CC97D9D793CC0"
+				item: {
+					count: 1
+					id: "farmersdelight:bone_broth"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 5L
+					id: "684DEF8591026ABF"
+					item: { count: 1, id: "occultism:datura" }
+					type: "item"
+				}
+				{
+					id: "2FC2208E17EC13E2"
+					item: { count: 1, id: "minecraft:flint_and_steel" }
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["00ACFE8FBB8FEB0C"]
+			id: "4373FA9A61DEADEB"
+			tasks: [{
+				id: "34BC0CBAD5F99997"
+				item: { components: { "occultism:is_inventory_item": 1b }, count: 1, id: "occultism:otherworld_sapling_natural" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4373FA9A61DEADEB"]
+			id: "3C6B237156BF3912"
+			tasks: [{
+				id: "367CDD21DE0FA716"
+				item: { count: 1, id: "occultism:otherworld_log" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3C6B237156BF3912"]
+			id: "493D94B3794543A8"
+			tasks: [{
+				id: "1A108EE2C05CA300"
+				item: { count: 1, id: "occultism:otherworld_ashes" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"493D94B3794543A8"
+				"1D460E208A19E212"
+			]
+			id: "62DCA879BCE6A165"
+			tasks: [{
+				id: "7C5CCE6110060540"
+				item: { count: 1, id: "occultism:chalk_white_impure" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["62DCA879BCE6A165"]
+			icon: {
+				id: "occultism:chalk_white"
+			}
+			id: "25480BB9B11DD00B"
+			tasks: [
+				{
+					id: "2DEAB78B0134952B"
+					item: { count: 1, id: "occultism:chalk_white" }
+					type: "item"
+				}
+				{
+					id: "31665B8A34B4E61B"
+					item: { count: 1, id: "occultism:brush" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["36A27A3180C9D6C3"]
+			id: "122749E8753AED7F"
+			tasks: [
+				{
+					id: "2F1652411488B1A4"
+					item: { count: 1, id: "occultism:otherstone" }
+					type: "item"
+				}
+				{
+					id: "7F5E366BF80D5AA5"
+					item: { count: 1, id: "occultism:polished_otherstone" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["122749E8753AED7F"]
+			id: "1D460E208A19E212"
+			tasks: [{
+				id: "1FC715840A240B2E"
+				item: { count: 1, id: "occultism:burnt_otherstone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["00ACFE8FBB8FEB0C"]
+			id: "36A27A3180C9D6C3"
+			tasks: [{
+				id: "4771DDF51F799B33"
+				item: { count: 1, id: "minecraft:andesite" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"122749E8753AED7F"
+				"03A63E454E0C2F94"
+			]
+			id: "25B25B23434496C0"
+			tasks: [
+				{
+					count: 4L
+					id: "5611C1C736D666FF"
+					item: { count: 1, id: "occultism:sacrificial_bowl" }
+					type: "item"
+				}
+				{
+					id: "29D9D97E4B257D88"
+					item: { count: 1, id: "occultism:golden_sacrificial_bowl" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			id: "2CE6674529EFD2AD"
+			tasks: [{
+				id: "4A49FAE284174E43"
+				item: { count: 1, id: "occultism:butcher_knife" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2CE6674529EFD2AD"]
+			id: "03A63E454E0C2F94"
+			tasks: [{
+				count: 4L
+				id: "79827E5A8A150D59"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:candles)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			id: "056999C1835F566B"
+			tasks: [
+				{
+					id: "61F393FF8FD9BCAC"
+					item: { count: 1, id: "minecraft:black_dye" }
+					type: "item"
+				}
+				{
+					id: "62A4CBED4E43DF5A"
+					item: { count: 1, id: "minecraft:feather" }
+					type: "item"
+				}
+				{
+					id: "7A8C1C939E89E067"
+					item: { count: 1, id: "minecraft:book" }
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["056999C1835F566B"]
+			id: "11942EEE3CAD9FE3"
+			tasks: [
+				{
+					id: "6F090CE2F74D42AD"
+					item: { count: 1, id: "occultism:purified_ink" }
+					type: "item"
+				}
+				{
+					id: "32898B13674DDAED"
+					item: { count: 1, id: "occultism:awakened_feather" }
+					type: "item"
+				}
+				{
+					id: "10B7913FA7884328"
+					item: { count: 1, id: "occultism:taboo_book" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0B1004AFD9B03215"]
+			id: "4A0E335FACE26DCD"
+			tasks: [{
+				id: "5062CFD52AF1DC80"
+				item: { components: { "occultism:spirit_name": "TheBoo" }, count: 1, id: "occultism:book_of_binding_bound_foliot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"25480BB9B11DD00B"
+				"4A0E335FACE26DCD"
+				"25B25B23434496C0"
+			]
+			icon: {
+				components: {
+					"ftbquests:icon": "occultism:textures/gui/book/summoning.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "558C6FCE878FAFE0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "01652618665A56BF"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2B158DCEEC10501B"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "352137AEA12F7867"
+					item: { count: 1, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+				{
+					id: "46B5C9CCE2F924E1"
+					item: { count: 1, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
+					id: "0948772E942BF0FD"
+					item: { count: 1, id: "occultism:silver_ingot" }
+					type: "item"
+				}
+				{
+					icon: {
+						id: "occultism:ritual_dummy/summon_foliot_crusher"
+					}
+					id: "700B032A13E87A49"
+					observe_type: 5
+					timer: 0L
+					to_observe: "occultism:foliot"
+					type: "observation"
+				}
+			]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4F7419A2E4D6348E"]
+			id: "2CF333CDAE5701A5"
+			rewards: [{
+				id: "4314564CA0EC0105"
+				item: {
+					count: 1
+					id: "occultism:soul_gem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0F0D37FE083515E8"
+				item: { count: 1, id: "occultism:chalk_gold" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["558C6FCE878FAFE0"]
+			id: "4F7419A2E4D6348E"
+			tasks: [{
+				id: "655372385781FEC6"
+				item: { count: 1, id: "occultism:chalk_yellow_impure" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2CF333CDAE5701A5"]
+			icon: {
+				id: "occultism:ritual_dummy/possess_endermite"
+			}
+			id: "72C89ED35D38BF3A"
+			shape: "diamond"
+			size: 2.0d
+			tasks: [
+				{
+					count: 2L
+					id: "680081ABD09BE551"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:dirt)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1E7F14415EA5884C"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:stones)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "73188F6AA5770D4D"
+					item: { count: 1, id: "minecraft:egg" }
+					type: "item"
+				}
+				{
+					id: "24B1BD382B408268"
+					item: { components: { "occultism:spirit_name": "Jarredmorn" }, count: 1, id: "occultism:book_of_binding_bound_foliot" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["72C89ED35D38BF3A"]
+			id: "4870C25A45669D9D"
+			tasks: [{
+				id: "45BCB8BFB6C2DFBB"
+				item: { count: 1, id: "minecraft:end_stone" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["4870C25A45669D9D"]
+			id: "454519258C82A7FF"
+			tasks: [{
+				id: "71F614D6E1E737CC"
+				item: { count: 1, id: "occultism:chalk_purple_impure" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["454519258C82A7FF"]
+			id: "17DC359138160E78"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1DF6BA40A49A1815"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "02B030A38C5C99E6"
+				item: { count: 1, id: "occultism:chalk_purple" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["17DC359138160E78"]
+			icon: {
+				id: "occultism:chalk_lime_impure"
+			}
+			id: "127C571A8AD6CBCF"
+			tasks: [
+				{
+					id: "28976942D088C15F"
+					item: { count: 1, id: "occultism:emerald_dust" }
+					type: "item"
+				}
+				{
+					id: "653394E92F14A1F3"
+					item: { count: 1, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					id: "51D464CFB7D91CFE"
+					item: { count: 1, id: "occultism:research_fragment_dust" }
+					type: "item"
+				}
+				{
+					id: "1CA3E6EE3317E7DE"
+					item: { count: 1, id: "minecraft:slime_ball" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["127C571A8AD6CBCF"]
+			id: "6F9385E84519670B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0B093DD9063E5F43"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6B259C00CD395254"
+				item: { count: 1, id: "occultism:chalk_lime" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["558C6FCE878FAFE0"]
+			icon: {
+				id: "occultism:chalk_light_gray_impure"
+			}
+			id: "28AFB0C6BB74AC44"
+			tasks: [
+				{
+					id: "34F0D99EE723A425"
+					item: { count: 1, id: "occultism:chalk_white_impure" }
+					type: "item"
+				}
+				{
+					id: "248690789CC00220"
+					item: { count: 1, id: "occultism:crushed_calcite" }
+					type: "item"
+				}
+				{
+					id: "71EA95E459290411"
+					item: { count: 1, id: "occultism:iron_dust" }
+					type: "item"
+				}
+				{
+					id: "5CC941AF7E837D62"
+					item: { count: 1, id: "occultism:silver_dust" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["28AFB0C6BB74AC44"]
+			id: "20B1B797EFF7E813"
+			tasks: [{
+				id: "53929CA4F4251835"
+				item: { count: 1, id: "occultism:chalk_light_gray" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"20B1B797EFF7E813"
+				"6F9385E84519670B"
+			]
+			icon: {
+				id: "occultism:ritual_dummy/summon_demonic_wife"
+			}
+			id: "711F54B1E0974CEE"
+			tasks: [
+				{
+					count: 8L
+					id: "41DBC1B61F761C1C"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:candles)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "319768F8AB2EE269"
+					item: { count: 1, id: "minecraft:skeleton_skull" }
+					type: "item"
+				}
+				{
+					id: "6C0296B82A290728"
+					item: { count: 1, id: "occultism:chalk_white" }
+					type: "item"
+				}
+				{
+					id: "02956A3CEDC05822"
+					item: { count: 1, id: "occultism:chalk_light_gray" }
+					type: "item"
+				}
+				{
+					id: "7EDB25546270B78E"
+					item: { count: 1, id: "occultism:chalk_lime" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["711F54B1E0974CEE"]
+			icon: {
+				components: {
+					"ftbquests:icon": "occultism:textures/gui/book/demonic_partner.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.5d
+			id: "631303090686BB5E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4F720E756275C9DB"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			size: 2.0d
+			tasks: [
+				{
+					id: "305B561A53F47E37"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:swords)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "032DC23BD24CC531"
+					item: { count: 1, id: "minecraft:glass_bottle" }
+					type: "item"
+				}
+				{
+					id: "5BB5CD1EF375D6B9"
+					item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:diamond)item(minecraft:emerald))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "5634A0B5010B7043"
+					item: { count: 1, id: "minecraft:gunpowder" }
+					type: "item"
+				}
+				{
+					id: "6902E1C57D0572B4"
+					item: { count: 1, id: "minecraft:porkchop" }
+					type: "item"
+				}
+				{
+					id: "251D65A38F686980"
+					item: { count: 1, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
+					id: "0B2F1841BAC092C8"
+					item: { components: { "occultism:spirit_name": "Garlynvine" }, count: 1, id: "occultism:book_of_binding_bound_djinni" }
+					type: "item"
+				}
+				{
+					icon: {
+						id: "occultism:spawn_egg/demonic_wife"
+					}
+					id: "1109116408DC3492"
+					observe_type: 5
+					optional_task: true
+					timer: 0L
+					to_observe: "occultism:demonic_wife"
+					type: "observation"
+				}
+				{
+					icon: {
+						id: "occultism:spawn_egg/demonic_husband"
+					}
+					id: "7FFF563376F98931"
+					observe_type: 5
+					optional_task: true
+					timer: 0L
+					to_observe: "occultism:demonic_husband"
+					type: "observation"
+				}
+			]
+			x: 16.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"6F9385E84519670B"
+				"20B1B797EFF7E813"
+			]
+			icon: {
+				id: "occultism:ritual_dummy/familiar_bat"
+			}
+			icon_scale: 1.1d
+			id: "7132F83EAF2315A9"
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 4L
+					id: "5781286A27EBF83C"
+					item: { count: 1, id: "minecraft:skeleton_skull" }
+					type: "item"
+				}
+				{
+					id: "3E4D4BC57B353BF3"
+					item: { count: 1, id: "occultism:chalk_white" }
+					type: "item"
+				}
+				{
+					id: "4C43FF3C53F82607"
+					item: { count: 1, id: "occultism:chalk_light_gray" }
+					type: "item"
+				}
+				{
+					id: "1AD32656BAD41D71"
+					item: { count: 1, id: "occultism:chalk_gold" }
+					type: "item"
+				}
+				{
+					id: "7339CB0D98559BD7"
+					item: { count: 1, id: "occultism:chalk_lime" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3211DB5063EA564B"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:candles)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7132F83EAF2315A9"]
+			icon: {
+				components: {
+					"ftbquests:icon": "occultism:textures/gui/book/bat_familiar.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "41B2E817E21FCC87"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34FBAEA5E55471C4"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "7CB33B814A9A467B"
+					item: { components: { "occultism:spirit_name": "Hyrkelles" }, count: 1, id: "occultism:book_of_binding_bound_djinni" }
+					type: "item"
+				}
+				{
+					id: "52E3EE99C14EB4FF"
+					item: { count: 1, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
+					id: "7E74DFEC88970F54"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+				{
+					id: "7E9A07C9F6587042"
+					item: { count: 1, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+				{
+					id: "642A8FAF85F979F2"
+					item: { count: 1, id: "minecraft:spider_eye" }
+					type: "item"
+				}
+				{
+					id: "34BD2940B82C8B8E"
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+				{
+					icon: {
+						components: {
+							"ftbquests:icon": "occultism:item/advancement/bat_icon"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "156E81DE23A67349"
+					observe_type: 5
+					timer: 0L
+					to_observe: "occultism:bat_familiar"
+					type: "observation"
+				}
+			]
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["72C89ED35D38BF3A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "occultism:textures/gui/book/familiar_blacksmith.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.4d
+			id: "365DF5943D75D03E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D3268D864262703"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "48D1B5E822B8CE05"
+					item: { components: { "occultism:spirit_name": "Garmiarc" }, count: 1, id: "occultism:book_of_binding_bound_foliot" }
+					type: "item"
+				}
+				{
+					id: "638DAE25F0AB582E"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:stones)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "185279DF83339C6D"
+					item: { count: 1, id: "minecraft:anvil" }
+					type: "item"
+				}
+				{
+					id: "072DE40A8C952F1F"
+					item: { count: 1, id: "minecraft:iron_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "36C703D0F1F46D20"
+					item: { count: 1, id: "minecraft:iron_shovel" }
+					type: "item"
+				}
+				{
+					id: "5D97C248E629AE62"
+					item: { count: 1, id: "minecraft:iron_axe" }
+					type: "item"
+				}
+				{
+					icon: {
+						components: {
+							"ftbquests:icon": "occultism:item/advancement/blacksmith_icon"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "02D73A158583E910"
+					observe_type: 5
+					timer: 0L
+					to_observe: "occultism:blacksmith_familiar"
+					type: "observation"
+				}
+			]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["7132F83EAF2315A9"]
+			icon: {
+				components: {
+					"ftbquests:icon": "occultism:item/advancement/beholder_icon"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.5d
+			id: "4B8D1829B852B482"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "041A12AE9130649B"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "63AC4D90B8569A51"
+					item: { components: { "occultism:spirit_name": "Zedthorkyr" }, count: 1, id: "occultism:book_of_binding_bound_djinni" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "67F052A61701CF8A"
+					item: { count: 1, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5D7C7FEA9E592728"
+					item: { count: 1, id: "minecraft:spider_eye" }
+					type: "item"
+				}
+				{
+					icon: {
+						components: {
+							"ftbquests:icon": "occultism:textures/gui/book/familiar_beholder.png"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "7124681E508210D2"
+					observe_type: 5
+					timer: 0L
+					to_observe: "occultism:beholder_familiar"
+					type: "observation"
+				}
+			]
+			x: 6.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7132F83EAF2315A9"]
+			icon: {
+				components: {
+					"ftbquests:icon": "occultism:textures/gui/book/familiar_devil.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.5d
+			id: "1A18D086F250D22D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6380B0FBFDA96C6F"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "0B8EA9EFB80BC605"
+					item: { components: { "occultism:spirit_name": "Firmornlind" }, count: 1, id: "occultism:book_of_binding_bound_djinni" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "76D4DA651DCFC154"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6EA124F036A865A4"
+					item: { count: 1, id: "minecraft:bone" }
+					type: "item"
+				}
+				{
+					icon: {
+						components: {
+							"ftbquests:icon": "occultism:textures/gui/book/familiar_devil.png"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "374CA28D3C1CEDE3"
+					observe_type: 5
+					timer: 0L
+					to_observe: "occultism:devil_familiar"
+					type: "observation"
+				}
+			]
+			x: 6.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6F9385E84519670B"]
+			icon: {
+				id: "occultism:ritual_dummy/craft_soul_gem"
+			}
+			id: "5094F1557FD681C6"
+			tasks: [
+				{
+					id: "7BFCF956476A3AD3"
+					item: { count: 1, id: "occultism:chalk_white" }
+					type: "item"
+				}
+				{
+					id: "4C35362167A2BAA8"
+					item: { count: 1, id: "occultism:chalk_light_gray" }
+					type: "item"
+				}
+				{
+					id: "6B13C998E2752AAB"
+					item: { count: 1, id: "occultism:chalk_purple" }
+					type: "item"
+				}
+				{
+					id: "3DE22950013D28B2"
+					item: { count: 1, id: "occultism:chalk_lime" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1BBB1B850896C367"
+					item: { count: 1, id: "minecraft:skeleton_skull" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3B225F0EA14BFB18"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:candles)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5094F1557FD681C6"]
+			icon: {
+				id: "occultism:soul_gem"
+			}
+			id: "0B39CF8D543A71EE"
+			tasks: [
+				{
+					id: "2081A4D863380D9F"
+					item: { components: { "occultism:spirit_name": "Zurredsyrn" }, count: 1, id: "occultism:book_of_binding_bound_djinni" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6AE059FF09B321AD"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:soul_fire_base_blocks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "3F8EFB54795CBCCD"
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "7E69F8C5562E1A9F"
+					item: { count: 1, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
+					id: "22B71D878CF15221"
+					item: { count: 1, id: "occultism:silver_ingot" }
+					type: "item"
+				}
+				{
+					id: "083A822988B9BEE6"
+					item: { count: 1, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["0B39CF8D543A71EE"]
+			id: "42E2B401CAD00190"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "667135173DBBA1D0"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "705753EF4204D796"
+				item: { count: 1, id: "occultism:familiar_ring" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["72C89ED35D38BF3A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "occultism:textures/gui/book/familiar_greedy.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.5d
+			id: "3CF582B017440BC2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "52D1AB662AB4BA1B"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "17464AF57DD96AB8"
+					item: { components: { "occultism:spirit_name": "Zurmeecred" }, count: 1, id: "occultism:book_of_binding_bound_foliot" }
+					type: "item"
+				}
+				{
+					id: "134B078D21CD0079"
+					item: { count: 1, id: "minecraft:chest" }
+					type: "item"
+				}
+				{
+					id: "7AB4E18BCE1194B1"
+					item: { count: 1, id: "minecraft:hopper" }
+					type: "item"
+				}
+				{
+					id: "1E5491F1BCC8654D"
+					item: { count: 1, id: "minecraft:dispenser" }
+					type: "item"
+				}
+				{
+					id: "0B7F7DC3E3AF5C01"
+					item: { count: 1, id: "minecraft:iron_block" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["7132F83EAF2315A9"]
+			icon: {
+				components: {
+					"ftbquests:icon": "occultism:textures/gui/book/familiar_mummy.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7FDF9D58A2C2C1D7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "71EE340CC0340DA9"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "6BCFF5DCC243CFDD"
+					item: { components: { "occultism:spirit_name": "Fenbellkyl" }, count: 1, id: "occultism:book_of_binding_bound_djinni" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0E4848D6BB235B93"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:wool)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2A6A781D33AD3E21"
+					item: { count: 1, id: "minecraft:slime_ball" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "70336ED259E43C08"
+					item: { count: 1, id: "minecraft:paper" }
+					type: "item"
+				}
+				{
+					icon: {
+						components: {
+							"ftbquests:icon": "occultism:item/advancement/mummy_icon"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "1B8A7E97F05BD2F3"
+					observe_type: 5
+					timer: 0L
+					to_observe: "occultism:mummy_familiar"
+					type: "observation"
+				}
+			]
+			x: 9.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7132F83EAF2315A9"]
+			icon: {
+				components: {
+					"ftbquests:icon": "occultism:textures/gui/book/familiar_fairy.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.3d
+			id: "104346132394F534"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4E1FB5828DD0DDDC"
+					table_id: 5583988742291394154L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "37CE1FEDD96E4E2E"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "42D3A8B26B2730A6"
+					item: { components: { "occultism:spirit_name": "Karnrinnrinne" }, count: 1, id: "occultism:book_of_binding_bound_djinni" }
+					type: "item"
+				}
+				{
+					id: "22DE4859C469CD1F"
+					item: { count: 1, id: "minecraft:dragon_breath" }
+					type: "item"
+				}
+				{
+					id: "25C5EC83F47919EC"
+					item: { count: 1, id: "minecraft:ghast_tear" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "24650777CD5DED60"
+					item: { count: 1, id: "minecraft:gunpowder" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "176DDEC55952AFD9"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					icon: {
+						components: {
+							"ftbquests:icon": "occultism:item/advancement/fairy_icon"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "2D67F2D2C7628DCE"
+					observe_type: 5
+					timer: 0L
+					to_observe: "occultism:fairy_familiar"
+					type: "observation"
+				}
+			]
+			x: 9.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7132F83EAF2315A9"]
+			icon: {
+				components: {
+					"ftbquests:icon": "occultism:textures/gui/book/familiar_headless_ratman.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.3d
+			id: "12079F884F20333B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0B3E3DB9C6FC5BD0"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "5EDC2EA2313359A0"
+					item: { components: { "occultism:spirit_name": "Yngdellzur" }, count: 1, id: "occultism:book_of_binding_bound_djinni" }
+					type: "item"
+				}
+				{
+					id: "5949E3A9AD8DA851"
+					item: { count: 1, id: "minecraft:stick" }
+					type: "item"
+				}
+				{
+					id: "02C47043B5321DFC"
+					item: { count: 1, id: "minecraft:wheat" }
+					type: "item"
+				}
+				{
+					id: "7061EB0FC03D3BE5"
+					item: { count: 1, id: "minecraft:carved_pumpkin" }
+					type: "item"
+				}
+				{
+					id: "6C420C42DDC28D5B"
+					item: { count: 1, id: "minecraft:hay_block" }
+					type: "item"
+				}
+				{
+					icon: {
+						components: {
+							"ftbquests:icon": "occultism:item/advancement/headless_icon"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "61E9EA3DD35470B0"
+					observe_type: 5
+					timer: 0L
+					to_observe: "occultism:headless_familiar"
+					type: "observation"
+				}
+			]
+			x: 10.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["11942EEE3CAD9FE3"]
+			id: "04BA12202C50AB27"
+			rewards: [{
+				id: "36DEB48686A14163"
+				item: {
+					count: 1
+					id: "occultism:purified_ink"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5FAF7F68F84AB89F"
+				item: { count: 1, id: "occultism:book_of_binding_djinni" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["11942EEE3CAD9FE3"]
+			id: "0B1004AFD9B03215"
+			tasks: [{
+				id: "54946C5AC4327431"
+				item: { count: 1, id: "occultism:book_of_binding_foliot" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["11942EEE3CAD9FE3"]
+			id: "368F926EFAB43A7C"
+			rewards: [{
+				id: "498DBA8162FF23B1"
+				item: {
+					count: 1
+					id: "occultism:awakened_feather"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5D05C71FCFD10638"
+				item: { count: 1, id: "occultism:book_of_binding_marid" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["11942EEE3CAD9FE3"]
+			id: "09277F217A420697"
+			rewards: [{
+				id: "471355D60269E95E"
+				item: {
+					count: 1
+					id: "occultism:taboo_book"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5F1D92C462802E1A"
+				item: { count: 1, id: "occultism:book_of_binding_afrit" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 4.0d
+		}
+	]
+}

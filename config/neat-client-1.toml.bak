@@ -1,0 +1,38 @@
+[general]
+	max_distance = 30
+	max_distance_without_line_of_sight = 6
+	#Render if F1 is pressed
+	render_without_gui = false
+	height_above_mob = 0.6
+	draw_background = true
+	background_padding = 2
+	background_height = 6
+	health_bar_height = 4
+	plate_size = 25
+	plate_size_boss = 50
+	show_attributes = true
+	show_armor = true
+	#Condense 5 iron icons into 1 diamond icon
+	group_armor = true
+	#Color health bar by type instead of health percentage
+	color_health_bar_by_type = false
+	#Text color in hex code format
+	text_color = "FFFFFF"
+	hp_text_height = 14
+	show_max_hp = true
+	show_current_hp = true
+	show_hp_percentage = true
+	#Whether bars on passive mobs should be shown
+	show_on_passive = true
+	#Whether bars on hostile mobs should be shown (does not include bosses)
+	show_on_hostile = true
+	display_on_players = true
+	display_on_bosses = true
+	only_health_bar_for_target = false
+	show_entity_full_health = false
+	show_debug_with_f3 = true
+	show_entity_name = true
+	#Disables the rendering of the vanilla name tag
+	disable_name_tag = false
+	#Blacklist uses entity IDs, not their display names. Use F3 to see them in the Neat bar.
+	blacklist = ["minecraft:shulker", "minecraft:armor_stand", "minecraft:cod", "minecraft:salmon", "minecraft:pufferfish", "minecraft:tropical_fish", "minecraft:tadpole"]

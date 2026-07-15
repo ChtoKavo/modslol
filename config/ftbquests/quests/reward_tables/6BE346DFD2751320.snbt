@@ -1,0 +1,114 @@
+{
+	id: "6BE346DFD2751320"
+	loot_size: 1
+	order_index: 130
+	rewards: [
+		{
+			id: "34EBE7BC7B12954E"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:astral_fruit"
+			}
+			weight: 90.0f
+		}
+		{
+			id: "2BE16762725C41DF"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:soul_crystal"
+			}
+			weight: 70.0f
+		}
+		{
+			id: "3CFD15543A49598A"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:darkest_scroll"
+			}
+			weight: 40.0f
+		}
+		{
+			count: 3
+			id: "31D39754E29E4985"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:earth_heart_fragment"
+			}
+			weight: 100.0f
+		}
+		{
+			id: "24D2CD0016B8F8BA"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:evil_essence"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "34A6A50394B11901"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:ichor_droplet"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "01356972A1AB2772"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:enchanted_astral_fruit"
+			}
+			weight: 0.01f
+		}
+		{
+			id: "01676EBCB8976DF3"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:bless_stone"
+			}
+			weight: 0.001f
+		}
+		{
+			count: 2
+			id: "3BE8DE24F43EFF5E"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:spellstone_debris"
+			}
+			weight: 60.0f
+		}
+		{
+			id: "1FC935EC7F048573"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:enchantment_transposer"
+			}
+			weight: 30.0f
+		}
+		{
+			count: 3
+			id: "14541AB99937B318"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:etherium_nugget"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "7A88648937E039C0"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:recall_potion"
+			}
+			weight: 80.0f
+		}
+		{
+			id: "2BE134B1C3F06EF0"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:cosmic_cake"
+			}
+			weight: 5.0f
+		}
+	]
+}

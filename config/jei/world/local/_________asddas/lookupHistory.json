@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"clavis:lock_pick"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"reanimal:quill"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

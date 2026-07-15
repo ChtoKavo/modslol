@@ -1,0 +1,998 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "3B4F1FFA59E48786"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/invisibility.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "3B4F1FFA59E48786"
+	images: [{
+		height: 1.0d
+		image: "ftbquests:textures/gui/shop.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: 0.0d
+		y: -2.0d
+	}]
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			icon: {
+				id: "minecraft:cooked_beef"
+			}
+			id: "6557CB9D9A77673D"
+			rewards: [{
+				auto: "enabled"
+				count: 6
+				id: "20A1F595AE60FA29"
+				item: {
+					count: 1
+					id: "minecraft:cooked_beef"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "1E76F9950F34C031"
+				item: { count: 1, id: "minecraft:rotten_flesh" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "irons_spellbooks:epic_ink"
+			}
+			id: "111C300E96C3EED9"
+			rewards: [{
+				auto: "enabled"
+				id: "5BE5EAA49C8303BB"
+				item: {
+					count: 1
+					id: "irons_spellbooks:epic_ink"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "798F41C33E82421E"
+				item: { count: 1, id: "irons_spellbooks:arcane_essence" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "irons_spellbooks:legendary_ink"
+			}
+			id: "0E3D7A57A86E4E7D"
+			rewards: [{
+				auto: "enabled"
+				id: "3B5A483433E54E5F"
+				item: {
+					count: 1
+					id: "irons_spellbooks:legendary_ink"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 5L
+				id: "6E2F1159DF1FED9E"
+				item: { count: 1, id: "irons_spellbooks:ancient_knowledge_fragment" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "irons_spellbooks:rare_ink"
+			}
+			id: "4CABCEC6B4BBF060"
+			rewards: [{
+				auto: "enabled"
+				id: "77F9120955FF7104"
+				item: {
+					count: 1
+					id: "irons_spellbooks:rare_ink"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				id: "21A571378BCEA4A8"
+				item: { count: 1, id: "irons_spellbooks:lightning_bottle" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "irons_spellbooks:uncommon_ink"
+			}
+			id: "16A55CEE45F3B6B0"
+			rewards: [{
+				auto: "enabled"
+				id: "5791A38DAD004354"
+				item: {
+					count: 1
+					id: "irons_spellbooks:uncommon_ink"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 3L
+				id: "3BA23059AA7C32E8"
+				item: { count: 1, id: "irons_spellbooks:shriving_stone" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "minecraft:iron_helmet"
+			}
+			id: "561DDCE74C265344"
+			rewards: [{
+				auto: "enabled"
+				id: "219C78F3D461A678"
+				item: {
+					components: {
+						"tiered:tiered_modifier": "tiered:standard_armors/epic"
+					}
+					count: 1
+					id: "minecraft:iron_helmet"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "60D73A2970034833"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "mynethersdelight:nether_burger"
+			}
+			id: "22909ADBDD9D3FE3"
+			rewards: [{
+				auto: "enabled"
+				count: 2
+				id: "0A6A55F95DAE4095"
+				item: {
+					count: 1
+					id: "mynethersdelight:nether_burger"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "7B3895281BD80C6C"
+				item: { count: 1, id: "minecraft:gold_ingot" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "minecraft:spectral_arrow"
+			}
+			id: "40B7199362ADC24D"
+			rewards: [{
+				auto: "enabled"
+				count: 12
+				id: "716C6E48E9451E6E"
+				item: {
+					count: 1
+					id: "minecraft:spectral_arrow"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "1B8E0C7606A0D011"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "apothic_enchanting:extraction_tome"
+			}
+			id: "14793D6B1C29DEF0"
+			rewards: [{
+				id: "63B4449C26529D59"
+				item: {
+					count: 1
+					id: "apothic_enchanting:extraction_tome"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				id: "5075331F183CADB5"
+				item: { count: 1, id: "minecraft:netherite_scrap" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "apothic_enchanting:glowing_hellshelf"
+			}
+			id: "511E6FF0C3A65C7D"
+			rewards: [{
+				auto: "enabled"
+				id: "679EB67C4D1A50C6"
+				item: {
+					count: 1
+					id: "apothic_enchanting:glowing_hellshelf"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 48L
+				id: "369DE6584BDAE882"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "apothic_enchanting:echoing_sculkshelf"
+			}
+			id: "54D95519B1CE6990"
+			rewards: [{
+				auto: "enabled"
+				id: "2FFBACDEF73FA468"
+				item: {
+					count: 1
+					id: "apothic_enchanting:echoing_sculkshelf"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "02EE36634482BBF2"
+				item: { count: 1, id: "minecraft:ancient_debris" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "673EF6A2D9721FA2"
+			rewards: [{
+				auto: "enabled"
+				count: 8
+				id: "2E0455A2D3D3B79D"
+				item: {
+					count: 1
+					id: "minecraft:diamond"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				id: "0EA076C0CCE42828"
+				item: { count: 1, id: "minecraft:ancient_debris" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			can_repeat: false
+			id: "174215D95A76B88F"
+			rewards: [{
+				auto: "enabled"
+				id: "364044CB9C161720"
+				item: {
+					components: {
+						"minecraft:repair_cost": 3
+						"minecraft:stored_enchantments": {
+							levels: {
+								"minecraft:density": 10
+								"more-mace-enchants:shockwave": 9
+								"more-mace-enchants:stun": 8
+							}
+						}
+					}
+					count: 1
+					id: "minecraft:enchanted_book"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "6C3A5C472BDD15F2"
+				item: { count: 1, id: "minecraft:heavy_core" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			can_repeat: false
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:item/enchanted_book/mending"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "78C415B2B378DA38"
+			rewards: [{
+				auto: "enabled"
+				id: "0FBEC1206DC15059"
+				item: {
+					components: {
+						"minecraft:stored_enchantments": {
+							levels: {
+								"minecraft:mending": 1
+							}
+						}
+					}
+					count: 1
+					id: "minecraft:enchanted_book"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				id: "2D50199BCC6A9E0A"
+				item: { count: 1, id: "minecraft:heart_of_the_sea" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				components: {
+					"minecraft:ominous_bottle_amplifier": 4
+				}
+				id: "minecraft:ominous_bottle"
+			}
+			id: "20E8758734D51510"
+			rewards: [{
+				auto: "enabled"
+				id: "0229FA36B09B7248"
+				item: {
+					components: {
+						"minecraft:ominous_bottle_amplifier": 4
+					}
+					count: 1
+					id: "minecraft:ominous_bottle"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "4BCD58BE1ED50014"
+				item: { count: 1, id: "minecraft:trial_key" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "ends_delight:steamed_dragon_egg"
+			}
+			id: "63FD674404FECFAD"
+			rewards: [{
+				id: "56299986D2F8D4B1"
+				item: {
+					count: 1
+					id: "ends_delight:steamed_dragon_egg"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "02BAEE70F6EB02BB"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				components: {
+					"minecraft:entity_data": {
+						AbsorptionAmount: 0.0f
+						Air: 300s
+						AngerTime: 0
+						ArmorDropChances: [
+							0.085f
+							0.085f
+							0.085f
+							0.085f
+						]
+						ArmorItems: [
+							{ }
+							{ }
+							{ }
+							{ }
+						]
+						Brain: {
+							memories: { }
+						}
+						CanPickUpLoot: 0b
+						DeathTime: 0s
+						FallDistance: 0.233632f
+						FallFlying: 0b
+						Fire: -1s
+						HandDropChances: [
+							0.085f
+							0.085f
+						]
+						HandItems: [
+							{ }
+							{ }
+						]
+						Health: 46.195087f
+						HurtByTimestamp: 738
+						HurtTime: 0s
+						Invulnerable: 0b
+						LeftHanded: 0b
+						Motion: [
+							0.0247513698822762d
+							-0.230527368912964d
+							-0.056035084588848975d
+						]
+						NeoForgeData: { }
+						OnGround: 0b
+						Owner: [I;
+							403480226
+							1716406423
+							-1417162269
+							999323945
+						]
+						PersistenceRequired: 0b
+						PortalCooldown: 0
+						Pos: [
+							-304.56005500234505d
+							73.76636799395752d
+							-589.7619069668831d
+						]
+						Rotation: [
+							242.96536f
+							0.0f
+						]
+						UUID: [I;
+							960348005
+							-1830730898
+							-1486923188
+							1336815674
+						]
+						attributes: [
+							{
+								base: 0.08d
+								id: "minecraft:generic.gravity"
+							}
+							{
+								base: 0.24d
+								id: "minecraft:generic.movement_speed"
+							}
+							{
+								base: 65.75849056243896d
+								id: "minecraft:generic.max_health"
+							}
+							{
+								base: 0.0d
+								id: "minecraft:generic.oxygen_bonus"
+							}
+							{
+								base: 0.1d
+								id: "caelus:fall_flying"
+							}
+							{
+								base: 1.9447933435440063d
+								id: "minecraft:generic.armor"
+							}
+							{
+								base: 0.6d
+								id: "minecraft:generic.step_height"
+							}
+						]
+						dd_scaled: 1b
+						id: "endermanoverhaul:hammerhead_pet_enderman"
+						"neoforge:attachments": {
+							"accessories:inventory_holder": { }
+							"artifacts:ability_toggles": [ ]
+							"champions:champion_attachment": {
+								affixes: [ ]
+								tier: 0
+							}
+						}
+					}
+				}
+				id: "endermanoverhaul:ancient_pearl"
+			}
+			id: "5338D1319240125D"
+			rewards: [{
+				auto: "enabled"
+				id: "06C13296835F1E94"
+				item: {
+					count: 1
+					id: "endermanoverhaul:ancient_pearl"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				id: "02151EA4465B69F3"
+				item: { count: 1, id: "minecraft:ancient_debris" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "minersdelight:plate_of_glazed_arachnid_limbs"
+			}
+			id: "709319FABF1037BB"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "68A0A751A2DCFA8D"
+				item: {
+					count: 1
+					id: "minersdelight:plate_of_glazed_arachnid_limbs"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "6F3482A50694700A"
+				item: { count: 1, id: "born_in_chaos_v1:corpse_maggot" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "irons_jewelry:sapphire"
+			}
+			id: "3EC2E71DD94FB97F"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "4C8BE5E53C3E1DC4"
+					item: {
+						count: 1
+						id: "irons_jewelry:ruby"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "78F6CAB30867B701"
+					item: {
+						count: 1
+						id: "irons_jewelry:sapphire"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "2917F22CF07B49B2"
+					item: {
+						count: 1
+						id: "irons_jewelry:topaz"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "555BA9F14AB24397"
+					item: {
+						count: 1
+						id: "irons_jewelry:moonstone"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "42549EAF20B45769"
+					item: {
+						count: 1
+						id: "irons_jewelry:peridot"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "690F90B308316A74"
+					item: {
+						count: 1
+						id: "irons_jewelry:onyx"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "2DDE5BD1F909CD5B"
+					item: {
+						count: 1
+						id: "irons_jewelry:garnet"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "54CBC196790E7C72"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "connectedglass:clear_glass"
+			}
+			id: "1B5527481A0A7265"
+			rewards: [{
+				auto: "enabled"
+				count: 32
+				id: "74AC721E8BE49BA3"
+				item: {
+					count: 1
+					id: "connectedglass:clear_glass"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "797151184CA0DE1C"
+				item: { count: 1, id: "minecraft:coal" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "minecraft:oak_log"
+			}
+			id: "15E67B673EF0B963"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "77370091923022B2"
+				table_id: 7512677200079519777L
+				type: "choice"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				id: "21E73879052C8725"
+				item: { count: 1, id: "minecraft:iron_axe" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			can_repeat: false
+			icon: {
+				components: {
+					"ftbquests:icon": "cataclysm:textures/mob_effect/blazing_brand.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 0.9d
+			id: "3B0CDFA5451B8F27"
+			rewards: [{
+				auto: "no_toast"
+				command: "/puffish_skills skills reset @s puffish_skills:skilltree"
+				icon: {
+					components: {
+						"ftbquests:icon": "cataclysm:textures/mob_effect/blazing_brand.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "594B8E9DDA711878"
+				permission_level: 2
+				type: "command"
+			}]
+			shape: "diamond"
+			size: 2.5d
+			tasks: [{
+				consume_items: true
+				id: "366AD37F6402C6AA"
+				item: { count: 1, id: "minecraft:netherite_scrap" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "minecraft:phantom_membrane"
+			}
+			id: "27AB32FBC5A28027"
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "7E5295BD11C3EAA5"
+				item: {
+					count: 1
+					id: "minecraft:phantom_membrane"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "4A8EFB1FB1822C27"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "launchers_and_arrows:homing_arrow"
+			}
+			id: "3B9D2B049892385D"
+			rewards: [{
+				auto: "enabled"
+				count: 8
+				id: "60C7476B58AB1044"
+				item: {
+					count: 1
+					id: "launchers_and_arrows:homing_arrow"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				id: "0260628B8DAD6630"
+				item: { count: 1, id: "irons_spellbooks:uncommon_ink" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "born_in_chaos_v1:elixir_of_vampirism"
+			}
+			id: "090C7DD7DF1B7E05"
+			rewards: [{
+				auto: "enabled"
+				id: "5D3608DEF7A336B7"
+				item: {
+					count: 1
+					id: "born_in_chaos_v1:elixir_of_vampirism"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 5L
+				id: "318FE5931E540815"
+				item: { count: 1, id: "born_in_chaos_v1:dark_metal_nugget" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "create_sa:heap_of_experience"
+			}
+			id: "602C110BE79BA327"
+			rewards: [{
+				auto: "enabled"
+				count: 64
+				id: "0134555EC5FDB10D"
+				item: {
+					count: 1
+					id: "create_sa:heap_of_experience"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "424FF82BC8F85E82"
+				item: { count: 1, id: "minecraft:experience_bottle" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			icon: {
+				id: "iceandfire:dragonegg_amethyst"
+			}
+			id: "28FF288E192B6DCF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6428A0ACA477C95C"
+				table_id: 1118544905078648343L
+				type: "choice"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				id: "70204D8535DD8B38"
+				item: { count: 1, id: "cataclysm:abyssal_egg" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "born_in_chaos_v1:dark_atrium"
+			}
+			id: "660DF4721BC3818E"
+			rewards: [{
+				auto: "enabled"
+				id: "27D7D5B15D63963A"
+				item: {
+					count: 1
+					id: "born_in_chaos_v1:dark_atrium"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "1AD383E0B26274D5"
+				item: { count: 1, id: "born_in_chaos_v1:dark_metal_nugget" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "enigmaticlegacyplus:forbidden_fruit"
+			}
+			id: "0236104E51601D84"
+			rewards: [{
+				auto: "enabled"
+				id: "6533E019002FC84B"
+				item: {
+					count: 1
+					id: "enigmaticlegacyplus:redemption_potion"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				consume_items: true
+				id: "02D190F310509493"
+				item: { count: 1, id: "enigmaticlegacyplus:astral_dust" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			can_repeat: false
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "379267DC828E3DD9"
+			rewards: [{
+				auto: "enabled"
+				command: "/xp add @s 1395 points"
+				icon: {
+					id: "minecraft:experience_bottle"
+				}
+				id: "06B98BFA605EAB73"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: true
+				count: 3L
+				id: "61E93285368CC5C9"
+				item: { count: 1, id: "minecraft:echo_shard" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+	]
+}

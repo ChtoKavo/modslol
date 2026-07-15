@@ -1,0 +1,22 @@
+{
+	id: "7C8A08A6C66C8645"
+	loot_size: 1
+	order_index: 91
+	rewards: [
+		{
+			count: 16
+			id: "0A4100F5DF401857"
+			item: {
+				count: 1
+				id: "ends_delight:assorted_salad"
+			}
+		}
+		{
+			command: "/summon hybrid-aquatic:thresher_shark"
+			id: "756ECBDD8877A263"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

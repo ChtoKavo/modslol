@@ -1,0 +1,22 @@
+{
+	id: "57D905A54F98B618"
+	loot_size: 1
+	order_index: 115
+	rewards: [
+		{
+			command: "/summon irons_spellbooks:fire_boss"
+			id: "1A8076BD591758DE"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			count: 2
+			id: "18EE3E3683BF77E6"
+			item: {
+				count: 1
+				id: "irons_spellbooks:pyrium_ingot"
+			}
+		}
+	]
+}

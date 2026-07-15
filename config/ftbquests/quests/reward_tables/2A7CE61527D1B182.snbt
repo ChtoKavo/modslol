@@ -1,0 +1,22 @@
+{
+	id: "2A7CE61527D1B182"
+	loot_size: 1
+	order_index: 78
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "78811A9C1A5A9979"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "56826C278BD14250", item: { components: { "tiered:tiered_modifier": "tiered:standard_armors/epic" }, count: 1, id: "iceandfire:dragonsteel_fire_chestplate" } }
+		{
+			command: "/execute summon cataclysm:void_vortex summon cataclysm:void_vortex summon cataclysm:void_vortex run summon cataclysm:void_howitzer"
+			id: "31E2398D6B36755D"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

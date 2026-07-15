@@ -1,0 +1,22 @@
+{
+	id: "264BB2ADFBF64ED3"
+	loot_size: 1
+	order_index: 82
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "4EAC60BB4CF0BFB6"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "0029FF3B9D72A585", item: { components: { "tiered:tiered_modifier": "tiered:armors/extraterrestrial" }, count: 1, id: "iceandfire:dragonsteel_ice_helmet" } }
+		{
+			command: "/tp @e @s"
+			id: "25565EAA5BE52C16"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

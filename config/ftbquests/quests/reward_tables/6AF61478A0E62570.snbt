@@ -1,0 +1,29 @@
+{
+	id: "6AF61478A0E62570"
+	loot_size: 1
+	order_index: 54
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "127F487EB9C0824A"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			count: 2
+			id: "634E240C0461329A"
+			item: {
+				count: 1
+				id: "irons_spellbooks:cooldown_upgrade_orb"
+			}
+		}
+		{
+			command: "/effect give @s born_in_chaos_v1:living_bomb 15"
+			id: "07332AB49E934758"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

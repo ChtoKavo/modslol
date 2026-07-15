@@ -1,0 +1,22 @@
+{
+	id: "58320B8FD3DFBAF4"
+	loot_size: 1
+	order_index: 58
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "55467CB2CB86F857"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/summon mowziesmobs:frostmaw ~ ~ ~ {Health:2000f,CustomName:'{\"text\":\"ЛЕДОЧРЕВ ХАОСА\",\"color\":\"white\",\"bold\":true}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.armor\",base:20},{id:\"minecraft:generic.max_health\",base:1750}]}"
+			id: "4A2F22EDD9ED2644"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "7C2DFD1FC5AB5F0A", item: { components: { "tiered:tiered_modifier": "tiered:fishing_rods/extraterrestrial" }, count: 1, id: "minecraft:fishing_rod" } }
+	]
+}

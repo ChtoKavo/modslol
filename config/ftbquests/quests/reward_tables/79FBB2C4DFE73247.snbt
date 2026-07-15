@@ -1,0 +1,12 @@
+{
+	id: "79FBB2C4DFE73247"
+	loot_size: 1
+	order_index: 129
+	rewards: [{
+		command: "execute at @s run summon born_in_chaos_v1:lifestealer_true_form ~ ~ ~ {Health:1000.0f,attributes:[{id:\"minecraft:generic.max_health\",base:1000.0d},{id:\"minecraft:generic.attack_damage\",base:80.0d},{id:\"minecraft:generic.armor\",base:20.0d},{id:\"minecraft:generic.knockback_resistance\",base:1.0d}],PersistenceRequired:1b}"
+		id: "19F07FFF263F3FEC"
+		permission_level: 2
+		silent: true
+		type: "command"
+	}]
+}

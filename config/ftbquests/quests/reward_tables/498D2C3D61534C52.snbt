@@ -1,0 +1,15 @@
+{
+	id: "498D2C3D61534C52"
+	loot_size: 1
+	order_index: 123
+	rewards: [
+		{
+			command: "/summon iceandfire:ice_dragon ~ ~ ~ {AgeTicks:99999999,Health:1000f,attributes:[{id:\"minecraft:generic.max_health\",base:1000}],Variant:\"white\",PersistenceRequired:1b}"
+			id: "09256143FF1B9E4E"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "776474D89469C175", item: { count: 1, id: "enigmaticlegacyplus:the_cube" } }
+	]
+}

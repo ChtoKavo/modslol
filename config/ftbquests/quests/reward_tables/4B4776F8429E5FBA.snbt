@@ -1,0 +1,22 @@
+{
+	id: "4B4776F8429E5FBA"
+	loot_size: 1
+	order_index: 72
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "39CA90DA90D886A2"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "3BADCCAC264461EC", item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:oakskin", index: 0, level: 10, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" } }
+		{
+			command: "/summon gametechbcs_spellbooks:hard_dead_king ~ ~ ~ {Health:3000f,CustomName:'{\"text\":\"ЯРОСТНЫЙ МЁРТВЫЙ КОРОЛЬ ХАОСА\",\"color\":\"dark_red\",\"bold\":true}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.max_health\",base:3000}]}"
+			id: "50D3DBBC7F443807"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

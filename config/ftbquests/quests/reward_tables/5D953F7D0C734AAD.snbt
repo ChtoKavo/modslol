@@ -1,0 +1,15 @@
+{
+	id: "5D953F7D0C734AAD"
+	loot_size: 1
+	order_index: 90
+	rewards: [
+		{ id: "1964FF2A77F0F805", item: { components: { "irons_jewelry:jewelry_data": { parts: { "irons_jewelry:band_gem": "irons_jewelry:steel", "irons_jewelry:gem_pointy": "irons_jewelry:lapis" }, pattern: "irons_jewelry:improved_gemset_ring" }, "minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.improved_gemset_ring.item\",\"with\":[{\"translate\":\"material.irons_jewelry.lapis\"},{\"translate\":\"material.irons_jewelry.steel\"}]}" }, count: 1, id: "irons_jewelry:ring" } }
+		{
+			command: "/summon born_in_chaos_v1:phantom_creeper"
+			id: "3EC007D47B0BD134"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

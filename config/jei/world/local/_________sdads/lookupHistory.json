@@ -1,0 +1,13 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"quest_items:corrupted_grail"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:deep_see_crystal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:pharaohs_mask"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:magnificent_clam_shell"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:golden_lantern"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:frozen_skull"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:shackles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:silver_feather"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:skeletal_hand"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:steel_heart"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

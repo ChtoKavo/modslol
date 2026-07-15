@@ -1,0 +1,1 @@
+loot.modifiers.removeByName("irons_spellbooks:entity_drops/blaze_modifier");

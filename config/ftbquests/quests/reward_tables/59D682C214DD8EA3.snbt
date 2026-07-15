@@ -1,0 +1,22 @@
+{
+	id: "59D682C214DD8EA3"
+	loot_size: 1
+	order_index: 124
+	rewards: [
+		{
+			count: 5
+			id: "0F66708D3749E73F"
+			item: {
+				count: 1
+				id: "enigmaticlegacyplus:raw_etherium"
+			}
+		}
+		{
+			command: "/execute at @p positioned ~ ~15 ~ run summon irons_spellbooks:arrow_volley ~ ~10 ~ {rows:12,arrowsPerRow:50,Damage:100.0f,HasBeenShot:1b,Rotation:[0.0f,130.0f]}"
+			id: "39EDB4A4F3447F48"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

@@ -1,0 +1,15 @@
+{
+	id: "1053C49133634547"
+	loot_size: 1
+	order_index: 92
+	rewards: [
+		{
+			command: "/fill ~33 ~3 ~33 ~-33 ~-3 ~-33 minecraft:pointed_dripstone replace minecraft:grass_block"
+			id: "61390F9984C6F75D"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "64E6F1CB59ED1F0F", item: { count: 1, id: "irons_spellbooks:fireward_ring" } }
+	]
+}

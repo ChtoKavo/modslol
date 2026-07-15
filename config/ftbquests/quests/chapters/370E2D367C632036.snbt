@@ -1,0 +1,1409 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "370E2D367C632036"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/dragon_breath.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "370E2D367C632036"
+	images: [
+		{
+			height: 1.0d
+			image: "supplementaries:textures/mob_effect/flammable.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -1.091836734693878d
+		}
+		{
+			height: 1.0d
+			image: "occultism:textures/particle/snowflake.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			image: "irons_spellbooks:item/upgrade_orb_lightning"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			height: 5.0d
+			image: "iceandfire:textures/gui/main_menu/drawing_21.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: -10.5d
+			y: 1.0d
+		}
+		{
+			height: 3.0d
+			image: "iceandfire:textures/gui/main_menu/drawing_19.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: -4.5d
+			y: -4.4999999999999964d
+		}
+		{
+			height: 3.0d
+			image: "iceandfire:textures/gui/main_menu/drawing_9.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: -2.5d
+			y: -7.9999999999999964d
+		}
+		{
+			height: 3.0d
+			image: "iceandfire:textures/gui/main_menu/drawing_10.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 0.5d
+			y: -6.9999999999999964d
+		}
+		{
+			height: 3.0d
+			image: "iceandfire:textures/gui/main_menu/drawing_8.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 4.0d
+			y: -6.4999999999999964d
+		}
+		{
+			height: 2.0d
+			image: "iceandfire:textures/gui/main_menu/drawing_6.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 6.0d
+			y: -5.5d
+		}
+		{
+			height: 3.0d
+			image: "iceandfire:textures/gui/main_menu/drawing_11.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 8.2312925170068d
+			y: -8.5d
+		}
+		{
+			height: 3.0d
+			image: "iceandfire:textures/gui/main_menu/drawing_16.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 8.0d
+			y: -6.5d
+		}
+	]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4787CAA5A7C4F877"
+			tasks: [{
+				id: "120D0C78678568D0"
+				item: { count: 1, id: "iceandfire:dragonbone" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4787CAA5A7C4F877"]
+			id: "6DCDCC7BB169E8EB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E91D7A6503BBD06"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "iceandfire:ice_dragon"
+				id: "4EC2525006789874"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"16C1966C1387D059"
+				"7074CC8C7364C8E5"
+				"35A8B61E168838CC"
+			]
+			dependency_requirement: "one_completed"
+			id: "16F5343E990A1EF0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "71AECF911F4E3265"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1985C6276A8759E5"
+				item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonegg_red)item(iceandfire:dragonegg_green)item(iceandfire:dragonegg_bronze)item(iceandfire:dragonegg_gray)item(iceandfire:dragonegg_blue)item(iceandfire:dragonegg_white)item(iceandfire:dragonegg_sapphire)item(iceandfire:dragonegg_silver)item(iceandfire:dragonegg_electric)item(iceandfire:dragonegg_amethyst)item(iceandfire:dragonegg_copper)item(iceandfire:dragonegg_black))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4787CAA5A7C4F877"]
+			id: "058C9984DB2AE94D"
+			tasks: [{
+				id: "660416C8C930BFAB"
+				item: { count: 1, id: "iceandfire:dragon_seeker" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["058C9984DB2AE94D"]
+			id: "157586E3898CF415"
+			tasks: [{
+				id: "63334E386717C600"
+				item: { count: 1, id: "iceandfire:epic_dragon_seeker" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["157586E3898CF415"]
+			id: "7F64389F70FB8ACF"
+			tasks: [{
+				id: "5FDFA7DF38039A94"
+				item: { count: 1, id: "iceandfire:legendary_dragon_seeker" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["16F5343E990A1EF0"]
+			id: "64DBC3C6AC2D4CF0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "21B4A880909A82C1"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "1CC65035126840B2"
+					item: { count: 1, id: "iceandfire:dragon_stick" }
+					type: "item"
+				}
+				{
+					id: "7299CB251CEE0DFC"
+					item: { count: 1, id: "iceandfire:dragon_horn" }
+					type: "item"
+				}
+				{
+					id: "16EEBE6DD7E89B79"
+					item: { count: 1, id: "iceandfire:dragon_flute" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4A8F81FFE52FC4DD"
+					item: { count: 1, id: "iceandfire:dragon_meal" }
+					type: "item"
+				}
+				{
+					id: "5065F8B5CB1F8EE9"
+					item: { count: 1, id: "iceandfire:sickly_dragon_meal" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["64DBC3C6AC2D4CF0"]
+			id: "3A7880424C12FD5E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "46A57CEF6CD8E8A0"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "677ED7813F5F54C3"
+					item: { count: 1, id: "iceandfire:dragon_bone_block" }
+					type: "item"
+				}
+				{
+					count: 17L
+					id: "1AA397FA8AAAE77B"
+					item: { count: 1, id: "iceandfire:dragonforge_fire_brick" }
+					type: "item"
+				}
+				{
+					id: "5A0DDDD6602E6AE2"
+					item: { count: 1, id: "iceandfire:dragonforge_fire_input" }
+					type: "item"
+				}
+				{
+					id: "76707F5068063909"
+					item: { count: 1, id: "iceandfire:dragonforge_fire_core_disabled" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4F5FD72FBA074D04"]
+			id: "742C67C45882AD9C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3149C32E313A70A3"
+					table_id: 5583988742291394154L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "211522B407AD65B3"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "70EACCFA6A309061"
+					item: { count: 1, id: "iceandfire:dragonsteel_fire_helmet" }
+					type: "item"
+				}
+				{
+					id: "448EFEA8426B3AA7"
+					item: { count: 1, id: "iceandfire:dragonsteel_fire_chestplate" }
+					type: "item"
+				}
+				{
+					id: "2FC4FEA017DD2E1F"
+					item: { count: 1, id: "iceandfire:dragonsteel_fire_leggings" }
+					type: "item"
+				}
+				{
+					id: "35B3AA9E1FF1FE7A"
+					item: { count: 1, id: "iceandfire:dragonsteel_fire_boots" }
+					type: "item"
+				}
+			]
+			x: 11.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4F5FD72FBA074D04"]
+			id: "02391BBE2727F60A"
+			tasks: [{
+				id: "201D558539649F98"
+				item: { count: 1, id: "iceandfire:dragonsteel_fire_sword" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["16F5343E990A1EF0"]
+			id: "7DF30E8C8D732948"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6DC783598264B23B"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "2A948BB300837EF7"
+					item: { count: 1, id: "iceandfire:dragonarmor_copper_head" }
+					type: "item"
+				}
+				{
+					id: "40176F4EED8E624F"
+					item: { count: 1, id: "iceandfire:dragonarmor_copper_neck" }
+					type: "item"
+				}
+				{
+					id: "7156B02711E82EF8"
+					item: { count: 1, id: "iceandfire:dragonarmor_copper_body" }
+					type: "item"
+				}
+				{
+					id: "15AE5F81C1C4D3E6"
+					item: { count: 1, id: "iceandfire:dragonarmor_copper_tail" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16F5343E990A1EF0"]
+			id: "1164860E4A285B5B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7FB97AB088F751F4"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "4BD0524265707510"
+					item: { count: 1, id: "iceandfire:dragonarmor_iron_head" }
+					type: "item"
+				}
+				{
+					id: "6E40669F57C06C78"
+					item: { count: 1, id: "iceandfire:dragonarmor_iron_neck" }
+					type: "item"
+				}
+				{
+					id: "3932CADC09091D6A"
+					item: { count: 1, id: "iceandfire:dragonarmor_iron_body" }
+					type: "item"
+				}
+				{
+					id: "3C861E9B472EF8B8"
+					item: { count: 1, id: "iceandfire:dragonarmor_iron_tail" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16F5343E990A1EF0"]
+			id: "60CBE27A9B7082AC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3BFAFDD9850EB827"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "23C18EC355D143A5"
+					item: { count: 1, id: "iceandfire:dragonarmor_silver_head" }
+					type: "item"
+				}
+				{
+					id: "6AB2BC17B2D9EAC5"
+					item: { count: 1, id: "iceandfire:dragonarmor_silver_neck" }
+					type: "item"
+				}
+				{
+					id: "344B80571F030E80"
+					item: { count: 1, id: "iceandfire:dragonarmor_silver_body" }
+					type: "item"
+				}
+				{
+					id: "2B43CFA6E7010811"
+					item: { count: 1, id: "iceandfire:dragonarmor_silver_tail" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["16F5343E990A1EF0"]
+			id: "24F73C6F1467CC28"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "17D2DA43A71B87D8"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "43E7E5D0A60B6B6E"
+					item: { count: 1, id: "iceandfire:dragonarmor_gold_head" }
+					type: "item"
+				}
+				{
+					id: "57A6E2498E3E4198"
+					item: { count: 1, id: "iceandfire:dragonarmor_gold_neck" }
+					type: "item"
+				}
+				{
+					id: "062AF1AFAD84C63C"
+					item: { count: 1, id: "iceandfire:dragonarmor_gold_body" }
+					type: "item"
+				}
+				{
+					id: "351CFA75F66BC160"
+					item: { count: 1, id: "iceandfire:dragonarmor_gold_tail" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16F5343E990A1EF0"]
+			id: "0DC36CE3DD72A5BD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "16D66B0438BF5CA1"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "7D1222D6D3FC80D7"
+					item: { count: 1, id: "iceandfire:dragonarmor_diamond_head" }
+					type: "item"
+				}
+				{
+					id: "48747E68439E00EF"
+					item: { count: 1, id: "iceandfire:dragonarmor_diamond_neck" }
+					type: "item"
+				}
+				{
+					id: "5A2560BC45EE93CF"
+					item: { count: 1, id: "iceandfire:dragonarmor_diamond_body" }
+					type: "item"
+				}
+				{
+					id: "3413FAD51CDCC05A"
+					item: { count: 1, id: "iceandfire:dragonarmor_diamond_tail" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"0DC36CE3DD72A5BD"
+				"16F5343E990A1EF0"
+			]
+			id: "46679A96B48D1276"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "18C976EBED1E8A10"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "3A305F00535ED91D"
+					item: { count: 1, id: "iceandfire:dragonarmor_netherite_head" }
+					type: "item"
+				}
+				{
+					id: "798DBB4BD9F021D3"
+					item: { count: 1, id: "iceandfire:dragonarmor_netherite_neck" }
+					type: "item"
+				}
+				{
+					id: "26E8B44462B0194F"
+					item: { count: 1, id: "iceandfire:dragonarmor_netherite_body" }
+					type: "item"
+				}
+				{
+					id: "0458CA61196946F3"
+					item: { count: 1, id: "iceandfire:dragonarmor_netherite_tail" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F5FD72FBA074D04"]
+			id: "683CAE5C8DDFBA0F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "71239C2BD68E8517"
+					table_id: 5583988742291394154L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "17E6C47D2082AC74"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6E17A4A204B04C64"
+					item: { count: 1, id: "iceandfire:dragonarmor_dragon_steel_fire_head" }
+					type: "item"
+				}
+				{
+					id: "1CA643958EC67ED9"
+					item: { count: 1, id: "iceandfire:dragonarmor_dragon_steel_fire_neck" }
+					type: "item"
+				}
+				{
+					id: "501132DFD31F77C5"
+					item: { count: 1, id: "iceandfire:dragonarmor_dragon_steel_fire_body" }
+					type: "item"
+				}
+				{
+					id: "130DDCD9524109E5"
+					item: { count: 1, id: "iceandfire:dragonarmor_dragon_steel_fire_tail" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7A17266AF80EEDF4"]
+			id: "0C26FCBAB092FBD2"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "38B5F21AE23EC417"
+					table_id: 5583988742291394154L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "085EB04EB2FB3118"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5341522865B750F9"
+					item: { count: 1, id: "iceandfire:dragonarmor_dragon_steel_ice_head" }
+					type: "item"
+				}
+				{
+					id: "3104154E841410AA"
+					item: { count: 1, id: "iceandfire:dragonarmor_dragon_steel_ice_neck" }
+					type: "item"
+				}
+				{
+					id: "195F54E92B4878AB"
+					item: { count: 1, id: "iceandfire:dragonarmor_dragon_steel_ice_body" }
+					type: "item"
+				}
+				{
+					id: "736C1146FBD664F6"
+					item: { count: 1, id: "iceandfire:dragonarmor_dragon_steel_ice_tail" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4787CAA5A7C4F877"]
+			id: "06B83431AB324C10"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7D4A9D212418597C"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "iceandfire:fire_dragon"
+				id: "59B2D1B60919D6E6"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4787CAA5A7C4F877"]
+			id: "720767FB7D7DB57A"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1CC8969230E30321"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "iceandfire:lightning_dragon"
+				id: "60BE1435244C9A98"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["06B83431AB324C10"]
+			id: "016490AFAF677BC2"
+			tasks: [{
+				count: 24L
+				id: "2F3D46CF5C27420C"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(iceandfire:scales/dragon/fire)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6DCDCC7BB169E8EB"]
+			id: "21C7BC5A3C9733AD"
+			tasks: [{
+				count: 24L
+				id: "629E1B1BF0D2F65A"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(iceandfire:scales/dragon/ice)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["720767FB7D7DB57A"]
+			id: "219A49F128DB1964"
+			tasks: [{
+				count: 24L
+				id: "1CEEA244C09B2DBD"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(iceandfire:scales/dragon/lightning)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["016490AFAF677BC2"]
+			id: "35A8B61E168838CC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "168C1AAF1C34EFD7"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4E4B56AB84BDAC60"
+				item: { count: 1, id: "iceandfire:fire_dragon_blood" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["21C7BC5A3C9733AD"]
+			id: "7074CC8C7364C8E5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "29487F149960ABCC"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "638E831CA4A9A535"
+				item: { count: 1, id: "iceandfire:ice_dragon_blood" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["219A49F128DB1964"]
+			id: "16C1966C1387D059"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "787E874DFBBD03D7"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "47DB1102645492E1"
+				item: { count: 1, id: "iceandfire:lightning_dragon_blood" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["64DBC3C6AC2D4CF0"]
+			id: "3586A55466998627"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7916CD53BC9137DD"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "70E253D171303F02"
+					item: { count: 1, id: "iceandfire:dragon_bone_block" }
+					type: "item"
+				}
+				{
+					count: 17L
+					id: "073644AEF47278AE"
+					item: { count: 1, id: "iceandfire:dragonforge_ice_brick" }
+					type: "item"
+				}
+				{
+					id: "03852924B2C6C667"
+					item: { count: 1, id: "iceandfire:dragonforge_ice_input" }
+					type: "item"
+				}
+				{
+					id: "7160C498B67039D3"
+					item: { count: 1, id: "iceandfire:dragonforge_ice_core_disabled" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["64DBC3C6AC2D4CF0"]
+			id: "54FC486759BE8E6B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4852D2320C08D76A"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "6F169E0C4632B6D8"
+					item: { count: 1, id: "iceandfire:dragon_bone_block" }
+					type: "item"
+				}
+				{
+					count: 17L
+					id: "00A99A8E52D835A7"
+					item: { count: 1, id: "iceandfire:dragonforge_lightning_brick" }
+					type: "item"
+				}
+				{
+					id: "346C78CA616DE108"
+					item: { count: 1, id: "iceandfire:dragonforge_lightning_input" }
+					type: "item"
+				}
+				{
+					id: "0947EDBB66AAA300"
+					item: { count: 1, id: "iceandfire:dragonforge_lightning_core_disabled" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3A7880424C12FD5E"]
+			id: "4F5FD72FBA074D04"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "103B9A7F1EDBA241"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1C3B1F8E57691492"
+				item: { count: 1, id: "iceandfire:dragonsteel_fire_ingot" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3586A55466998627"]
+			id: "7A17266AF80EEDF4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "24D2808DC0DB08CC"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "51FA02D2F53571FE"
+				item: { count: 1, id: "iceandfire:dragonsteel_ice_ingot" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["54FC486759BE8E6B"]
+			id: "03E6601A3D16C474"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4AF815001F59BB43"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2AEE580C38799452"
+				item: { count: 1, id: "iceandfire:dragonsteel_lightning_ingot" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7A17266AF80EEDF4"]
+			id: "4933B2DC8D4A2D9F"
+			tasks: [{
+				id: "0EEFD759E11B7ECE"
+				item: { count: 1, id: "iceandfire:dragonsteel_ice_sword" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["03E6601A3D16C474"]
+			id: "4CC334CFE9233613"
+			tasks: [{
+				id: "7480F6813C6A8F8D"
+				item: { count: 1, id: "iceandfire:dragonsteel_lightning_sword" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7A17266AF80EEDF4"]
+			id: "3C83A9BC3299DB58"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6370F551ECF7B1D5"
+					table_id: 5583988742291394154L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "44A19163F2FC1BD7"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2936784322FC16FC"
+					item: { count: 1, id: "iceandfire:dragonsteel_ice_helmet" }
+					type: "item"
+				}
+				{
+					id: "10894C086998331B"
+					item: { count: 1, id: "iceandfire:dragonsteel_ice_chestplate" }
+					type: "item"
+				}
+				{
+					id: "79591A7D5346F407"
+					item: { count: 1, id: "iceandfire:dragonsteel_ice_leggings" }
+					type: "item"
+				}
+				{
+					id: "13959F8EB7B35BCF"
+					item: { count: 1, id: "iceandfire:dragonsteel_ice_boots" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["35A8B61E168838CC"]
+			id: "2C05B09C23B04050"
+			tasks: [{
+				id: "6B1669ED3CFA2738"
+				item: { count: 1, id: "iceandfire:dragonbone_sword_fire" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7074CC8C7364C8E5"]
+			id: "57DB7F3E98D9F9F1"
+			tasks: [{
+				id: "4935ECDF99FEFE98"
+				item: { count: 1, id: "iceandfire:dragonbone_sword_ice" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["16C1966C1387D059"]
+			id: "077A5B6F3576156D"
+			rewards: [{
+				auto: "invisible"
+				command: "/summon minecraft:lightning_bolt ~50 ~-5 ~50"
+				id: "7525B5C6FDBF708B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "53E0E507F08EFC81"
+				item: { count: 1, id: "iceandfire:dragonbone_sword_lightning" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7074CC8C7364C8E5"]
+			id: "7A399C16D6C2C83B"
+			tasks: [{
+				id: "2611E213FB7F4B8A"
+				item: { count: 1, id: "iceandfire:summoning_crystal_ice" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["35A8B61E168838CC"]
+			id: "53D3799F337E8E62"
+			tasks: [{
+				id: "78E2DF2168ABF603"
+				item: { count: 1, id: "iceandfire:summoning_crystal_fire" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["16C1966C1387D059"]
+			id: "4DB7F160DFA204AD"
+			tasks: [{
+				id: "6313079F000AD143"
+				item: { count: 1, id: "iceandfire:summoning_crystal_lightning" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "iceandfire:hydra_fang"
+			}
+			id: "633EE9E1AC43676A"
+			tasks: [{
+				icon: {
+					id: "iceandfire:hydra_fang"
+				}
+				id: "0769D133E90A33A5"
+				observe_type: 5
+				timer: 0L
+				to_observe: "iceandfire:hydra"
+				type: "observation"
+			}]
+			x: -4.5d
+			y: -7.9999999999999964d
+		}
+		{
+			dependencies: ["633EE9E1AC43676A"]
+			id: "5691C0B09EAEF8BE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6DE4545E43B56670"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "iceandfire:hydra"
+				id: "187ECDAD544E2E8A"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.5d
+			y: -6.4999999999999964d
+		}
+		{
+			dependencies: ["5691C0B09EAEF8BE"]
+			id: "03634179A473E74F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "59E5E355BBDE2496"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0899810D4C3AC3B2"
+				item: { count: 1, id: "iceandfire:hydra_heart" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -5.0d
+		}
+		{
+			id: "2F19185280D23F8C"
+			tasks: [{
+				icon: {
+					id: "minecraft:cracked_stone_bricks"
+				}
+				id: "0AF3955CD5664943"
+				structure: "iceandfire:gorgon_temple"
+				type: "structure"
+			}]
+			x: -2.0d
+			y: -7.9999999999999964d
+		}
+		{
+			dependencies: ["2F19185280D23F8C"]
+			id: "62A19FA9ADF1991B"
+			tasks: [{
+				id: "5560C07C819F2A81"
+				item: { count: 1, id: "iceandfire:blindfold" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -6.4999999999999964d
+		}
+		{
+			dependencies: ["62A19FA9ADF1991B"]
+			id: "2060B402DF31C91F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2F055D41DF42D9C8"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "iceandfire:gorgon"
+				id: "674CF04EC329AE77"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: -5.0d
+		}
+		{
+			id: "0F689981FE79D8C0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7B5EA004D8F1FAC4"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "iceandfire:siren"
+				id: "208B67D00D7D588E"
+				type: "kill"
+				value: 2L
+			}]
+			x: 0.5d
+			y: -7.9999999999999964d
+		}
+		{
+			dependencies: ["0F689981FE79D8C0"]
+			id: "3C3741D78E0F9C90"
+			tasks: [{
+				id: "0456127F79841AE5"
+				item: { count: 1, id: "iceandfire:siren_tear" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -6.4999999999999964d
+		}
+		{
+			dependencies: ["3C3741D78E0F9C90"]
+			id: "043696855DC73DE9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "54DF4D41E17F7AF2"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6AA566AF60A923F0"
+				item: { count: 1, id: "iceandfire:siren_flute" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -4.9999999999999964d
+		}
+		{
+			id: "5CE519A53CB5CD19"
+			tasks: [{
+				icon: {
+					id: "iceandfire:cyclops_eye"
+				}
+				id: "1D702693429EA8B0"
+				structure: "iceandfire:cyclops_cave"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: -7.9999999999999964d
+		}
+		{
+			dependencies: ["5CE519A53CB5CD19"]
+			id: "245540AF8E09F0EA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D7A1846D0C31C88"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "iceandfire:cyclops"
+				id: "7D677C731BBF14CB"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: -6.4999999999999964d
+		}
+		{
+			dependencies: ["245540AF8E09F0EA"]
+			id: "7EF318F8998F7B15"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "55ED7064D647FD40"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0ED2294F39505254"
+				item: { count: 1, id: "iceandfire:cyclops_skull" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["03E6601A3D16C474"]
+			id: "181A377D1A2A742E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1F9F0507856B57F4"
+					table_id: 5583988742291394154L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "768A19A512434EDD"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "39B28D1DD67DA6FA"
+					item: { count: 1, id: "iceandfire:dragonsteel_lightning_helmet" }
+					type: "item"
+				}
+				{
+					id: "6B1469F439C3564A"
+					item: { count: 1, id: "iceandfire:dragonsteel_lightning_chestplate" }
+					type: "item"
+				}
+				{
+					id: "4159C9BB1681E204"
+					item: { count: 1, id: "iceandfire:dragonsteel_lightning_leggings" }
+					type: "item"
+				}
+				{
+					id: "1A8D84568ADC9FDE"
+					item: { count: 1, id: "iceandfire:dragonsteel_lightning_boots" }
+					type: "item"
+				}
+			]
+			x: 11.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["03E6601A3D16C474"]
+			id: "7198401DB511EB5E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2557A53A8DA1055C"
+					table_id: 5583988742291394154L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "35ACD7590CE16EC7"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6970731EE5CCDC71"
+					item: { count: 1, id: "iceandfire:dragonarmor_dragon_steel_lightning_head" }
+					type: "item"
+				}
+				{
+					id: "1C66B4D216675F5E"
+					item: { count: 1, id: "iceandfire:dragonarmor_dragon_steel_lightning_neck" }
+					type: "item"
+				}
+				{
+					id: "3E6C4C5B008C8742"
+					item: { count: 1, id: "iceandfire:dragonarmor_dragon_steel_lightning_body" }
+					type: "item"
+				}
+				{
+					id: "5D40A6546AA47905"
+					item: { count: 1, id: "iceandfire:dragonarmor_dragon_steel_lightning_tail" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 5.5d
+		}
+		{
+			id: "49F6AFD4B038D39B"
+			tasks: [{
+				entity: "iceandfire:pixie"
+				id: "2A43BBB5F55B582E"
+				type: "kill"
+				value: 3L
+			}]
+			x: 5.5d
+			y: -7.9999999999999964d
+		}
+		{
+			dependencies: ["49F6AFD4B038D39B"]
+			id: "48C58300102625C8"
+			tasks: [{
+				advancement: "iceandfire:iceandfire/jar_pixie"
+				criterion: ""
+				id: "798D906E712DFCB3"
+				type: "advancement"
+			}]
+			x: 5.5d
+			y: -6.4999999999999964d
+		}
+		{
+			dependencies: ["48C58300102625C8"]
+			id: "021B626C1E31DCA5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0402830FC33C4EE8"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "iceandfire:iceandfire/tame_pixie"
+				criterion: ""
+				id: "43EBABD964F7E063"
+				type: "advancement"
+			}]
+			x: 5.5d
+			y: -4.9999999999999964d
+		}
+		{
+			id: "3712D9B9C0540468"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "07D234F4F051ACFF"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "iceandfire:iceandfire/tame_hippogryph"
+				criterion: ""
+				id: "34E2D6CE95AB7970"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: -6.9999999999999964d
+		}
+		{
+			id: "17122BC7AC5E179A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "08002448A6B8326D"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "iceandfire:iceandfire/tame_amphithere"
+				criterion: ""
+				id: "341A96C72C47FD50"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			id: "36669B7EF8337C8E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1DA268728DB4B32A"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "iceandfire:iceandfire/tame_hippocampus"
+				criterion: ""
+				id: "305F399CE9FECEE7"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: -7.9999999999999964d
+		}
+		{
+			id: "67FC1109C018158B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "380A46774FFDD860"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "iceandfire:iceandfire/tame_cockatrice"
+				criterion: ""
+				id: "7152913AED4BE20B"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7A17266AF80EEDF4"]
+			id: "6F18F693DCF18A90"
+			tasks: [{
+				id: "587064006BCDE6E8"
+				item: { count: 1, id: "ice_and_fire_spellbooks:draconic_cryonic_staff" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4F5FD72FBA074D04"]
+			id: "250CDEF50F7813E8"
+			tasks: [{
+				id: "59EE9C2F233D3FA6"
+				item: { count: 1, id: "ice_and_fire_spellbooks:draconic_inferno_staff" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["03E6601A3D16C474"]
+			id: "2289B47FA5BC0686"
+			tasks: [{
+				id: "430C1F2EB985B4D4"
+				item: { count: 1, id: "ice_and_fire_spellbooks:draconic_tempest_staff" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 8.0d
+		}
+	]
+}

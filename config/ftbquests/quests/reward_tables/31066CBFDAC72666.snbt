@@ -1,0 +1,29 @@
+{
+	id: "31066CBFDAC72666"
+	loot_size: 1
+	order_index: 53
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "22526A01E5EB9F01"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			count: 3
+			id: "5847146EDBF39177"
+			item: {
+				count: 1
+				id: "skyarena:crimson_key"
+			}
+		}
+		{
+			command: "/puresuffering add day primary hyper puresuffering:hell_on_earth max"
+			id: "1DA6EF630A923E60"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

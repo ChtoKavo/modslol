@@ -1,0 +1,21 @@
+{
+	id: "26A6369B7FD32CDA"
+	loot_size: 1
+	order_index: 127
+	rewards: [
+		{
+			command: "/place structure mes:mega_ship_deepslate_3"
+			id: "30D766033DEA24EA"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/place structure iceandfire:fire_dragon_roost"
+			id: "0586501753112DE3"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

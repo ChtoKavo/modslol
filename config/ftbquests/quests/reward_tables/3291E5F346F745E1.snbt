@@ -1,0 +1,22 @@
+{
+	id: "3291E5F346F745E1"
+	loot_size: 1
+	order_index: 56
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "56C346493C846718"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/enchant @s minecraft:vanishing_curse"
+			id: "49175207587CB9C4"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "085966F4E7BFBB22", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:protection": 11 } } }, count: 1, id: "minecraft:enchanted_book" } }
+	]
+}

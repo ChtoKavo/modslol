@@ -1,0 +1,3572 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "32FBFA584A8FB4B3"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "relics:textures/abilities/space_dissector/dissection.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "32FBFA584A8FB4B3"
+	images: [
+		{
+			height: 1.0d
+			image: "relics:item/stellar_catalyst"
+			rotation: 0.0d
+			width: 1.0d
+			x: 36.0d
+			y: 1.5d
+		}
+		{
+			height: 1.0d
+			image: "relics:item/magic_mirror_1"
+			rotation: 0.0d
+			width: 1.0d
+			x: 39.0d
+			y: 7.5d
+		}
+		{
+			height: 1.0d
+			image: "relics:item/magic_mirror_2"
+			rotation: 0.0d
+			width: 1.0d
+			x: 39.0d
+			y: 1.5d
+		}
+		{
+			height: 1.0d
+			image: "relics:item/magic_mirror_0"
+			rotation: 0.0d
+			width: 1.0d
+			x: 33.0d
+			y: 1.5d
+		}
+		{
+			height: 1.0d
+			image: "relics:item/magic_mirror_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 33.0d
+			y: 7.5d
+		}
+		{
+			height: 1.0d
+			image: "relics:item/lucky_horseshoe"
+			rotation: 0.0d
+			width: 1.0d
+			x: 22.5d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			image: "relics:item/fragrant_flower"
+			rotation: 0.0d
+			width: 1.0d
+			x: 22.5d
+			y: 8.0d
+		}
+		{
+			height: 1.0d
+			image: "relics:item/out_runner"
+			rotation: 0.0d
+			width: 1.0d
+			x: 27.0d
+			y: 4.5d
+		}
+		{
+			height: 1.0d
+			image: "relics:item/spider_necklace"
+			rotation: 0.0d
+			width: 1.0d
+			x: 17.5d
+			y: 4.0d
+		}
+		{
+			height: 1.0d
+			image: "relics:item/leafy_ring"
+			rotation: 0.0d
+			width: 1.0d
+			x: 36.0d
+			y: 7.5d
+		}
+		{
+			height: 1.0d
+			image: "relics:item/spatial_sign"
+			rotation: 0.0d
+			width: 1.0d
+			x: 30.0d
+			y: 8.0d
+		}
+		{
+			height: 1.0d
+			image: "relics:item/soul_devourer"
+			rotation: 0.0d
+			width: 1.0d
+			x: 30.0d
+			y: 12.0d
+		}
+		{
+			height: 1.0d
+			image: "simplyswords:item/mythicmetals_compat/claymore/claymore_metallurgium"
+			rotation: 0.0d
+			width: 1.0d
+			x: 25.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "simplyswords:item/ribboncleaver_anim_01"
+			rotation: 0.0d
+			width: 1.0d
+			x: 34.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "simplyswords:item/mythicmetals_compat/sai/sai_metallurgium"
+			rotation: 0.0d
+			width: 1.0d
+			x: 34.0d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "simplyswords:item/soulpyre_base_layer"
+			rotation: 0.0d
+			width: 1.0d
+			x: 25.0d
+			y: -4.0d
+		}
+	]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "651720E5B441009E"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "3E5BFF7513EDCEA9"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "759E246F49268317"
+				item: { components: { "relics:data": { abilities: { abilities: { explode: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { capacity: { initialValue: 23.26269d }, damage: { initialValue: 0.49313d }, stun: { initialValue: 0.0632d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:reflection_necklace" }
+				type: "item"
+			}]
+			x: 37.0d
+			y: 3.5d
+		}
+		{
+			id: "15E6CAA019F7CB7A"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "24EEED932CB1880F"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "547F1ADC386E393F"
+				item: { components: { "relics:data": { abilities: { abilities: { backstab: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 1.47715d }, distance: { initialValue: 17.44446d } } }, vanish: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { light: { initialValue: 1.42618d }, speed: { initialValue: 0.14637d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:midnight_robe" }
+				type: "item"
+			}]
+			x: 34.0d
+			y: 3.5d
+		}
+		{
+			id: "6750BF446AF166B7"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "7BEB9B4517A21A8E"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "03D175C357824AFA"
+				item: { components: { "relics:data": { abilities: { abilities: { walking: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { time: { initialValue: 48.38257d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:aqua_walker" }
+				type: "item"
+			}]
+			x: 35.0d
+			y: 6.5d
+		}
+		{
+			id: "2473155CB1518A62"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "656A5B3F27035DBF"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "658EF3B89A2A0064"
+				item: { components: { "relics:data": { abilities: { abilities: { heat_resistance: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } }, pace: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { time: { initialValue: 43.6575d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:magma_walker" }
+				type: "item"
+			}]
+			x: 38.0d
+			y: 6.5d
+		}
+		{
+			id: "59C423BF983AD41D"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "70A3745428FDCB7B"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0B541F5B8A7D6C55"
+				item: { components: { "relics:data": { abilities: { abilities: { anchor: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { sinking: { initialValue: 4.76927d }, slowness: { initialValue: 0.31203d } } }, pressure: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 1.98972d } } }, riptide: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 9.94431d } } }, slots: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { charm: { initialValue: 0.72117d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:drowned_belt" }
+				type: "item"
+			}]
+			x: 36.0d
+			y: 5.5d
+		}
+		{
+			id: "766E9F1E89078F2A"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "28D7E220DE7F1309"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "35B809A84C20CC78"
+				item: { components: { "relics:data": { abilities: { abilities: { paralysis: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 0.57787d } } }, shock: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 1.02058d } } }, unsinkable: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:jellyfish_necklace" }
+				type: "item"
+			}]
+			x: 35.0d
+			y: 3.5d
+		}
+		{
+			id: "15A44A9AA8E2B258"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "7817DCAA742B40B5"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "716CC46C71365F75"
+				item: { components: { "relics:data": { abilities: { abilities: { slots: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { charm: { initialValue: 1.44365d } } }, training: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 1.3113d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:hunter_belt" }
+				type: "item"
+			}]
+			x: 37.0d
+			y: 5.5d
+		}
+		{
+			id: "74047DE4B11B7487"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "6EF7B20A6730660B"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2059C315DFA5DD96"
+				item: { components: { "relics:data": { abilities: { abilities: { phlebotomy: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { attack_speed: { initialValue: 0.00761d }, heal: { initialValue: 1.8E-4d }, movement_speed: { initialValue: 0.01536d } } }, rage: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { dealt_damage: { initialValue: 0.04944d }, duration: { initialValue: 3.01415d }, incoming_damage: { initialValue: 0.0472d } } }, spurt: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 15.7307d }, damage: { initialValue: 0.1577d }, distance: { initialValue: 6.90525d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:rage_glove" }
+				type: "item"
+			}]
+			x: 35.0d
+			y: 4.5d
+		}
+		{
+			id: "06EE29304C2211CA"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "0D24BE346E9C59E9"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "54BC0026AB8233B4"
+				item: { components: { "relics:data": { abilities: { abilities: { dissection: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { distance: { initialValue: 24.1456d }, time: { initialValue: 9.45981d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:space_dissector" }
+				type: "item"
+			}]
+			x: 39.0d
+			y: 4.5d
+		}
+		{
+			id: "3A8426D6EC1CE2E9"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "5DB2CF3529A052EA"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "29D7D12FF7D57EBA"
+				item: { components: { "relics:data": { abilities: { abilities: { blink: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 6.14376d }, distance: { initialValue: 25.79936d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:chorus_inhibitor" }
+				type: "item"
+			}]
+			x: 38.0d
+			y: 4.5d
+		}
+		{
+			id: "0F9544B367EA2327"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "0827F4C2A4F1C842"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "53FFD9412898A50F"
+				item: { components: { "relics:data": { abilities: { abilities: { compass: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } }, trade: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { rolls: { initialValue: 0.01367d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:bastion_ring" }
+				type: "item"
+			}]
+			x: 34.0d
+			y: 4.5d
+		}
+		{
+			id: "129A58380460F403"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "361DDCCEBA4FFE04"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "26D628CBA8C9F64D"
+				item: { components: { "relics:data": { abilities: { abilities: { ram: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 0.21375d } } }, skating: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 43.0754d }, speed: { initialValue: 0.03379d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:ice_skates" }
+				type: "item"
+			}]
+			x: 38.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								ascension: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 0
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										duration: {
+											initialValue: 0.55394d
+										}
+										max_duration: {
+											initialValue: 12.54465d
+										}
+									}
+								}
+								faith: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									research: {
+										links: {
+											0: [I;
+												2
+												4
+											]
+											1: [I;
+												2
+												3
+											]
+											10: [I;11]
+											3: [I;
+												5
+												7
+											]
+											4: [I;
+												6
+												8
+											]
+											5: [I;6]
+											7: [I;9]
+											8: [I;9]
+											9: [I;
+												10
+												11
+											]
+										}
+										researched: 1b
+									}
+									stats: {
+										damage: {
+											initialValue: 0.69483d
+										}
+										health: {
+											initialValue: 0.21435d
+										}
+										radius: {
+											initialValue: 7.87897d
+										}
+									}
+								}
+								penitence: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 0
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										amount: {
+											initialValue: 0.38317d
+										}
+									}
+								}
+							}
+						}
+						leveling: {
+							experience: 0
+							level: 0
+							luck: 0
+							points: 0
+						}
+					}
+				}
+				id: "relics:holy_locket"
+			}
+			id: "0CAAC4547335F8E1"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "29648E3715329FEB"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "70A6DAEC3DF4141E"
+				item: { components: { "relics:data": { abilities: { abilities: { ascension: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 0.61014d }, max_duration: { initialValue: 10.76447d } } }, belief: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 0.23596d }, capacity: { initialValue: 9.34913d }, count: { initialValue: 2.75014d }, radius: { initialValue: 5.51749d } } }, blessing: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { consumption: { initialValue: 6.79435d } } }, faith: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 0.54906d }, health: { initialValue: 0.12467d }, radius: { initialValue: 8.62095d } } }, penitence: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 0.33141d } } }, repentance: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 0.17896d }, radius: { initialValue: 4.44698d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:holy_locket" }
+				type: "item"
+			}]
+			x: 36.0d
+			y: 3.5d
+		}
+		{
+			id: "68F46F47336DE9D3"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "1364D0A40721209F"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "485C49FEC2509577"
+				item: { components: { "relics:data": { abilities: { abilities: { neutrality: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } }, swap: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { distance: { initialValue: 22.45877d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:enders_hand" }
+				type: "item"
+			}]
+			x: 37.0d
+			y: 4.5d
+		}
+		{
+			id: "6059DDF4FE9888B3"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "35B27C24E2899D34"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3151929D3287AE50"
+				item: { components: { "relics:data": { abilities: { abilities: { teleport: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 110.44513d }, distance: { initialValue: 767.33497d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:magic_mirror" }
+				type: "item"
+			}]
+			x: 35.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "relics:item/elytra_booster_1"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2EB772A93DF187E4"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "451BF3361D3A2181"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0A00ACA44E793EEF"
+				item: { components: { "relics:data": { abilities: { abilities: { boost: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { capacity: { initialValue: 81.59927d }, speed: { initialValue: 1.39601d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:elytra_booster" }
+				type: "item"
+			}]
+			x: 34.0d
+			y: 2.5d
+		}
+		{
+			id: "5E6B80393E9EF1A8"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "1C30702551B7476A"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1D6910D9CC9F3F2B"
+				item: { components: { "relics:data": { abilities: { abilities: { impact: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 3.43358d }, size: { initialValue: 3.50918d } } }, sustainability: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { modifier: { initialValue: 0.62618d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:ice_breaker" }
+				type: "item"
+			}]
+			x: 34.0d
+			y: 6.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "relics:item/blazing_flask_1"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "286EAE7B60E0442C"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "5F6501248F44355A"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "550C5BA16DEF589A"
+				item: { components: { "relics:data": { abilities: { abilities: { bonfire: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { height: { initialValue: 4.79948d }, speed: { initialValue: 0.0234d }, step: { initialValue: 2.2886d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:blazing_flask" }
+				type: "item"
+			}]
+			x: 36.0d
+			y: 2.5d
+		}
+		{
+			id: "4D0E0C75AA02ED8D"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "0D7E68005C1CA883"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6DB3DC3AC32DEA34"
+				item: { components: { "relics:data": { abilities: { abilities: { buffer: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { capacity: { initialValue: 2.59075d }, chance: { initialValue: 0.04712d } } }, explosion: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { size: { initialValue: 0.06946d } } }, multiplying: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 0.11614d }, chance: { initialValue: 0.07941d }, size: { initialValue: 0.091d } } }, spore: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 12.89409d }, damage: { initialValue: 0.31015d }, duration: { initialValue: 3.30033d }, size: { initialValue: 0.31429d } } }, spore_mist: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 3.3655d }, damage: { initialValue: 0.22543d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:spore_sack" }
+				type: "item"
+			}]
+			x: 37.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								cloning: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 0
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										chance: {
+											initialValue: 0.07425d
+										}
+									}
+								}
+								mayhem: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									research: {
+										links: {
+											0: [I;2]
+											1: [I;2]
+											2: [I;
+												3
+												4
+											]
+										}
+										researched: 1b
+									}
+									stats: {
+										bounces: {
+											initialValue: 3.96132d
+										}
+										chance: {
+											initialValue: 0.13151d
+										}
+										damage: {
+											initialValue: 0.15238d
+										}
+									}
+								}
+							}
+						}
+						leveling: {
+							experience: 0
+							level: 0
+							luck: 0
+							points: 0
+						}
+					}
+				}
+				id: "relics:shadow_glaive"
+			}
+			id: "7E6E63A759E063FA"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "42C38D74A3A63E66"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1E9C40030B1ED48E"
+				item: { components: { "relics:charge": 8, "relics:data": { abilities: { abilities: { cloning: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.06138d } } }, glaive: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { bounces: { initialValue: 4.25056d }, damage: { initialValue: 3.06615d }, radius: { initialValue: 4.77695d }, recharge: { initialValue: 13.9566d } } }, mayhem: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { bounces: { initialValue: 4.15763d }, chance: { initialValue: 0.07638d }, damage: { initialValue: 0.17971d } } }, saw: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 0.84926d }, speed: { initialValue: 15.68205d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:shadow_glaive" }
+				type: "item"
+			}]
+			x: 33.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								bridge: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 1b
+									}
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									research: {
+										links: {
+											0: [I;
+												1
+												2
+												3
+											]
+											3: [I;
+												4
+												5
+											]
+											4: [I;5]
+										}
+										researched: 1b
+									}
+									stats: {
+										duration: {
+											initialValue: 0.37937d
+										}
+									}
+								}
+							}
+						}
+						leveling: {
+							experience: 0
+							level: 0
+							luck: 0
+							points: 0
+						}
+					}
+				}
+				id: "relics:phantom_boot"
+			}
+			id: "39FB8A1830F3B6EC"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "0178C63A9B412CF9"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "46939D26BBE7E314"
+				item: { components: { "relics:data": { abilities: { abilities: { bridge: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 0.52143d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:phantom_boot" }
+				type: "item"
+			}]
+			x: 38.0d
+			y: 5.5d
+		}
+		{
+			id: "61B4DB729B163C21"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "52115F0C549A93E2"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4C92AB1FC51DE401"
+				item: { components: { "relics:data": { abilities: { abilities: { gills: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.08434d } } }, slipping: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 15.74639d }, speed: { initialValue: 0.00635d } } }, swimming: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 32.111d }, speed: { initialValue: 0.00612d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:amphibian_boot" }
+				type: "item"
+			}]
+			x: 37.0d
+			y: 6.5d
+		}
+		{
+			id: "6736208D29E98533"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "48A3F211D8525598"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "48A97A6E75376D3C"
+				item: { components: { "relics:data": { abilities: { abilities: { mold: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 0.22061d }, freeze: { initialValue: 1.1498d }, size: { initialValue: 14.21466d }, stun: { initialValue: 0.04716d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:wool_mitten" }
+				type: "item"
+			}]
+			x: 38.0d
+			y: 3.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "relics:item/roller_skates_1"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4D14357776079191"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "7A1B1F5F37611862"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "26D05CDBC15756BD"
+				item: { components: { "relics:data": { abilities: { abilities: { skating: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 21.27241d }, speed: { initialValue: 0.00353d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:roller_skates" }
+				type: "item"
+			}]
+			x: 34.0d
+			y: 5.5d
+		}
+		{
+			id: "59F7434C4ECBAC32"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "76D5A1FC93424889"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "525699686084C045"
+				item: { components: { "relics:data": { abilities: { abilities: { slots: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { charm: { initialValue: 2.15637d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:leather_belt" }
+				type: "item"
+			}]
+			x: 35.0d
+			y: 5.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/plastic_drinking_hat"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6F0C9A2459C097FB"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "486E12D08F0E8CA9"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "46B1385881B8DD4C"
+				item: { components: { "relics:data": { abilities: { abilities: { drinking: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { speed: { initialValue: 0.26138d } } }, nutrition: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { hunger: { initialValue: 1.73632d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:plastic_drinking_hat" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/novelty_drinking_hat"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7A7CA1AFB384B865"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "1612E30DD909F3AC"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "543C625E821BD5CA"
+				item: { components: { "relics:data": { abilities: { abilities: { drinking: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { speed: { initialValue: 0.51386d } } }, nutrition: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { hunger: { initialValue: 2.31431d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:novelty_drinking_hat" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/snorkel"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "66D8FC9232CB9A11"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "6A846A129AE6E536"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "29F6C77C37DABB6B"
+				item: { components: { "relics:data": { abilities: { abilities: { diving: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 5.97964d } } }, passive: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:snorkel" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/villager_hat"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6404E3677129F97E"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "647F0C4DB80714A2"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "140770CD5D35B0BF"
+				item: { components: { "relics:data": { abilities: { abilities: { discount: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { multiplier: { initialValue: 17.08646d } } }, passive: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:villager_hat" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/superstitious_hat"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6672E93203E8DEF9"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "3AAD1167D04F2317"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0E0496A2141F9188"
+				item: { components: { "relics:data": { abilities: { abilities: { looting: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.13247d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:superstitious_hat" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/cowboy_hat"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "379D2F2EAEB982DE"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "2994825B105950BA"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1FA6EE4AAB751EE1"
+				item: { components: { "relics:data": { abilities: { abilities: { cowboy: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { speed: { initialValue: 0.41686d } } }, overlord: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { time: { initialValue: 4.28277d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:cowboy_hat" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/scarf_of_invisibility"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "736DFF130880BD37"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "7EC01D663EF9802D"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "34A113139C69ADB7"
+				item: { components: { "relics:data": { abilities: { abilities: { invisible: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { radius: { initialValue: 5.12101d }, threshold: { initialValue: 0.0779d }, time: { initialValue: 121.38101d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:scarf_of_invisibility" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/anglers_hat"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4A02C27E66DAB55E"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "283F8FDA730DD161"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "2B203BC3999329FB"
+				item: { components: { "relics:data": { abilities: { abilities: { catch: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.17804d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:anglers_hat" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/lucky_scarf"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5DFBB19540E8BCF2"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "525331BCEAB780C2"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "54E35AC4D734A0F5"
+				item: { components: { "relics:data": { abilities: { abilities: { luck: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.16001d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:lucky_scarf" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/cross_necklace"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "194BC6F2F16EE33D"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "306E7AB14A8874A4"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "203546AD7BEDE145"
+				item: { components: { "relics:data": { abilities: { abilities: { invulnerability: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { modifier: { initialValue: 0.23284d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:cross_necklace" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/shock_pendant"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "06752DE029F30E07"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "4842651A74748199"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "55F66D06F5494B3B"
+				item: { components: { "relics:data": { abilities: { abilities: { lightning: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.17999d }, damage: { initialValue: 2.63857d } } }, passive: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:shock_pendant" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/flame_pendant"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "30D74BB5F65D42E7"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "7C1FF51C3789E260"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "34078E383C6872AB"
+				item: { components: { "relics:data": { abilities: { abilities: { fire: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.2742d }, time: { initialValue: 2.05359d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:flame_pendant" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/thorn_pendant"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4E6B9941FE6B6A33"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "68BE9D0E75586D2B"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "35E0879D1961438B"
+				item: { components: { "relics:data": { abilities: { abilities: { poison: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.2511d }, multiplier: { initialValue: 0.09932d }, time: { initialValue: 2.07939d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:thorn_pendant" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/cloud_in_a_bottle"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5E5966C1303FE8E2"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "1F29F4FECC906D54"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "69B172A0F2C9FF9F"
+				item: { components: { "relics:data": { abilities: { abilities: { jump: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { count: { initialValue: 2.933d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:cloud_in_a_bottle" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/antidote_vessel"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3AABA08B804C062E"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "1B7B3468BD566FB2"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "194F77D401F249F3"
+				item: { components: { "relics:data": { abilities: { abilities: { antidote: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 0.31898d } } }, devourer: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 1.07993d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:antidote_vessel" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/universal_attractor"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3A1B5A0D09C22DD2"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "594C7BB06764A8E8"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "33705F11BBA451EF"
+				item: { components: { "relics:data": { abilities: { abilities: { attractor: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { radius: { initialValue: 3.41384d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:universal_attractor" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/crystal_heart"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "38C25BE81026661D"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "1D687EA538A93F58"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "7CA332B3D9E2A917"
+				item: { components: { "relics:data": { abilities: { abilities: { heart: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 5.39718d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:crystal_heart" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/digging_claws"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3D9AB78A41F9CB57"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "6774D791EA82DF62"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "321B153E01EEEA11"
+				item: { components: { "relics:data": { abilities: { abilities: { claws: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 0.25063d } } }, fast_mining: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { modifier: { initialValue: 0.30823d } } }, passive: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:digging_claws" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/power_glove"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5748EFE9C014EB6C"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "084F1AF4C1279462"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "04E5AC2FC82BACEF"
+				item: { components: { "relics:data": { abilities: { abilities: { power: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 0.33211d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:power_glove" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/vampiric_glove"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "39F881BEE0286217"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "7F57B3576443C568"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "41CFD49FD772F4A6"
+				item: { components: { "relics:data": { abilities: { abilities: { vampire: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 0.26444d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:vampiric_glove" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/golden_hook"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "06C71B51FBDD2444"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "152DB67804D3DDC3"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "5D2553D6EFB46481"
+				item: { components: { "relics:data": { abilities: { abilities: { hook: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 0.37309d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:golden_hook" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/onion_ring"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "00B72A455D47D63B"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "3E621E6F25C89640"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "15DB7B95938A420B"
+				item: { components: { "relics:data": { abilities: { abilities: { onion: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 0.89436d } } }, saturation: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.08664d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:onion_ring" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/withered_bracelet"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "25A3D08D4A4A270B"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "62D3A2F1FF0C985D"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "32461A0E11375D7F"
+				item: { components: { "relics:data": { abilities: { abilities: { passive: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } }, withered: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.2579d }, time: { initialValue: 3.08552d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:withered_bracelet" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/umbrella_gui"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6DC9E0490B15BBF1"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "561AB2CCE5CE98C5"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4AB0D82A8321E81A"
+				item: { components: { "relics:data": { abilities: { abilities: { glider: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 1.53367d }, count: { initialValue: 3.79526d } } }, shield: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { knockback: { initialValue: 1.16884d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:umbrella" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/night_vision_goggles"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "570080CCEDD92220"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "61DC02DD33DD7D75"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4705BA68D37EB851"
+				item: { components: { "relics:data": { abilities: { abilities: { vision: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 0.09076d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:night_vision_goggles" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/panic_necklace"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "0DCF2F0DA36FD3E8"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "73DD6889BCEAB749"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "27E121B669107F2F"
+				item: { components: { "relics:data": { abilities: { abilities: { panic: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { movement: { initialValue: 0.18096d }, radius: { initialValue: 6.83277d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:panic_necklace" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/charm_of_sinking"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "13FE0D87DCE64221"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "43069A9DBAD231B1"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "5365B8A493583B36"
+				item: { components: { "relics:data": { abilities: { abilities: { dipping: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { air: { initialValue: 0.24288d } } }, dive: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } }, immersion: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { air: { initialValue: 1.01713d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:charm_of_sinking" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/obsidian_skull"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5C90EC68B31397D7"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "4596DFEE6A7FFB8B"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "74F6542DFF5D84A9"
+				item: { components: { "relics:data": { abilities: { abilities: { buffer: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 2.52985d } } }, hell: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 47.90015d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:obsidian_skull" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/charm_of_shrinking"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "59C681FC84C787E6"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "0BE6278304F0F2C7"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "52A26B6142F2E123"
+				item: { components: { "relics:data": { abilities: { abilities: { shrinking: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { multiplier: { initialValue: 0.25421d }, time: { initialValue: 9.04266d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:charm_of_shrinking" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/helium_flamingo"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "412377432312D6F6"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "1DF5826F4996BEA8"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "3D3B9E7FE4494125"
+				item: { components: { "relics:data": { abilities: { abilities: { flying: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { speed: { initialValue: 0.26218d }, time: { initialValue: 3.27965d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:helium_flamingo" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/chorus_totem"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "36C1A35197FBC67B"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "05DD03206F0BE9FC"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "6569B668C8FC2BE4"
+				item: { components: { "relics:data": { abilities: { abilities: { past: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { capacity: { initialValue: 13.36281d }, chance: { initialValue: 0.03113d }, radius: { initialValue: 6.06743d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:chorus_totem" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/warp_drive"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "01C1B9E483709D7E"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "2CAF022577EF07DD"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "3A31381B445B078D"
+				item: { components: { "relics:data": { abilities: { abilities: { teleport: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 83.62152d }, distance: { initialValue: 13.68536d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:warp_drive" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/feral_claws"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3C46A0E31E56430F"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "522BA651D8E64C15"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "45AC6D4C43259FCF"
+				item: { components: { "relics:data": { abilities: { abilities: { claws: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { modifier: { initialValue: 0.10187d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:feral_claws" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/fire_gauntlet"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "46A7C580A28FCA3E"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "31681E616B66511B"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4F594F62CCEDAFFA"
+				item: { components: { "relics:data": { abilities: { abilities: { arson: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { sector: { initialValue: 0.82474d }, time: { initialValue: 2.91291d } } }, caster: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.25553d }, damage: { initialValue: 0.13902d }, duration: { initialValue: 30.47726d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:fire_gauntlet" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/pocket_piston"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "08FF716EB61C1231"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "4D7DA0DD9455F1D4"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "19DC36F0D975D465"
+				item: { components: { "relics:data": { abilities: { abilities: { attacking: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { interaction: { initialValue: 0.24944d } } }, discarding: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { interaction: { initialValue: 0.36507d }, range: { initialValue: 0.33945d } } }, interaction: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { range: { initialValue: 0.38085d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:pocket_piston" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/pickaxe_heater"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "793179645A00D713"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "4AF40F18D65B3784"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4E3D08B57454C8A9"
+				item: { components: { "relics:data": { abilities: { abilities: { heater: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { capacity: { initialValue: 8.34479d }, duration: { initialValue: 120.60799d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:pickaxe_heater" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 4.0d
+		}
+		{
+			id: "6E600BD8F05FCBD0"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "47794E869DEE1380"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "47DADD54DD9C6F1C"
+				item: { count: 1, id: "artifacts:aqua_dashers" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/bunny_hoppers"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4216425AF7D5FF27"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "187EA537630B05E0"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "02BEEC465386BCB6"
+				item: { components: { "relics:data": { abilities: { abilities: { hold: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { distance: { initialValue: 3.43229d }, duration: { initialValue: 4.17589d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:bunny_hoppers" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/kitty_slippers"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6FEE4179AB156CAA"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "09EB42B27019375D"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "5EBD8274602BA356"
+				item: { components: { "relics:data": { abilities: { abilities: { fall: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { modifier: { initialValue: 2.90239d } } }, passive: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } }, resurrected: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.05106d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:kitty_slippers" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/running_shoes"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "723B106A384A284F"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "2C2FEAB69F1DF78C"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "312F64E6492C150D"
+				item: { components: { "relics:data": { abilities: { abilities: { runner: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { speed: { initialValue: 0.78418d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:running_shoes" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/snowshoes"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "207AD5908F04EA61"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "62176861F7EEF5A4"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "207E1DECE937902E"
+				item: { components: { "relics:data": { abilities: { abilities: { passive: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } }, speed: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 0.20523d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:snowshoes" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 7.0d
+		}
+		{
+			id: "654BB4CC58F3C621"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "77A3FC048F94B39E"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "700C5C5FE678E8B6"
+				item: { components: { "relics:data": { abilities: { abilities: { passive: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } }, resistance: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { modifier: { initialValue: 0.2705d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:steadfast_spikes" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/flippers"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5658829F169F2230"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "4403243CBC639D9E"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "6A358814AE2E17A4"
+				item: { components: { "relics:data": { abilities: { abilities: { swimmer: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { modifier: { initialValue: 0.39175d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:flippers" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/rooted_boots"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "51C120BE9D8AA1DE"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "2079754A2AC85AB3"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "029110CDA0CC62A7"
+				item: { components: { "relics:data": { abilities: { abilities: { devouring: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { frequency: { initialValue: 134.23494d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:rooted_boots" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 7.0d
+		}
+		{
+			id: "0645237F3114E2BA"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "2B8E3130FF696F14"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "54BED15B6409B64B"
+				item: { count: 1, id: "artifacts:strider_shoes" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/whoopee_cushion"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "366C7EAE78831253"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "7BE9FA6AB142E292"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "36F38F0EF48A97C7"
+				item: { components: { "relics:data": { abilities: { abilities: { push: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { chance: { initialValue: 0.36941d }, radius: { initialValue: 4.25968d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "artifacts:whoopee_cushion" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								bounce: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 1b
+									}
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									research: {
+										links: {
+											0: [I;1]
+											1: [I;2]
+											2: [I;3]
+											3: [I;4]
+											4: [I;5]
+											5: [I;6]
+											6: [I;7]
+											7: [I;8]
+										}
+										researched: 1b
+									}
+									stats: {
+										power: {
+											initialValue: 0.29022d
+										}
+									}
+								}
+							}
+						}
+						leveling: {
+							experience: 0
+							level: 0
+							luck: 0
+							points: 0
+						}
+					}
+				}
+				id: "relics:springy_boot"
+			}
+			id: "0C7538B124AAC250"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "354CBB1E4CE356E3"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "234E3C6430C81895"
+				item: { components: { "relics:data": { abilities: { abilities: { bounce: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { power: { initialValue: 0.34176d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:springy_boot" }
+				type: "item"
+			}]
+			x: 36.0d
+			y: 6.5d
+		}
+		{
+			id: "6AF13295C0A9A9C5"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "6156583306D00F0D"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "7A51EEC0223B2587"
+				item: { count: 1, id: "artifacts:eternal_steak" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 6.0d
+		}
+		{
+			id: "164C09DA8B0144AC"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "280EE0CE44E214A9"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "6AE165D51B189B6C"
+				item: { count: 1, id: "artifacts:everlasting_beef" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				components: {
+					"relics:charge": 6
+					"relics:data": {
+						abilities: {
+							abilities: {
+								marinade: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 0
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										duration: {
+											initialValue: 1.11568d
+										}
+									}
+								}
+								meat_bat: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 0
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										damage: {
+											initialValue: 0.93208d
+										}
+										stun: {
+											initialValue: 0.10083d
+										}
+									}
+								}
+								regeneration: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									research: {
+										links: {
+											0: [I;3]
+											1: [I;3]
+											2: [I;3]
+											3: [I;
+												4
+												5
+											]
+										}
+										researched: 1b
+									}
+									stats: {
+										cooldown: {
+											initialValue: 26.01862d
+										}
+										feed: {
+											initialValue: 1.0129d
+										}
+									}
+								}
+							}
+						}
+						leveling: {
+							experience: 0
+							level: 0
+							luck: 0
+							points: 0
+						}
+					}
+				}
+				id: "relics:infinity_ham"
+			}
+			id: "6710733F413A3FF2"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "044977FBF164C0A3"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4D1099E44EE34E83"
+				item: { components: { "relics:charge": 10, "relics:data": { abilities: { abilities: { autophagy: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { feed: { initialValue: 1.68252d } } }, infusion: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 3.29129d } } }, marinade: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { duration: { initialValue: 2.66521d } } }, meat_bat: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 0.69812d }, stun: { initialValue: 0.23832d } } }, regeneration: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 28.14916d }, feed: { initialValue: 1.63311d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:infinity_ham" }
+				type: "item"
+			}]
+			x: 36.0d
+			y: 4.5d
+		}
+		{
+			id: "79CC41DB80A90A52"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1E12A9E10F398E19"
+					table_id: 5583988742291394154L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "61C3E642537599EB"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "26DBB3A1C813F0F7"
+					table_id: 7370580252253006697L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "351E9F453A14C904"
+					table_id: 7666579675015130012L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "77C23979882CA6C0"
+					table_id: 6572916814824322596L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2013D739C35DC26F"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4FABA345DBB431BE"
+					table_id: 1203952687614121009L
+					type: "random"
+				}
+			]
+			shape: "heart"
+			tasks: [{
+				id: "767EBED661C965B4"
+				item: { count: 1, id: "rarcompat:mimi_dust" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: 2.0d
+		}
+		{
+			id: "0B7F5C9F9FEA3950"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "6126C2604DFCA3C5"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0231603152EF7AAD"
+				item: { components: { "relics:data": { abilities: { abilities: { healing: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { heal_amount: { initialValue: 0.01285d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relicsofrain:bustling_fungus" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 9.0d
+		}
+		{
+			id: "57D18D1FD40B3DF9"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "7C581AF839FC4D59"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "29EDA80F3BDBADD3"
+				item: { components: { "relics:data": { abilities: { abilities: { attack_speed: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { attack_speed: { initialValue: 0.11788d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relicsofrain:soldier_syringe" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 9.0d
+		}
+		{
+			id: "4E8213DECB77DA23"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "3B422AAADC69DF07"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4FEECB717614FFA6"
+				item: { components: { "relics:data": { abilities: { abilities: { speed_boost: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { sprint_multiplier: { initialValue: 0.18956d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relicsofrain:energy_drink" }
+				type: "item"
+			}]
+			x: 31.5d
+			y: 9.0d
+		}
+		{
+			id: "7CBF89E99882826E"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "499E79C076A6551F"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "359D18D149958DF4"
+				item: { components: { "relics:data": { abilities: { abilities: { lightning_chain: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage_percentage: { initialValue: 0.16457d }, max_distance: { initialValue: 4.27785d }, max_targets: { initialValue: 2.54613d }, proc_chance: { initialValue: 0.15993d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relicsofrain:ukulele" }
+				type: "item"
+			}]
+			x: 30.5d
+			y: 9.0d
+		}
+		{
+			id: "6E5A640B56351A7A"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "3AE798627E318510"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2A91A4202A94492D"
+				item: { components: { "relics:data": { abilities: { abilities: { ice_storm: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage_percentage: { initialValue: 0.83788d }, max_radius: { initialValue: 6.09645d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relicsofrain:frost_relic" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 10.0d
+		}
+		{
+			id: "2D7B01908386B0E9"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "25B8C87A0A96E3C2"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2B98E4CA37540B25"
+				item: { components: { "relics:data": { abilities: { abilities: { try_again: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { extra_rolls: { initialValue: 1.0d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relicsofrain:platinum_horseshoe" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 11.0d
+		}
+		{
+			id: "19AA548ADE2371F2"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "7FE30B8D72014B48"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2F2E3B3B85F418E0"
+				item: { count: 1, id: "relicsofrain:broken_mirror" }
+				type: "item"
+			}]
+			x: 30.5d
+			y: 11.0d
+		}
+		{
+			id: "7962FA429555AF90"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "7B63F9C15DA84B81"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1CA29C0675E9A079"
+				item: { components: { "relics:data": { abilities: { abilities: { mutation: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { curio_amount: { initialValue: 1.0d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relicsofrain:unlabeled_syringe" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 11.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "relicsofrain:item/crowbar"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "15272771ABD082E5"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "00C73767759D1901"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "27AD456163C3D76A"
+				item: { components: { "minecraft:damage": 480, "relics:data": { abilities: { abilities: { heavy_hitter: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { bonus_damage_multiplier: { initialValue: 0.92044d } } }, pry_it_open: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relicsofrain:crowbar" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 10.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "relicsofrain:item/wax_quail"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5C1B73A062C844D4"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "51B3E2D4327C0216"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "14740B6FA2D1E833"
+				item: { components: { "relics:data": { abilities: { abilities: { woah: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { boost_amount: { initialValue: 0.91989d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relicsofrain:wax_quail" }
+				type: "item"
+			}]
+			x: 31.5d
+			y: 11.0d
+		}
+		{
+			id: "7E1FAAD312B35F16"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "3C89F2BAD164398C"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "19C17722B515BDD8"
+				item: { components: { "relics:data": { abilities: { abilities: { agility: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relicsofrain:katana_trinket" }
+				type: "item"
+			}]
+			x: 31.5d
+			y: 10.0d
+		}
+		{
+			id: "451CE74C2B357161"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "4031EDC7CEAEC6B5"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "03680E2C449379FD"
+				item: { components: { "relics:data": { abilities: { abilities: { 1up: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { attribute_modifier: { initialValue: 0.01074d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relicsofrain:irradiant_pearl" }
+				type: "item"
+			}]
+			x: 30.5d
+			y: 10.0d
+		}
+		{
+			id: "11A8DC1329520CF9"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "20F3B53A8A070E2D"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7D71CD9776B49FFA"
+				item: { count: 1, id: "simplyswords:brimstone_claymore" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: -3.5d
+		}
+		{
+			id: "223065088FC11BF2"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "727C24D6F87126A7"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "31B76903A680DF1B"
+				item: { count: 1, id: "simplyswords:watcher_claymore" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: -3.5d
+		}
+		{
+			id: "641BA4A78D171A06"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "167F0BF5F3613A5D"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "2A92C6F6CFFB6606"
+				item: { count: 1, id: "simplyswords:storms_edge" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: -3.5d
+		}
+		{
+			id: "50C19873D89AAE5D"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "7AF352B6964B6335"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "728BE4355E922641"
+				item: { count: 1, id: "simplyswords:stormbringer" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: -2.5d
+		}
+		{
+			id: "74C0719FF470E119"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "662538F40EFF8191"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4B792114594F89E2"
+				item: { count: 1, id: "simplyswords:bramblethorn" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: -2.5d
+		}
+		{
+			id: "4BA99760DD44A672"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "59221D2E16DCAE4C"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "730E08DAEA82FC8C"
+				item: { count: 1, id: "simplyswords:watching_warglaive" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: -1.5d
+		}
+		{
+			id: "674E8F8E65B82731"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "453748D8A0C04B9E"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "654B209DB4BBEC17"
+				item: { count: 1, id: "simplyswords:toxic_longsword" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: -1.5d
+		}
+		{
+			id: "714DEF4B2B96CB3D"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "69AF8E885F70BF55"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "351FF0C9397D1F36"
+				item: { count: 1, id: "simplyswords:emberblade" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: -1.5d
+		}
+		{
+			id: "28A53564C0A22413"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "2152EE0DDFB9C6B9"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "3F42DB3A3CC75655"
+				item: { count: 1, id: "simplyswords:hearthflame" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: -3.5d
+		}
+		{
+			id: "74C75779F36A3A69"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "3F18AFDDD83738FA"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6F408C5127257CED"
+				item: { count: 1, id: "simplyswords:soulrender" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: -2.5d
+		}
+		{
+			id: "6E263EE3899F3A05"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "4EAF2DBD50C474CC"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1F9E30EF7EEEF797"
+				item: { count: 1, id: "simplyswords:livyatan" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: -1.5d
+		}
+		{
+			id: "3A54A368C26223EF"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "7C3937A5513D6BF5"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "5CB7A762CAE2419C"
+				item: { count: 1, id: "simplyswords:soulkeeper" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: -3.5d
+		}
+		{
+			id: "10C0B786FE8905A8"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "203B2A413EE38DD6"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7C272358023A0943"
+				item: { count: 1, id: "simplyswords:soulpyre" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: -2.5d
+		}
+		{
+			id: "25891FFF3DA2CEA2"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "0F70BD8FBA7ED205"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4F809BB03D9C3247"
+				item: { count: 1, id: "simplyswords:icewhisper" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: -1.5d
+		}
+		{
+			id: "3486ACF047C9698B"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "273EB6BF3869F222"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6A142D576A7ADEC9"
+				item: { count: 1, id: "simplyswords:twisted_blade" }
+				type: "item"
+			}]
+			x: 31.0d
+			y: -3.5d
+		}
+		{
+			id: "7DA9B056924FC2E7"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "6EE57B62E3D28609"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "64D8B3F9F73DD832"
+				item: { count: 1, id: "simplyswords:frostfall" }
+				type: "item"
+			}]
+			x: 31.0d
+			y: -2.5d
+		}
+		{
+			id: "005A43D9EDE07F47"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "63D82CF3FD5B8959"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "2164B3749FA7DBF5"
+				item: { count: 1, id: "simplyswords:arcanethyst" }
+				type: "item"
+			}]
+			x: 31.0d
+			y: -1.5d
+		}
+		{
+			id: "7A08F446438A092E"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "34B2B6E7B996BF4B"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4728B5AF7D4856B3"
+				item: { count: 1, id: "simplyswords:soulstealer" }
+				type: "item"
+			}]
+			x: 32.0d
+			y: -3.5d
+		}
+		{
+			id: "0A6FC2770795B9E9"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "0422851058209DBF"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "0BDAEF7DFC5CF181"
+				item: { count: 1, id: "simplyswords:molten_edge" }
+				type: "item"
+			}]
+			x: 32.0d
+			y: -2.5d
+		}
+		{
+			id: "517040500D599542"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "4B5E51424684457B"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "30B8636F2DC94699"
+				item: { count: 1, id: "simplyswords:thunderbrand" }
+				type: "item"
+			}]
+			x: 32.0d
+			y: -1.5d
+		}
+		{
+			id: "520F5FE0E2AF5463"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "22D7E455F7C9725D"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "58CCC3AD75A40515"
+				item: { count: 1, id: "simplyswords:mjolnir" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: -2.5d
+		}
+		{
+			id: "21775122E4C2B1E7"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "39075B19AC866487"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "pentagon"
+			tasks: [{
+				id: "1C184A9E7DA06838"
+				item: { count: 1, id: "simplyswords:slumbering_lichblade" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["21775122E4C2B1E7"]
+			id: "4C468A1E2F53D19E"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "15DF6ED8D6BBFB95"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "14717DE9CBEFFD28"
+				item: { count: 1, id: "simplyswords:waking_lichblade" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4C468A1E2F53D19E"]
+			id: "5156832E03F9AFF2"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "0975E0487023B567"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			tasks: [{
+				id: "7A9206F7A36F39DB"
+				item: { count: 1, id: "simplyswords:awakened_lichblade" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: -1.0d
+		}
+		{
+			id: "682630BDB146CFC1"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "4790377D8F7AEA85"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "64142E2CA9FA47AA"
+				item: { count: 1, id: "simplyswords:shadowsting" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: -0.5d
+		}
+		{
+			id: "424BD3E016BF8032"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "6EED8B84BEF8C462"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "524623D8BAD3E803"
+				item: { count: 1, id: "simplyswords:hiveheart" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: -0.5d
+		}
+		{
+			id: "54168D78C57AFFB9"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "101268B49D22F699"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4A9A31302C0E882F"
+				item: { count: 1, id: "simplyswords:waxweaver" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: -0.5d
+		}
+		{
+			id: "305D19A4A0F926B8"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "7F65603154051EA7"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6976A6CD856B0FAF"
+				item: { count: 1, id: "simplyswords:emberlash" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: -0.5d
+		}
+		{
+			id: "5FF36F2226B439C9"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "62E5059A88A1BBC8"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "349DDF08C298996E"
+				item: { count: 1, id: "simplyswords:whisperwind" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: -0.5d
+		}
+		{
+			id: "6BDF213F77711808"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "6428046922397025"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6B6C5D028095DBB1"
+				item: { count: 1, id: "simplyswords:harbinger" }
+				type: "item"
+			}]
+			x: 34.0d
+			y: -1.0d
+		}
+		{
+			id: "7C64CA26CA6EB270"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "41483B1BF413461F"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "45373C4FFDAD23F0"
+				item: { count: 1, id: "simplyswords:sunfire" }
+				type: "item"
+			}]
+			x: 34.0d
+			y: -3.0d
+		}
+		{
+			id: "6DB70B76FB3B13F5"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "0D421C3CF18C75F5"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7DECB922103D1CE4"
+				item: { count: 1, id: "simplyswords:stars_edge" }
+				type: "item"
+			}]
+			x: 33.0d
+			y: -1.5d
+		}
+		{
+			id: "26A0ACFCE8FC3278"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "59E546A30AFC44B5"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "21E6C6463A3FC31A"
+				item: { count: 1, id: "simplyswords:wickpiercer" }
+				type: "item"
+			}]
+			x: 33.0d
+			y: -0.5d
+		}
+		{
+			id: "35564D5A3F4D7759"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "2D41E158D45592E5"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6ECA7D3DE12EBCAF"
+				item: { count: 1, id: "simplyswords:tempest" }
+				type: "item"
+			}]
+			x: 34.0d
+			y: -2.0d
+		}
+		{
+			id: "1825FD0B8C188571"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "3743256FBB617B15"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "65CE33AC53343F3A"
+				item: { count: 1, id: "simplyswords:flamewind" }
+				type: "item"
+			}]
+			x: 33.0d
+			y: -3.5d
+		}
+		{
+			id: "4C09ECDF223E118B"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "46B6153B9F32794C"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "141D5BE3ECF7978D"
+				item: { count: 1, id: "simplyswords:ribboncleaver" }
+				type: "item"
+			}]
+			x: 33.0d
+			y: -2.5d
+		}
+		{
+			id: "23DA4435EB1DFFE0"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "229DE93A5F980281"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6BA0B9D33EFF02E5"
+				item: { count: 1, id: "simplyswords:wraithfang" }
+				type: "item"
+			}]
+			x: 31.0d
+			y: -0.5d
+		}
+		{
+			id: "69364B656BE533BD"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "3EE9CED5B131BF1B"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6C94CD7DBD1AB0B8"
+				item: { count: 1, id: "simplyswords:caelestis" }
+				type: "item"
+			}]
+			x: 32.0d
+			y: -0.5d
+		}
+		{
+			id: "6451FAADEB1F00F4"
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "1705FECEACA48E3D"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "099852B7C39638AA"
+				item: { components: { "relics:data": { abilities: { abilities: { spawn_vortex: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 25.61914d }, damage: { initialValue: 6.61739d }, height: { initialValue: 3.21353d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "reliquified_lenders_cataclysm:void_vortex_in_bottle" }
+				type: "item"
+			}]
+			x: 31.5d
+			y: 6.0d
+		}
+		{
+			id: "0403DAA93CF784E1"
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "7CD69EB4A203E11B"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "5FDD605FCE886B95"
+				item: { components: { "relics:data": { abilities: { abilities: { protective_bubble: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { attack_blocks: { initialValue: 2.92684d }, cooldown: { initialValue: 34.75689d }, damage: { initialValue: 0.52302d }, projectiles: { initialValue: 16.04365d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "reliquified_lenders_cataclysm:void_bubble" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 3.0d
+		}
+		{
+			id: "372E40D456A5B379"
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "76B2A29717B39DB1"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "530D95C8309A5722"
+				item: { components: { "relics:data": { abilities: { abilities: { seismic_zone: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 1.59871d }, radius: { initialValue: 2.48666d }, waves: { initialValue: 2.35403d } } }, void_invulnerability: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } }, void_rune: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 16.51411d }, damage: { initialValue: 1.49336d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "reliquified_lenders_cataclysm:void_cloak" }
+				type: "item"
+			}]
+			x: 31.5d
+			y: 3.0d
+		}
+		{
+			id: "4B2CF7502CC339C3"
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "10FD6C253039C5E9"
+				item: {
+					count: 1
+					id: "minecraft:experience_bottle"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "766640928AB8BC8B"
+				item: { components: { "relics:data": { abilities: { abilities: { glowing_scour: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 17.78712d }, glowing_time: { initialValue: 10.31254d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "reliquified_lenders_cataclysm:scouring_eye" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 6.0d
+		}
+		{
+			id: "4ECF34DA3EDED94F"
+			shape: "gear"
+			size: 3.0d
+			tasks: [{
+				id: "0EF111C38918B43E"
+				item: { count: 1, id: "zenith:zenith" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: 4.5d
+		}
+	]
+}

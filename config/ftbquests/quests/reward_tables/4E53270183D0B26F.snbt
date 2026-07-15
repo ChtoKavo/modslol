@@ -1,0 +1,32 @@
+{
+	hide_tooltip: true
+	id: "4E53270183D0B26F"
+	loot_size: 1
+	order_index: 32
+	rewards: [
+		{
+			command: "/summon cataclysm:void_howitzer ~ ~20 ~"
+			id: "64A849E7928B3BD7"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "5B6924283448C371"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "61ECA29455FB9D29"
+			item: {
+				count: 1
+				id: "ironchest:diamond_chest"
+			}
+			weight: 25.0f
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+	id: "4F55BF69229FD8A7"
+	loot_size: 1
+	order_index: 66
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "54FCC7B7F8EA1F28"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/execute summon born_in_chaos_v1:lifestealer_true_form run summon born_in_chaos_v1:spiritof_chaos"
+			id: "7EC5B863BAA161B4"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			count: 8
+			id: "7EF938031485E275"
+			item: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+		}
+	]
+}

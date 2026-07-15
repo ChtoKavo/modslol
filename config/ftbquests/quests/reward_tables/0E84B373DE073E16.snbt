@@ -1,0 +1,22 @@
+{
+	id: "0E84B373DE073E16"
+	loot_size: 1
+	order_index: 52
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "6C71CB78C056166B"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "5606999A7DBE4D5B", item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "gametechbcs_spellbooks:flames_reborn", index: 0, level: 3, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" } }
+		{
+			command: "/fill ~ ~ ~ ~ ~1 ~ lava replace air"
+			id: "3F77B0354C68FB2A"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

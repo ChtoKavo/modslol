@@ -1,0 +1,22 @@
+{
+	id: "6DCEDB9CFB2ACF86"
+	loot_size: 1
+	order_index: 71
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "7F2E5E8DA446FA6D"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "53989EEA3B5C6B44", item: { count: 1, id: "fdbosses:fire_and_ice_core" } }
+		{
+			command: "/effect give Symraaak irons_spellbooks:antigravity 2 255"
+			id: "6932B975DFBB91DA"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

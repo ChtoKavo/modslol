@@ -1,0 +1,1 @@
+loot.modifiers.removeByName("aero_additions:chests/trial_chambers/ominous_vault_add");

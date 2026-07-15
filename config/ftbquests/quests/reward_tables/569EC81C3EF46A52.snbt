@@ -1,0 +1,22 @@
+{
+	id: "569EC81C3EF46A52"
+	loot_size: 1
+	order_index: 60
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "4BDEDEEB618BFDE2"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/summon born_in_chaos_v1:maggot ~ ~ ~ {Health:9999f,CustomName:'{\"text\":\"ТРУПНЫЙ ОПАРЫШ ХАОСА\",\"color\":\"yellow\",\"bold\":true}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.max_health\",base:9999}]}"
+			id: "65DE225913EAE4FF"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "74D3A455D60B5248", item: { components: { "irons_spellbooks:spell_container": { data: [ { id: "ess_requiem:finality_of_decay", index: 0, level: 1, locked: 1b }, { id: "ess_requiem:corpse_explosion", index: 1, level: 1, locked: 1b }, { id: "ess_requiem:decaying_will", index: 2, level: 1, locked: 1b } ], maxSpells: 3, mustEquip: 0b, spellWheel: 1b } }, count: 1, id: "ess_requiem:arm_of_decay" } }
+	]
+}

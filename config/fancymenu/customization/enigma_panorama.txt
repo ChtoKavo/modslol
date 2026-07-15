@@ -1,0 +1,40 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = %fancymenu:universal_layout%
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1742877017189
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  universal_layout_whitelist = confirm_screen;tfar.missingmodswarning.client.MissingModsWarningScreen;
+  universal_layout_blacklist = drippy_loading_overlay;level_loading_screen;pause_screen;controls_screen;death_screen;title_confirm_screen;welcomescreen_welcome;welcomescreen_update;com.natamus.starterkit_common_neoforge.inventory.StarterKitInventoryScreen;
+  [loading_requirement_container_meta:0b7f93b4-6782-4057-84e8-59fa62eeadc8-1742878144556] = [groups:][instances:]
+}
+
+menu_background {
+  panorama_name = enigma_1.3
+  background_type = panorama
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = false
+}
+
+scroll_list_customization {
+  preserve_scroll_list_header_footer_aspect_ratio = true
+  render_scroll_list_header_shadow = true
+  render_scroll_list_footer_shadow = true
+  show_scroll_list_header_footer_preview_in_editor = false
+  repeat_scroll_list_header_texture = false
+  repeat_scroll_list_footer_texture = false
+  show_screen_background_overlay_on_custom_background = false
+  apply_vanilla_background_blur = false
+}
+
+layout_action_executable_blocks {
+}
+

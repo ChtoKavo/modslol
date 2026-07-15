@@ -1,0 +1,31 @@
+{
+	hide_tooltip: true
+	id: "2A8DD0D5D5248926"
+	loot_size: 1
+	order_index: 28
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "18072BF7519CBE04"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			command: "/summon born_in_chaos_v1:dire_hound_leader"
+			id: "4D6BE4A782C178F8"
+			permission_level: 2
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "7924C4497F8C2CAB"
+			item: {
+				count: 1
+				id: "create_ironworks:steel_block"
+			}
+			weight: 25.0f
+		}
+	]
+}

@@ -1,0 +1,1 @@
+loot.modifiers.removeByName("gtbcs_geomancy_plus:entity/bluff_modifier");

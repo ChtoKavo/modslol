@@ -1,0 +1,29 @@
+{
+	id: "7948CF2AFECDC099"
+	loot_size: 1
+	order_index: 77
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "7B6838991459DBB1"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			count: 16
+			id: "4CF3912CC2EC7A29"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:dark_atrium"
+			}
+		}
+		{
+			command: "/execute in minecraft:the_nether run teleport @p 666 100 666"
+			id: "538D7963E822E7B2"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

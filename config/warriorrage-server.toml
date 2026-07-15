@@ -1,0 +1,32 @@
+#Server config settings
+[server]
+	#Minimal kill count for rage to enable
+	# Default: 3
+	# Range: 0 ~ 1000
+	minimalKillCount = 10
+	#In Seconds
+	# Default: 20
+	# Range: 0 ~ 1000
+	rageDuration = 10
+	#Max kill count for rage bonus damage
+	# Default: 20
+	# Range: 0 ~ 1000
+	maxKillCountCap = 80
+	#Number of kills, which will multiply the bonus damage eg. 5 means, every 5 kills attack damage will be increased by bonusDamage value
+	# Default: 4
+	# Range: 1 ~ 1000
+	killIntervalBetweenNextBonus = 10
+	#Bonus damage per 4 kills in a row
+	# Default: 0.5
+	# Range: 0.01 ~ 10.0
+	bonusDamage = 1.0
+	#Enable Fire Damage
+	enableFireDamage = false
+	#Required minimal kill count for fire damage to apply
+	# Default: 20
+	# Range: 0 ~ 1000
+	fireDamageRequiredKillCount = 30
+	#List of effects that are being applied on hit, use the following syntax 'registryEffectName, requiredKillCount (1-100), duration in ticks (1-1000)[20ticks = 1 second], amplifier (0-255)' - example: 'minecraft:slowness, 5, 40, 1'
+	onHitEffects = ["born_in_chaos_v1:vampiric_touch, 80, 20, 0"]
+	#List of effects that are being applied to player, use the following syntax 'registryEffectName, requiredKillCount (1-100), duration in ticks (1-1000)[20ticks = 1 second], amplifier (0-255)' - example: 'minecraft:regeneration, 15, 40, 1'
+	playerEffects = []

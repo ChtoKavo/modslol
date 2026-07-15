@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"enigmaticlegacyplus:abyssal_heart","components":{"enigmaticlegacyplus:taintable":true,"enigmaticlegacyplus:eldritch_timer":1.0}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:target"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

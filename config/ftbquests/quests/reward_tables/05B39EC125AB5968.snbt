@@ -1,0 +1,15 @@
+{
+	id: "05B39EC125AB5968"
+	loot_size: 1
+	order_index: 128
+	rewards: [
+		{
+			command: "/summon minecraft:slime ~ ~ ~ {Size:60,Health:100000.0f,Attributes:[{Name:\"generic.movement_speed\",Base:0.3d}],PersistenceRequired:1b}"
+			id: "25CF531BF92DB18D"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "5A144649B36571B3", item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:fortify", index: 0, level: 25, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" } }
+	]
+}

@@ -1,0 +1,19 @@
+{
+	id: "3FC423F1C9996AD6"
+	loot_size: 1
+	order_index: 121
+	rewards: [
+		{
+			command: "/puffish_skills skills reset @s puffish_skills:skilltree"
+			id: "560FA02C67395A7B"
+			permission_level: 2
+			type: "command"
+		}
+		{
+			command: "/puffish_skills points add @s puffish_skills:skilltree 7"
+			id: "3DCBA6F42D0C24F9"
+			permission_level: 2
+			type: "command"
+		}
+	]
+}

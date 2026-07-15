@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"block_factorys_bosses:underworld_arena_key"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"block_factorys_bosses:ancient_trial_key"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

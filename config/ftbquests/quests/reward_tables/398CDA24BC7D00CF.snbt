@@ -1,0 +1,32 @@
+{
+	hide_tooltip: true
+	id: "398CDA24BC7D00CF"
+	loot_size: 1
+	order_index: 26
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "3296FC4FCA66C41E"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			command: "/effect give @s born_in_chaos_v1:bone_fracture 300"
+			id: "31070022F98F994A"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "428DC4E776B0A0DB"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:hound_trap"
+			}
+			weight: 25.0f
+		}
+	]
+}

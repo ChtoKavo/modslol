@@ -1,0 +1,22 @@
+{
+	id: "7C6819FE1E5EDE10"
+	loot_size: 1
+	order_index: 67
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "00B7E9F20A457AB4"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/execute summon cataclysm:aptrgangr run summon born_in_chaos_v1:spiritof_chaos"
+			id: "2E7C7D29C339D861"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "1FABA387640D9E51", item: { count: 1, id: "create_sa:creative_filling_tank" } }
+	]
+}

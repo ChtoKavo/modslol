@@ -1,0 +1,1425 @@
+{
+  "config_version": "1.0.11",
+  "general": {
+    "min_structure_distance_from_world_center": 151,
+    "disable_all_structures": false,
+    "enable_global_spacing_and_separation_modifier": true,
+    "global_spacing_and_separation_modifier": 1.0
+  },
+  "structures": [
+    {
+      "name": "minecraft:desert_pyramid",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [
+        "biomesoplenty:wasteland",
+        "biomesoplenty:lush_desert"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "adventuredungeons:bygonedungeon",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 116,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 116,
+      "whitelisted_biomes": [
+        "biomesoplenty:grassland",
+        "biomesoplenty:seasonal_forest",
+        "biomesoplenty:lavender_field",
+        "biomesoplenty:orchard",
+        "biomesoplenty:prairie",
+        "biomesoplenty:jacaranda_glade",
+        "biomesoplenty:maple_woods",
+        "biomesoplenty:scrubland",
+        "biomesoplenty:woodland"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "adventuredungeons:coldlair",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 116,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 116,
+      "whitelisted_biomes": [
+        "biomesoplenty:tundra",
+        "biomesoplenty:muskeg",
+        "biomesoplenty:coniferous_forest",
+        "biomesoplenty:cold_desert",
+        "biomesoplenty:snowy_maple_woods",
+        "biomesoplenty:snowy_fir_clearing",
+        "biomesoplenty:snowy_coniferous_forest",
+        "biomesoplenty:snowblossom_grove",
+        "minecraft:snowy_beach",
+        "minecraft:snowy_slopes"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "adventuredungeons:murkydungeon",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 116,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 116,
+      "whitelisted_biomes": [
+        "biomesoplenty:wetland",
+        "biomesoplenty:overgrown_greens",
+        "biomesoplenty:marsh",
+        "biomesoplenty:bayou"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "adventuredungeons:trialrooms",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 116,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 116,
+      "whitelisted_biomes": [
+        "minecraft:savanna",
+        "biomesoplenty:dryland",
+        "minecraft:windswept_savanna",
+        "biomesoplenty:lush_savanna"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "block_factorys_bosses:dragon_tower",
+      "is_disabled": true,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 160,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 160,
+      "whitelisted_biomes": [
+        "biomesoplenty:shrubland",
+        "biomesoplenty:moor",
+        "biomesoplenty:grassland",
+        "biomesoplenty:orchard",
+        "biomesoplenty:volcano",
+        "biomesoplenty:volcanic_plains"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "block_factorys_bosses:sandworm_nest",
+      "is_disabled": true,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 64,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 64,
+      "whitelisted_biomes": [
+        "biomesoplenty:wasteland",
+        "biomesoplenty:lush_desert"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "block_factorys_bosses:underworld_arena",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 120,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 120,
+      "whitelisted_biomes": [
+        "incendium:withered_forest",
+        "incendium:volcanic_deltas"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "block_factorys_bosses:yeti_hideout",
+      "is_disabled": true,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 64,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 64,
+      "whitelisted_biomes": [
+        "minecraft:snowy_slopes",
+        "minecraft:snowy_beach",
+        "minecraft:ice_spikes",
+        "biomesoplenty:cold_desert"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "born_in_chaos_v1:dark_tower_plain",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 64,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 64,
+      "whitelisted_biomes": [
+        "biomesoplenty:pasture",
+        "biomesoplenty:prairie",
+        "biomesoplenty:volcanic_plains"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "bosses_of_mass_destruction:obsidilith_arena",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 80,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 80,
+      "whitelisted_biomes": [
+        "stellarity:prismarine_forest",
+        "stellarity:prismatic_dunes",
+        "stellarity:sculk_growth",
+        "stellarity:the_hallow",
+        "stellarity:the_nest",
+        "stellarity:warped_marsh",
+        "stellarity:flesh_tundra",
+        "stellarity:fiery_hills",
+        "stellarity:endless_dunes",
+        "stellarity:ender_wastes",
+        "stellarity:end_wilds",
+        "stellarity:end_shrubland",
+        "stellarity:dragons_den",
+        "stellarity:crystal_crags",
+        "stellarity:blazing_dunes",
+        "stellarity:ashfall_deltas",
+        "stellarity:amethyst_forest"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "cataclysm:acropolis",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 187,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 187,
+      "whitelisted_biomes": [
+        "minecraft:deep_frozen_ocean",
+        "minecraft:deep_ocean",
+        "minecraft:deep_lukewarm_ocean",
+        "minecraft:deep_cold_ocean"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "cataclysm:burning_arena",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [
+        "minecraft:crimson_forest",
+        "incendium:volcanic_deltas",
+        "incendium:withered_forest",
+        "minecraft:basalt_deltas"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "cataclysm:cursed_pyramid",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [
+        "biomesoplenty:wasteland",
+        "biomesoplenty:lush_desert"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "cataclysm:frosted_prison",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 128,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 128,
+      "whitelisted_biomes": [
+        "biomesoplenty:cold_desert",
+        "minecraft:ice_spikes"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "cataclysm:ruined_citadel",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [
+        "stellarity:hallowed_tundra",
+        "stellarity:prismarine_forest",
+        "stellarity:prismatic_dunes",
+        "stellarity:sculk_growth",
+        "stellarity:the_hallow",
+        "stellarity:the_nest",
+        "stellarity:warped_marsh",
+        "stellarity:frozen_spikes",
+        "stellarity:frozen_shrubland",
+        "stellarity:frozen_marsh",
+        "stellarity:frosted_hills",
+        "stellarity:flesh_tundra",
+        "stellarity:fiery_hills",
+        "stellarity:endless_dunes",
+        "stellarity:ender_wastes",
+        "stellarity:end_wilds",
+        "stellarity:end_shrubland",
+        "stellarity:dragons_den",
+        "stellarity:crystal_crags",
+        "stellarity:blazing_dunes",
+        "stellarity:ashfall_deltas",
+        "stellarity:amethyst_forest"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "cataclysm:soul_black_smith",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 80,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 80,
+      "whitelisted_biomes": [
+        "incendium:quartz_flats",
+        "incendium:volcanic_deltas"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "enigmaticlegacyplus:spellstone_hut",
+      "is_disabled": true,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "explorify:black_spiral",
+      "is_disabled": true,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 116,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 116,
+      "whitelisted_biomes": [],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "hopo:portal/overworld/portal_ruined",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 83,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 83,
+      "whitelisted_biomes": [
+        "minecraft:snowy_plains",
+        "minecraft:plains"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "iceandfire:fire_dragon_cave",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [
+        "biomesoplenty:rocky_shrubland",
+        "biomesoplenty:orchard",
+        "biomesoplenty:wasteland_steppe",
+        "minecraft:birch_forest",
+        "minecraft:forest",
+        "biomesoplenty:pasture",
+        "biomesoplenty:overgrown_greens",
+        "biomesoplenty:grassland",
+        "biomesoplenty:moor",
+        "biomesoplenty:volcanic_plains",
+        "biomesoplenty:volcano",
+        "biomesoplenty:shrubland",
+        "biomesoplenty:highland",
+        "biomesoplenty:jade_cliffs",
+        "biomesoplenty:lush_desert",
+        "biomesoplenty:wasteland",
+        "biomesoplenty:dryland",
+        "minecraft:wooded_badlands",
+        "minecraft:badlands"
+      ],
+      "blacklisted_biomes": [
+        "minecraft:jungle",
+        "minecraft:sparse_jungle",
+        "minecraft:windswept_savanna",
+        "minecraft:bamboo_jungle",
+        "minecraft:mangrove_swamp"
+      ]
+    },
+    {
+      "name": "iceandfire:fire_dragon_roost",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [
+        "biomesoplenty:scrubland",
+        "biomesoplenty:rocky_shrubland",
+        "biomesoplenty:orchard",
+        "biomesoplenty:wasteland_steppe",
+        "biomesoplenty:pasture",
+        "biomesoplenty:overgrown_greens",
+        "biomesoplenty:grassland",
+        "biomesoplenty:moor",
+        "biomesoplenty:volcanic_plains",
+        "biomesoplenty:volcano",
+        "biomesoplenty:shrubland",
+        "biomesoplenty:highland",
+        "biomesoplenty:jade_cliffs",
+        "biomesoplenty:lush_desert",
+        "biomesoplenty:wasteland",
+        "biomesoplenty:dryland",
+        "minecraft:badlands",
+        "minecraft:wooded_badlands"
+      ],
+      "blacklisted_biomes": [
+        "minecraft:jungle",
+        "minecraft:sparse_jungle",
+        "minecraft:windswept_savanna",
+        "minecraft:bamboo_jungle",
+        "minecraft:mangrove_swamp"
+      ]
+    },
+    {
+      "name": "iceandfire:hydra_cave",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [
+        "biomesoplenty:wetland",
+        "biomesoplenty:marsh",
+        "biomesoplenty:bayou"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "iceandfire:ice_dragon_cave",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [
+        "biomesoplenty:snowblossom_grove",
+        "biomesoplenty:snowy_maple_woods",
+        "biomesoplenty:tundra",
+        "minecraft:cherry_grove",
+        "biomesoplenty:snowy_coniferous_forest",
+        "biomesoplenty:coniferous_forest",
+        "biomesoplenty:redwood_forest",
+        "biomesoplenty:muskeg",
+        "biomesoplenty:cold_desert"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "iceandfire:ice_dragon_roost",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [
+        "biomesoplenty:snowblossom_grove",
+        "biomesoplenty:tundra",
+        "biomesoplenty:muskeg",
+        "biomesoplenty:cold_desert"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "iceandfire:lightning_dragon_cave",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [
+        "biomesoplenty:bayou",
+        "biomesoplenty:wetland"
+      ],
+      "blacklisted_biomes": [
+        "minecraft:badlands",
+        "minecraft:eroded_badlands",
+        "minecraft:wooded_badlands"
+      ]
+    },
+    {
+      "name": "iceandfire:lightning_dragon_roost",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [
+        "biomesoplenty:bayou",
+        "biomesoplenty:wetland"
+      ],
+      "blacklisted_biomes": [
+        "minecraft:badlands",
+        "minecraft:eroded_badlands",
+        "minecraft:wooded_badlands"
+      ]
+    },
+    {
+      "name": "iceandfire:mausoleum",
+      "is_disabled": true,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "iceandfire:siren_island",
+      "is_disabled": true,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "irons_spellbooks:mangrove_hut",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 20,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 20,
+      "whitelisted_biomes": [],
+      "blacklisted_biomes": [
+        "biomesoplenty:muskeg"
+      ]
+    },
+    {
+      "name": "mowziesmobs:frostmaw_spawn",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [],
+      "blacklisted_biomes": [
+        "minecraft:mushroom_fields",
+        "minecraft:deep_frozen_ocean",
+        "minecraft:frozen_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:cold_ocean",
+        "minecraft:deep_ocean",
+        "minecraft:ocean",
+        "minecraft:deep_lukewarm_ocean",
+        "minecraft:lukewarm_ocean",
+        "minecraft:warm_ocean",
+        "minecraft:stony_shore",
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp",
+        "minecraft:windswept_gravelly_hills",
+        "minecraft:grove",
+        "minecraft:windswept_hills",
+        "minecraft:windswept_forest",
+        "minecraft:taiga",
+        "minecraft:plains",
+        "minecraft:meadow",
+        "minecraft:beach",
+        "minecraft:forest",
+        "minecraft:old_growth_spruce_taiga",
+        "minecraft:flower_forest",
+        "minecraft:birch_forest",
+        "minecraft:dark_forest",
+        "minecraft:savanna_plateau",
+        "minecraft:savanna",
+        "minecraft:jungle",
+        "minecraft:badlands",
+        "minecraft:desert",
+        "minecraft:wooded_badlands",
+        "minecraft:jagged_peaks",
+        "minecraft:stony_peaks",
+        "minecraft:frozen_river",
+        "minecraft:river",
+        "minecraft:old_growth_pine_taiga",
+        "minecraft:sunflower_plains",
+        "minecraft:old_growth_birch_forest",
+        "minecraft:sparse_jungle",
+        "minecraft:bamboo_jungle",
+        "minecraft:eroded_badlands",
+        "minecraft:windswept_savanna",
+        "minecraft:cherry_grove",
+        "minecraft:frozen_peaks",
+        "minecraft:dripstone_caves",
+        "minecraft:lush_caves",
+        "minecraft:deep_dark",
+        "biomesoplenty:aspen_glade",
+        "biomesoplenty:auroral_garden",
+        "biomesoplenty:bayou",
+        "biomesoplenty:bog",
+        "biomesoplenty:coniferous_forest",
+        "biomesoplenty:crag",
+        "biomesoplenty:dead_forest",
+        "biomesoplenty:dryland",
+        "biomesoplenty:dune_beach",
+        "biomesoplenty:field",
+        "biomesoplenty:fir_clearing",
+        "biomesoplenty:floodplain",
+        "biomesoplenty:forested_field",
+        "biomesoplenty:fungal_jungle",
+        "biomesoplenty:glowing_grotto",
+        "biomesoplenty:grassland",
+        "biomesoplenty:gravel_beach",
+        "biomesoplenty:highland",
+        "biomesoplenty:hot_springs",
+        "biomesoplenty:jacaranda_glade",
+        "biomesoplenty:jade_cliffs",
+        "biomesoplenty:lavender_field",
+        "biomesoplenty:lush_desert",
+        "biomesoplenty:lush_savanna",
+        "biomesoplenty:maple_woods",
+        "biomesoplenty:marsh",
+        "biomesoplenty:mediterranean_forest",
+        "biomesoplenty:moor",
+        "biomesoplenty:muskeg",
+        "biomesoplenty:mystic_grove",
+        "biomesoplenty:old_growth_dead_forest",
+        "biomesoplenty:old_growth_woodland",
+        "biomesoplenty:ominous_woods",
+        "biomesoplenty:orchard",
+        "biomesoplenty:origin_valley",
+        "biomesoplenty:overgrown_greens",
+        "biomesoplenty:pasture",
+        "biomesoplenty:prairie",
+        "biomesoplenty:pumpkin_patch",
+        "biomesoplenty:rainforest",
+        "biomesoplenty:redwood_forest",
+        "biomesoplenty:rocky_rainforest",
+        "biomesoplenty:rocky_shrubland",
+        "biomesoplenty:scrubland",
+        "biomesoplenty:seasonal_forest",
+        "biomesoplenty:shrubland",
+        "biomesoplenty:spider_nest",
+        "biomesoplenty:tropics",
+        "biomesoplenty:tundra",
+        "biomesoplenty:volcanic_plains",
+        "biomesoplenty:volcano",
+        "biomesoplenty:wasteland",
+        "biomesoplenty:wasteland_steppe",
+        "biomesoplenty:wetland",
+        "biomesoplenty:wintry_origin_valley",
+        "biomesoplenty:woodland"
+      ]
+    },
+    {
+      "name": "mowziesmobs:umvuthana_grove",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [],
+      "blacklisted_biomes": [
+        "minecraft:mushroom_fields",
+        "minecraft:deep_frozen_ocean",
+        "minecraft:frozen_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:cold_ocean",
+        "minecraft:deep_ocean",
+        "minecraft:ocean",
+        "minecraft:deep_lukewarm_ocean",
+        "minecraft:lukewarm_ocean",
+        "minecraft:warm_ocean",
+        "minecraft:stony_shore",
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp",
+        "minecraft:snowy_slopes",
+        "minecraft:snowy_plains",
+        "minecraft:snowy_beach",
+        "minecraft:windswept_gravelly_hills",
+        "minecraft:grove",
+        "minecraft:windswept_hills",
+        "minecraft:snowy_taiga",
+        "minecraft:windswept_forest",
+        "minecraft:taiga",
+        "minecraft:plains",
+        "minecraft:meadow",
+        "minecraft:beach",
+        "minecraft:forest",
+        "minecraft:old_growth_spruce_taiga",
+        "minecraft:flower_forest",
+        "minecraft:birch_forest",
+        "minecraft:dark_forest",
+        "minecraft:jungle",
+        "minecraft:badlands",
+        "minecraft:desert",
+        "minecraft:wooded_badlands",
+        "minecraft:jagged_peaks",
+        "minecraft:stony_peaks",
+        "minecraft:frozen_river",
+        "minecraft:river",
+        "minecraft:ice_spikes",
+        "minecraft:old_growth_pine_taiga",
+        "minecraft:sunflower_plains",
+        "minecraft:old_growth_birch_forest",
+        "minecraft:sparse_jungle",
+        "minecraft:bamboo_jungle",
+        "minecraft:eroded_badlands",
+        "minecraft:cherry_grove",
+        "minecraft:frozen_peaks",
+        "minecraft:dripstone_caves",
+        "minecraft:lush_caves",
+        "minecraft:deep_dark",
+        "biomesoplenty:aspen_glade",
+        "biomesoplenty:auroral_garden",
+        "biomesoplenty:bayou",
+        "biomesoplenty:bog",
+        "biomesoplenty:cold_desert",
+        "biomesoplenty:coniferous_forest",
+        "biomesoplenty:crag",
+        "biomesoplenty:dead_forest",
+        "biomesoplenty:dryland",
+        "biomesoplenty:dune_beach",
+        "biomesoplenty:field",
+        "biomesoplenty:fir_clearing",
+        "biomesoplenty:floodplain",
+        "biomesoplenty:forested_field",
+        "biomesoplenty:fungal_jungle",
+        "biomesoplenty:glowing_grotto",
+        "biomesoplenty:grassland",
+        "biomesoplenty:gravel_beach",
+        "biomesoplenty:highland",
+        "biomesoplenty:hot_springs",
+        "biomesoplenty:jacaranda_glade",
+        "biomesoplenty:jade_cliffs",
+        "biomesoplenty:lavender_field",
+        "biomesoplenty:lush_desert",
+        "biomesoplenty:maple_woods",
+        "biomesoplenty:marsh",
+        "biomesoplenty:mediterranean_forest",
+        "biomesoplenty:moor",
+        "biomesoplenty:muskeg",
+        "biomesoplenty:mystic_grove",
+        "biomesoplenty:old_growth_dead_forest",
+        "biomesoplenty:old_growth_woodland",
+        "biomesoplenty:ominous_woods",
+        "biomesoplenty:orchard",
+        "biomesoplenty:origin_valley",
+        "biomesoplenty:overgrown_greens",
+        "biomesoplenty:pasture",
+        "biomesoplenty:prairie",
+        "biomesoplenty:pumpkin_patch",
+        "biomesoplenty:rainforest",
+        "biomesoplenty:redwood_forest",
+        "biomesoplenty:rocky_rainforest",
+        "biomesoplenty:rocky_shrubland",
+        "biomesoplenty:scrubland",
+        "biomesoplenty:seasonal_forest",
+        "biomesoplenty:shrubland",
+        "biomesoplenty:snowblossom_grove",
+        "biomesoplenty:snowy_coniferous_forest",
+        "biomesoplenty:snowy_fir_clearing",
+        "biomesoplenty:snowy_maple_woods",
+        "biomesoplenty:spider_nest",
+        "biomesoplenty:tropics",
+        "biomesoplenty:tundra",
+        "biomesoplenty:volcanic_plains",
+        "biomesoplenty:volcano",
+        "biomesoplenty:wasteland",
+        "biomesoplenty:wasteland_steppe",
+        "biomesoplenty:wetland",
+        "biomesoplenty:wintry_origin_valley",
+        "biomesoplenty:woodland"
+      ]
+    },
+    {
+      "name": "nova_structures:bunker",
+      "is_disabled": true,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 100,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 100,
+      "whitelisted_biomes": [],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "nova_structures:conduit_ruin",
+      "is_disabled": true,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 100,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 100,
+      "whitelisted_biomes": [],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "nova_structures:desert_ruins",
+      "is_disabled": true,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 100,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 100,
+      "whitelisted_biomes": [],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "nova_structures:jungle_ruins",
+      "is_disabled": true,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 100,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 100,
+      "whitelisted_biomes": [],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "skyarena:ice_arena",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 80,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 80,
+      "whitelisted_biomes": [
+        "minecraft:frozen_river",
+        "minecraft:frozen_ocean",
+        "minecraft:deep_frozen_ocean"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "skyarena:sky_arena",
+      "is_disabled": false,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 80,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 80,
+      "whitelisted_biomes": [
+        "biomesoplenty:pasture",
+        "biomesoplenty:scrubland",
+        "biomesoplenty:shrubland",
+        "biomesoplenty:rocky_shrubland",
+        "minecraft:savanna_plateau",
+        "minecraft:savanna",
+        "biomesoplenty:lush_savanna",
+        "biomesoplenty:overgrown_greens",
+        "biomesoplenty:grassland",
+        "biomesoplenty:wasteland_steppe",
+        "biomesoplenty:orchard",
+        "minecraft:meadow",
+        "minecraft:sunflower_plains",
+        "minecraft:plains",
+        "biomesoplenty:wasteland"
+      ],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "supplementaries:road_sign",
+      "is_disabled": true,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 0,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 0,
+      "whitelisted_biomes": [],
+      "blacklisted_biomes": []
+    },
+    {
+      "name": "trek:end/medium/end_city",
+      "is_disabled": true,
+      "enable_flatness_check": false,
+      "flatness_check_distance": 127,
+      "flatness_check_threshold": 10,
+      "enable_biome_check": false,
+      "biome_check_distance": 127,
+      "whitelisted_biomes": [],
+      "blacklisted_biomes": [
+        "minecraft:end_highlands",
+        "minecraft:end_midlands",
+        "stellarity:the_hallow",
+        "stellarity:end_wilds",
+        "stellarity:ender_wastes",
+        "stellarity:warped_marsh",
+        "stellarity:frosted_valley",
+        "stellarity:prismarine_forest",
+        "stellarity:amethyst_forest",
+        "stellarity:endless_dunes",
+        "stellarity:prismatic_dunes",
+        "stellarity:crystal_crags",
+        "stellarity:hallowed_tundra",
+        "stellarity:frozen_marsh",
+        "stellarity:frozen_spikes",
+        "stellarity:frozen_shrubland",
+        "stellarity:end_shrubland",
+        "biomesoplenty:end_corruption",
+        "biomesoplenty:end_reef",
+        "biomesoplenty:end_wilds"
+      ]
+    }
+  ],
+  "structure_sets": [
+    {
+      "name": "adventuredungeons:bygonedungeon",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 30,
+      "separation": 15
+    },
+    {
+      "name": "adventuredungeons:coldlair",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 30,
+      "separation": 15
+    },
+    {
+      "name": "adventuredungeons:murkydungeon",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 30,
+      "separation": 15
+    },
+    {
+      "name": "adventuredungeons:trialrooms",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 30,
+      "separation": 15
+    },
+    {
+      "name": "alshanex_familiars:end_laboratory",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 25
+    },
+    {
+      "name": "alshanex_familiars:hunter_campsite",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 25
+    },
+    {
+      "name": "betterjungletemples:jungle_temples",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 25
+    },
+    {
+      "name": "block_factorys_bosses:dragon_tower",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 30
+    },
+    {
+      "name": "block_factorys_bosses:sandworm_nest",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 30
+    },
+    {
+      "name": "block_factorys_bosses:underworld_arena",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 25
+    },
+    {
+      "name": "block_factorys_bosses:yeti_hideout",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 30,
+      "separation": 20
+    },
+    {
+      "name": "born_in_chaos_v1:clown_caravan_plains",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 30
+    },
+    {
+      "name": "born_in_chaos_v1:clown_caravan_savanna",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 30
+    },
+    {
+      "name": "born_in_chaos_v1:clown_caravan_taiga",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 30
+    },
+    {
+      "name": "born_in_chaos_v1:dark_tower_forest",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 30
+    },
+    {
+      "name": "born_in_chaos_v1:dark_tower_plain",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 30
+    },
+    {
+      "name": "born_in_chaos_v1:dark_tower_taiga",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 30
+    },
+    {
+      "name": "born_in_chaos_v1:observation_tower_forest",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 30
+    },
+    {
+      "name": "born_in_chaos_v1:observation_tower_plains",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 70,
+      "separation": 40
+    },
+    {
+      "name": "bosses_of_mass_destruction:lich_tower",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 65,
+      "separation": 35
+    },
+    {
+      "name": "bosses_of_mass_destruction:obsidilith_arena",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 60,
+      "separation": 30
+    },
+    {
+      "name": "bosses_of_mass_destruction:void_blossom",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 25
+    },
+    {
+      "name": "cataclysm:acropolis",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 90,
+      "separation": 60
+    },
+    {
+      "name": "cataclysm:ancient_factory",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 100,
+      "separation": 70
+    },
+    {
+      "name": "cataclysm:burning_arena",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 70,
+      "separation": 40
+    },
+    {
+      "name": "cataclysm:cursed_pyramid",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 30
+    },
+    {
+      "name": "cataclysm:frosted_prison",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 70,
+      "separation": 40
+    },
+    {
+      "name": "cataclysm:ruined_citadel",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 70,
+      "separation": 40
+    },
+    {
+      "name": "cataclysm:soul_black_smith",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 30
+    },
+    {
+      "name": "cataclysm:sunken_city",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 90,
+      "separation": 60
+    },
+    {
+      "name": "delighto_flight:cloud_island",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 30
+    },
+    {
+      "name": "dungeons_arise:major_structures",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 70,
+      "separation": 60
+    },
+    {
+      "name": "dungeons_arise:minor_structures",
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 40,
+      "separation": 30
+    },
+    {
+      "name": "dungeons_arise_seven_seas:minor_structures",
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 70,
+      "separation": 60
+    },
+    {
+      "name": "fdbosses:chesed_arena",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 120,
+      "separation": 80
+    },
+    {
+      "name": "fdbosses:geburah_arena",
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 110,
+      "separation": 60
+    },
+    {
+      "name": "fdbosses:malkuth_arena",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 100,
+      "separation": 80
+    },
+    {
+      "name": "friendsandfoes:citadel",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 25,
+      "separation": 15
+    },
+    {
+      "name": "hopo:piglin_ruin",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 32,
+      "separation": 24
+    },
+    {
+      "name": "hopo:portal_deepslate",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 20
+    },
+    {
+      "name": "hopo:portal_dripstone",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 20
+    },
+    {
+      "name": "hopo:portal_lush",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 20
+    },
+    {
+      "name": "hopo:portal_ruined",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 20
+    },
+    {
+      "name": "iceandfire:cyclops_cave",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 30,
+      "separation": 20
+    },
+    {
+      "name": "iceandfire:dragon_cave",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 15,
+      "separation": 12
+    },
+    {
+      "name": "iceandfire:dragon_roost",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 33,
+      "separation": 22
+    },
+    {
+      "name": "iceandfire:gorgon_temple",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 30,
+      "separation": 20
+    },
+    {
+      "name": "iceandfire:graveyard",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 30
+    },
+    {
+      "name": "iceandfire:pixie_village",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 25
+    },
+    {
+      "name": "iceandfire:siren_island",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 30
+    },
+    {
+      "name": "irons_spellbooks:catacombs",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 70,
+      "separation": 40
+    },
+    {
+      "name": "irons_spellbooks:evoker_fort",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 80,
+      "separation": 50
+    },
+    {
+      "name": "irons_spellbooks:ice_spider_den",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 60,
+      "separation": 35
+    },
+    {
+      "name": "irons_spellbooks:impaled_icebreaker",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 70,
+      "separation": 40
+    },
+    {
+      "name": "irons_spellbooks:mangrove_hut",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 25
+    },
+    {
+      "name": "irons_spellbooks:pyromancer_tower",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 70,
+      "separation": 40
+    },
+    {
+      "name": "mes:mega_ship",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 20
+    },
+    {
+      "name": "mes:mega_ship_basic",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 20
+    },
+    {
+      "name": "mes:mega_ship_crashed",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 20
+    },
+    {
+      "name": "mes:mega_ship_crashed_2",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 20
+    },
+    {
+      "name": "mes:mega_ship_crashed_deepslate",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 20
+    },
+    {
+      "name": "mes:mega_ship_deepslate",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 20
+    },
+    {
+      "name": "mes:mega_ship_deepslate_2",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 20
+    },
+    {
+      "name": "mes:mega_ship_deepslate_3",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 20
+    },
+    {
+      "name": "minecraft:ancient_cities",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 25
+    },
+    {
+      "name": "minecraft:trial_chambers",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 70,
+      "separation": 40
+    },
+    {
+      "name": "minecraft:woodland_mansions",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 70,
+      "separation": 20
+    },
+    {
+      "name": "mowziesmobs:frostmaw_spawns",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 25,
+      "separation": 13
+    },
+    {
+      "name": "mowziesmobs:monasteries",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 20,
+      "separation": 10
+    },
+    {
+      "name": "mowziesmobs:umvuthana_groves",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 25,
+      "separation": 13
+    },
+    {
+      "name": "nova_structures:creeping_crypt",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 60,
+      "separation": 10
+    },
+    {
+      "name": "nova_structures:illager_hideout",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 80,
+      "separation": 12
+    },
+    {
+      "name": "nova_structures:shrines",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 60,
+      "separation": 30
+    },
+    {
+      "name": "relicsofrain:overworld_structures",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 60,
+      "separation": 40
+    },
+    {
+      "name": "revamped_shipwrecks:shipwreck",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 30,
+      "separation": 15
+    },
+    {
+      "name": "skyarena:ice_arena",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 100,
+      "separation": 60
+    },
+    {
+      "name": "skyarena:sky_arena",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 100,
+      "separation": 60
+    },
+    {
+      "name": "takesapillage:pillager_structure",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 32,
+      "separation": 16
+    },
+    {
+      "name": "towns_and_towers:towns",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 60,
+      "separation": 20
+    },
+    {
+      "name": "trek:overworld/common",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 30,
+      "separation": 15
+    },
+    {
+      "name": "trek:overworld/medium",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 40,
+      "separation": 20
+    },
+    {
+      "name": "trek:overworld/rare",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 25
+    },
+    {
+      "name": "trek:overworld/very_common",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 20,
+      "separation": 10
+    },
+    {
+      "name": "trek:overworld/very_rare",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 100,
+      "separation": 50
+    },
+    {
+      "name": "u_sea:lighthouse",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 48,
+      "separation": 32
+    }
+  ]
+}

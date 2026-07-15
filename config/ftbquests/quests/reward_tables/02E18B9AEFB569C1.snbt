@@ -1,0 +1,33 @@
+{
+	hide_tooltip: true
+	id: "02E18B9AEFB569C1"
+	loot_size: 1
+	order_index: 41
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "0BD6B16D4E8AAA10"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			count: 10
+			id: "05FCC1E6E0463A62"
+			item: {
+				count: 1
+				id: "clavis:lock_pick"
+			}
+			weight: 25.0f
+		}
+		{
+			command: "/summon irons_spellbooks:dead_king"
+			id: "76F4931B8120D74E"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

@@ -1,0 +1,165 @@
+{
+	id: "4D7E502D060F0E6A"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{
+			count: 16
+			id: "166A4D7B231DF51A"
+			item: {
+				count: 1
+				id: "farmersdelight:roast_chicken"
+			}
+			weight: 90.0f
+		}
+		{
+			count: 64
+			id: "445A7991B55FA312"
+			item: {
+				count: 1
+				id: "create_sa:heap_of_experience"
+			}
+			weight: 100.0f
+		}
+		{
+			id: "00F05E172FB023DA"
+			item: {
+				count: 1
+				id: "iceandfire:hydra_heart"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "43307E5F0732BA83"
+			item: {
+				count: 1
+				id: "irons_spellbooks:decrepit_key"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "3EA513641C46FEBE"
+			item: {
+				count: 1
+				id: "bosses_of_mass_destruction:brimstone_nectar"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 2
+			id: "00A4DCFE6F3CCA02"
+			item: {
+				count: 1
+				id: "ends_delight:steamed_dragon_egg"
+			}
+			weight: 80.0f
+		}
+		{
+			count: 16
+			id: "6E7C3630A9545485"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:sea_terror_stomach"
+			}
+			weight: 50.0f
+		}
+		{
+			count: 5
+			id: "76ADD5E2537F6010"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:bagof_candy"
+			}
+			weight: 60.0f
+		}
+		{
+			count: 2
+			id: "5F61B8BF77B9CDA8"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:transforming_easter_cake"
+			}
+			weight: 70.0f
+		}
+		{
+			id: "2490F868BEF42187"
+			item: {
+				components: {
+					"minecraft:stored_enchantments": {
+						levels: {
+							"minecraft:protection": 10
+						}
+					}
+				}
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			weight: 40.0f
+		}
+		{
+			id: "688F194FF8EA6399"
+			item: {
+				count: 1
+				id: "irons_spellbooks:legendary_ink"
+			}
+			weight: 30.0f
+		}
+		{
+			id: "5E35A21A4B036070"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:eternal_candy"
+			}
+			weight: 2.0f
+		}
+		{ id: "15F026B56ABF5BAB", item: { count: 1, id: "apothic_enchanting:ender_library" } }
+		{
+			count: 3
+			id: "71CFE1B4288EFDC6"
+			item: {
+				count: 1
+				id: "apothic_enchanting:extraction_tome"
+			}
+			weight: 25.0f
+		}
+		{
+			id: "05EAAE7D72B6A083"
+			item: {
+				count: 1
+				id: "mutantmonsters:endersoul_hand"
+			}
+			weight: 5.0f
+		}
+		{
+			id: "3FF87ECC6C386E5B"
+			item: {
+				count: 1
+				id: "iceandfire:dragonsteel_fire_chestplate"
+			}
+			weight: 0.1f
+		}
+		{
+			id: "03EE7ECF86BCCD1C"
+			item: {
+				components: {
+					"minecraft:custom_name": "{\"bold\":false,\"color\":\"light_purple\",\"italic\":false,\"obfuscated\":false,\"strikethrough\":false,\"text\":\"Зелье полёта\",\"underlined\":false}"
+					"minecraft:potion_contents": {
+						potion: "apothic_attributes:long_flying"
+					}
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "4B4AADB20304126A"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:potion_of_rampage"
+			}
+			weight: 35.0f
+		}
+	]
+}

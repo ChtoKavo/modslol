@@ -1,0 +1,15 @@
+{
+	id: "66ACA6431CF5BF04"
+	loot_size: 1
+	order_index: 116
+	rewards: [
+		{ id: "0BA0C3D84B535B56", item: { components: { "minecraft:damage": 2399, "minecraft:enchantments": { levels: { "apothic_enchanting:life_mending": 3, "enigmaticlegacyplus:sorrow_curse": 1, "minecraft:binding_curse": 1, "minecraft:vanishing_curse": 1 } }, "minecraft:repair_cost": 1, "tiered:tiered_modifier": "tiered:armors/cursed" }, count: 1, id: "iceandfire:dragonsteel_fire_leggings" } }
+		{
+			command: "/execute at @s positioned ~ ~15 ~ run summon irons_spellbooks:blood_slash ~ ~ ~ {NoGravity:0b,Damage:19.0f,LeftOwner:1b,Motion:[0.0d,-0.5d,0.0d]}"
+			id: "3EF818F9BB86BD2C"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

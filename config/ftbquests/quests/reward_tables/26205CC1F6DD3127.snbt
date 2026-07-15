@@ -1,0 +1,15 @@
+{
+	id: "26205CC1F6DD3127"
+	loot_size: 1
+	order_index: 100
+	rewards: [
+		{
+			command: "/fill ~5 ~50 ~-5 ~-5 ~50 ~5 minecraft:damaged_anvil"
+			id: "4A241F726BC42E23"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "6B62B052B39F0382", item: { count: 1, id: "irons_spellbooks:protection_upgrade_orb" } }
+	]
+}

@@ -1,0 +1,8 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"ends_delight:raw_dragon_meat"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ends_delight:dragon_leg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ends_delight:dragon_tooth"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"simplyswords:flamewind"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_spellbooks:dragonskin"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

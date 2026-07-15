@@ -1,0 +1,22 @@
+{
+	id: "37152CBC1DC75A91"
+	loot_size: 1
+	order_index: 64
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "19DA148E6C505BDD"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/execute as @a run item replace entity @s armor.feet with create:cardboard_boots[minecraft:enchantments={\"levels\":{\"minecraft:binding_curse\":1,\"minecraft:mending\":1}}]"
+			id: "67D864B396EFEE0F"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "1BF78F87D043F7C7", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_omega_tier" } }
+	]
+}

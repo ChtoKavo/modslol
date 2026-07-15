@@ -1,0 +1,97 @@
+{
+	id: "464D11C2E5DACF2C"
+	loot_size: 1
+	order_index: 45
+	rewards: [
+		{ id: "4C2EFA17C5C0CD7C", item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 30.0d, id: "minecraft:1763385285871", operation: "add_value", slot: "head", type: "minecraft:generic.armor" }, { amount: 0.3d, id: "minecraft:1763385285872", operation: "add_multiplied_total", slot: "head", type: "minecraft:generic.max_health" }, { amount: 0.15d, id: "minecraft:1763385285873", operation: "add_multiplied_total", slot: "head", type: "minecraft:generic.attack_damage" }, { amount: 0.15d, id: "minecraft:1763385285874", operation: "add_multiplied_total", slot: "head", type: "apothic_attributes:arrow_damage" }, { amount: 0.15d, id: "minecraft:1763385285875", operation: "add_multiplied_total", slot: "head", type: "irons_spellbooks:spell_power" }, { amount: 300.0d, id: "minecraft:1763385285876", operation: "add_value", slot: "head", type: "irons_spellbooks:max_mana" } ] }, "minecraft:custom_name": "{\"extra\":[{\"bold\":true,\"color\":\"gold\",\"italic\":false,\"text\":\"КОСМИЧЕСКИЙ ШЛЕМ ГАЛАКТУСА\"}],\"text\":\"\"}", "minecraft:lore": [ "{\"extra\":[{\"italic\":false,\"text\":\"Шлем самого Галактуса... или нет?\"}],\"text\":\"\"}", "{\"extra\":[{\"italic\":false,\"text\":\"Ответа вы не знаете...\"}],\"text\":\"\"}", "\"\"", "{\"extra\":[{\"italic\":false,\"text\":\"Предмет Босс-раша\"}],\"text\":\"\"}" ], "minecraft:max_damage": 3333, "minecraft:rarity": "epic", "tiered:tiered_modifier": "tiered:standard_armors/common" }, count: 1, id: "crystal_chronicles:electromancer_helmet" } }
+		{ id: "5F50723CB4C7E078", item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b }, "minecraft:attribute_modifiers": { modifiers: [ { amount: 30.0d, id: "minecraft:1763385285865", operation: "add_value", slot: "chest", type: "minecraft:generic.armor" }, { amount: 0.3d, id: "minecraft:1763385285866", operation: "add_multiplied_total", slot: "chest", type: "minecraft:generic.max_health" }, { amount: 0.15d, id: "minecraft:1763385285867", operation: "add_multiplied_total", slot: "chest", type: "minecraft:generic.attack_damage" }, { amount: 0.15d, id: "minecraft:1763385285868", operation: "add_multiplied_total", slot: "chest", type: "apothic_attributes:arrow_damage" }, { amount: 0.15d, id: "minecraft:1763385285869", operation: "add_multiplied_total", slot: "chest", type: "irons_spellbooks:spell_power" }, { amount: 300.0d, id: "minecraft:1763385285870", operation: "add_value", slot: "chest", type: "irons_spellbooks:max_mana" } ] }, "minecraft:custom_name": "{\"extra\":[{\"bold\":true,\"color\":\"gold\",\"italic\":false,\"text\":\"ВНЕЗЕМНОЙ НАГРУДНИК ДРЕЙДОНА\"}],\"text\":\"\"}", "minecraft:lore": [ "{\"extra\":[{\"italic\":false,\"text\":\"Одна из разработок Дрейдона, совершенно случайно попавшая в этот мир. Вам повезло что этот нагрудник попал к вам.\"}],\"text\":\"\"}", "\"\"", "{\"extra\":[{\"italic\":false,\"text\":\"Предмет Босс-раша\"}],\"text\":\"\"}" ], "minecraft:max_damage": 3333, "minecraft:rarity": "epic", "tiered:tiered_modifier": "tiered:standard_armors/common" }, count: 1, id: "crystal_chronicles:electromancer_chestplate" } }
+		{ id: "4FC5CE4F2D881067", item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 30.0d, id: "minecraft:1763385285859", operation: "add_value", slot: "legs", type: "minecraft:generic.armor" }, { amount: 0.3d, id: "minecraft:1763385285860", operation: "add_multiplied_total", slot: "legs", type: "minecraft:generic.max_health" }, { amount: 0.15d, id: "minecraft:1763385285861", operation: "add_multiplied_total", slot: "legs", type: "minecraft:generic.attack_damage" }, { amount: 0.15d, id: "minecraft:1763385285862", operation: "add_multiplied_total", slot: "legs", type: "apothic_attributes:arrow_damage" }, { amount: 0.15d, id: "minecraft:1763385285863", operation: "add_multiplied_total", slot: "legs", type: "irons_spellbooks:spell_power" }, { amount: 300.0d, id: "minecraft:1763385285864", operation: "add_value", slot: "legs", type: "irons_spellbooks:max_mana" } ] }, "minecraft:custom_name": "{\"extra\":[{\"bold\":true,\"color\":\"gold\",\"italic\":false,\"text\":\"ГАЛАКТИЧЕСКИЕ ПОНОЖИ ПОЖИРАТЕЛЯ БОГОВ\"}],\"text\":\"\"}", "minecraft:lore": [ "{\"extra\":[{\"italic\":false,\"text\":\"Эти поножи принадлежали Пожирателю Богов, когда он был в своей человеческой форме. Теперь они принадлежат вам.\"}],\"text\":\"\"}", "\"\"", "{\"extra\":[{\"italic\":false,\"text\":\"Предмет Босс-раша\"}],\"text\":\"\"}" ], "minecraft:max_damage": 3333, "minecraft:rarity": "epic", "tiered:tiered_modifier": "tiered:standard_armors/common" }, count: 1, id: "crystal_chronicles:electromancer_leggings" } }
+		{ id: "39A52E2976E74D4C", item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 30.0d, id: "minecraft:1763385285853", operation: "add_value", slot: "feet", type: "minecraft:generic.armor" }, { amount: 0.3d, id: "minecraft:1763385285854", operation: "add_multiplied_total", slot: "feet", type: "minecraft:generic.max_health" }, { amount: 0.15d, id: "minecraft:1763385285855", operation: "add_multiplied_total", slot: "feet", type: "minecraft:generic.attack_damage" }, { amount: 0.15d, id: "minecraft:1763385285856", operation: "add_multiplied_total", slot: "feet", type: "apothic_attributes:arrow_damage" }, { amount: 0.15d, id: "minecraft:1763385285857", operation: "add_multiplied_total", slot: "feet", type: "irons_spellbooks:spell_power" }, { amount: 300.0d, id: "minecraft:1763385285858", operation: "add_value", slot: "feet", type: "irons_spellbooks:max_mana" } ] }, "minecraft:custom_name": "{\"extra\":[{\"bold\":true,\"color\":\"gold\",\"italic\":false,\"text\":\"МУЛЬТИВСЕЛЕНСКИЕ БОТИНКИ ЯРИМА\"}],\"text\":\"\"}", "minecraft:lore": [ "{\"extra\":[{\"italic\":false,\"text\":\"В большинстве случаев, страдания ничего не приносят. Но вы - уникальный случай, ведь эти ботинки выпали именно вам.\"}],\"text\":\"\"}", "\"\"", "{\"extra\":[{\"italic\":false,\"text\":\"Предмет Босс-раша\"}],\"text\":\"\"}" ], "minecraft:max_damage": 3333, "minecraft:rarity": "epic", "tiered:tiered_modifier": "tiered:standard_armors/common" }, count: 1, id: "crystal_chronicles:electromancer_boots" } }
+		{ id: "7ABFF5AAE0282FF1", item: { components: { "minecraft:custom_name": "{\"extra\":[{\"bold\":true,\"color\":\"gold\",\"italic\":false,\"text\":\"СФЕРА НЕУЯЗВИМОСТИ\"}],\"text\":\"\"}", "minecraft:lore": [ "{\"extra\":[{\"italic\":false,\"text\":\"Данная сфера наделяет своего владельца практически бессмертием, при правильном его использовании.\"}],\"text\":\"\"}", "\"\"", "{\"extra\":[{\"italic\":false,\"text\":\"Предмет Босс-раша\"}],\"text\":\"\"}" ], "minecraft:rarity": "epic", "relics:data": { abilities: { abilities: { protective_bubble: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 10, research: { links: { }, researched: 1b }, stats: { attack_blocks: { initialValue: 3.0d }, cooldown: { initialValue: 30.0d }, damage: { initialValue: 0.6d }, projectiles: { initialValue: 20.0d } } } } }, leveling: { experience: 0, level: 10, luck: 0, points: 0 } } }, count: 1, id: "reliquified_lenders_cataclysm:void_bubble" } }
+		{ id: "051CCACB5084082F", item: { components: { "minecraft:attribute_modifiers": { modifiers: [{ amount: 20.0d, id: "minecraft:1750943911702", operation: "add_value", slot: "mainhand", type: "minecraft:generic.armor" }] }, "minecraft:custom_name": "{\"extra\":[{\"bold\":true,\"color\":\"gold\",\"italic\":false,\"text\":\"БОЖЕСТВЕННЫЙ ИЗМЕНИТЕЛЬ РЕАЛЬНОСТИ\"}],\"text\":\"\"}", "minecraft:lore": [ "{\"extra\":[{\"italic\":false,\"text\":\"Ваша реальность полна несовершенства. С этим предметом вы сможете переписать пространство заново так, как вы этого захотите.\"}],\"text\":\"\"}", "\"\"", "{\"extra\":[{\"italic\":false,\"text\":\"Предмет Босс-раша\"}],\"text\":\"\"}" ] }, count: 1, id: "create:handheld_worldshaper" } }
+		{
+			count: 2
+			id: "325BEB57BA96882D"
+			item: {
+				components: {
+					"minecraft:custom_name": "{\"extra\":[{\"bold\":true,\"color\":\"gold\",\"italic\":false,\"text\":\"БУРГЕР ВСЕЛЕННОЙ\"}],\"text\":\"\"}"
+					"minecraft:enchantment_glint_override": 1b
+					"minecraft:food": {
+						can_always_eat: 1b
+						eat_seconds: 5.0f
+						effects: [
+							{
+								effect: {
+									amplifier: 69b
+									duration: 12000
+									id: "minecraft:absorption"
+									show_icon: 0b
+									show_particles: 0b
+								}
+							}
+							{
+								effect: {
+									amplifier: 5b
+									duration: 12000
+									id: "minecraft:regeneration"
+									show_icon: 0b
+									show_particles: 0b
+								}
+							}
+							{
+								effect: {
+									amplifier: 5b
+									duration: 6000
+									id: "minecraft:resistance"
+									show_icon: 0b
+									show_particles: 0b
+								}
+							}
+							{
+								effect: {
+									amplifier: 5b
+									duration: 12000
+									id: "minecraft:strength"
+									show_icon: 0b
+									show_particles: 0b
+								}
+							}
+							{
+								effect: {
+									amplifier: 5b
+									duration: 12000
+									id: "minecraft:speed"
+									show_icon: 0b
+									show_particles: 0b
+								}
+							}
+						]
+						nutrition: 20
+						saturation: 20.0f
+					}
+					"minecraft:lore": [
+						"{\"extra\":[{\"italic\":false,\"text\":\"Настолько мощной еды, казалось бы, не должно существовать. Дарует абсолютную неузявимость на 5 минут, остаточный эффект длится 10 минут.\"}],\"text\":\"\"}"
+						"{\"extra\":[{\"italic\":false,\"text\":\"STANDING HERE, I REALIZE...\"}],\"text\":\"\"}"
+						"\"\""
+						"{\"extra\":[{\"italic\":false,\"text\":\"Предмет Босс-раша\"}],\"text\":\"\"}"
+					]
+					"minecraft:rarity": "epic"
+				}
+				count: 1
+				id: "farmersdelight:hamburger"
+			}
+		}
+		{
+			command: "/curios add ring @s 1"
+			icon: {
+				id: "irons_spellbooks:visibility_ring"
+			}
+			id: "101D3355DECA87FE"
+			permission_level: 2
+			type: "command"
+		}
+		{ id: "2BDE433547B585F4", item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 50.0d, id: "minecraft:1756427023440", operation: "add_value", slot: "mainhand", type: "minecraft:generic.attack_damage" }, { amount: 1.0d, id: "minecraft:1756427023441", operation: "add_value", slot: "mainhand", type: "minecraft:player.sweeping_damage_ratio" }, { amount: 1.0d, id: "minecraft:1756427023442", operation: "add_value", slot: "mainhand", type: "minecraft:player.entity_interaction_range" }, { amount: -2.4d, id: "minecraft:1756427023443", operation: "add_value", slot: "mainhand", type: "minecraft:generic.attack_speed" }, { amount: 4.0d, id: "minecraft:1756427023444", operation: "add_value", slot: "mainhand", type: "minecraft:generic.armor" } ] }, "minecraft:custom_name": "{\"extra\":[{\"bold\":true,\"color\":\"gold\",\"italic\":false,\"text\":\"ПЛАНЕТАРНОЕ ЛЕЗВИЕ УНИЧТОЖЕНИЯ\"}],\"text\":\"\"}", "minecraft:lore": [ "{\"extra\":[{\"italic\":false,\"text\":\"Не найдётся оружия более могущественного и смертоносного чем это. Даже божеству неизвестен создатель данного клинка.\"}],\"text\":\"\"}", "{\"extra\":[{\"italic\":false,\"text\":\"Смотря на него, можно увидеть другие вселенные...\"}],\"text\":\"\"}", "\"\"", "{\"extra\":[{\"italic\":false,\"text\":\"Предмет Босс-раша\"}],\"text\":\"\"}" ], "minecraft:max_damage": 3333, "minecraft:rarity": "epic", "simplyswords:gem_power": { has_nether_power: 1b, has_runic_power: 1b, nether_power: "simplyswords:empty_power", runic_power: "simplyswords:empty_power" }, "tiered:tiered_modifier": "tiered:standard_weapons/common" }, count: 1, id: "simplyswords:caelestis" } }
+		{ id: "7F795935511F56BF", item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:sunbeam", index: 0, level: 100, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b }, "minecraft:custom_name": "{\"bold\":true,\"color\":\"yellow\",\"italic\":false,\"obfuscated\":false,\"strikethrough\":false,\"text\":\"СВЕТ БОЖЕСТВА\",\"underlined\":false}" }, count: 1, id: "irons_spellbooks:scroll" } }
+		{ id: "4A58133107E0BDA8", item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:acupuncture", index: 0, level: 100, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b }, "minecraft:custom_name": "{\"bold\":true,\"color\":\"dark_red\",\"italic\":false,\"obfuscated\":false,\"strikethrough\":false,\"text\":\"АКУПУНКТУРА\",\"underlined\":false}" }, count: 1, id: "irons_spellbooks:scroll" } }
+	]
+}

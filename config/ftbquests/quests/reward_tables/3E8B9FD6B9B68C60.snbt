@@ -1,0 +1,126 @@
+{
+	id: "3E8B9FD6B9B68C60"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{
+			id: "58AF7C8E349C6AD5"
+			item: {
+				count: 1
+				id: "alshanex_familiars:life_fruit_tier_1"
+			}
+			weight: 100.0f
+		}
+		{
+			id: "5DBD394E24D9F117"
+			item: {
+				count: 1
+				id: "alshanex_familiars:life_fruit_tier_2"
+			}
+			weight: 75.0f
+		}
+		{
+			id: "78FE28A1661175E8"
+			item: {
+				count: 1
+				id: "alshanex_familiars:life_fruit_tier_3"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "612E39951F5C6F67"
+			item: {
+				count: 1
+				id: "alshanex_familiars:armor_plate_tier_1"
+			}
+			weight: 95.0f
+		}
+		{
+			id: "5CF7B20234D5068B"
+			item: {
+				count: 1
+				id: "alshanex_familiars:armor_plate_tier_2"
+			}
+			weight: 70.0f
+		}
+		{
+			id: "70FEB0BB836408EE"
+			item: {
+				count: 1
+				id: "alshanex_familiars:armor_plate_tier_3"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "238DD381136EC668"
+			item: {
+				count: 1
+				id: "alshanex_familiars:magic_power_tier_1"
+			}
+			weight: 90.0f
+		}
+		{
+			id: "50AE56F4545F8E17"
+			item: {
+				count: 1
+				id: "alshanex_familiars:magic_power_tier_2"
+			}
+			weight: 40.0f
+		}
+		{
+			id: "1995C5A74EE04E35"
+			item: {
+				count: 1
+				id: "alshanex_familiars:magic_power_tier_3"
+			}
+			weight: 5.0f
+		}
+		{
+			id: "210C7F5D4800EC5D"
+			item: {
+				count: 1
+				id: "alshanex_familiars:magic_resist_tier_1"
+			}
+			weight: 85.0f
+		}
+		{
+			id: "3C3E983464136B0E"
+			item: {
+				count: 1
+				id: "alshanex_familiars:magic_resist_tier_2"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "1C7CAE00EA0FA8DD"
+			item: {
+				count: 1
+				id: "alshanex_familiars:magic_resist_tier_3"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 4
+			id: "7FFFFABCDA6B733F"
+			item: {
+				components: {
+					"familiarslib:familiar_food": {
+						healing: 8
+						saturation: 12.8f
+					}
+				}
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 80.0f
+		}
+		{
+			id: "3ABD0622B6A565B9"
+			item: {
+				count: 1
+				id: "alshanex_familiars:strange_mushroom"
+			}
+			weight: 65.0f
+		}
+	]
+}

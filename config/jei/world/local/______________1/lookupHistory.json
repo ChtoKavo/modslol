@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"tide:echofin_snapper"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:copper_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tide:sandskipper"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tide:deep_grouper"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

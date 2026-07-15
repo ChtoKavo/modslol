@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"fdbosses:justice_core"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"zenith:zenith","components":{"tiered:tiered_modifier":"tiered:standard_weapons/common"}},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

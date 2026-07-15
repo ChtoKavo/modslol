@@ -1,0 +1,202 @@
+{
+	id: "60257834E3110558"
+	loot_size: 1
+	order_index: 44
+	rewards: [
+		{ id: "50386669061056F1", item: { components: { "tiered:tiered_modifier": "tiered:fishing_rods/legendary" }, count: 1, id: "tide:netherite_fishing_rod" } }
+		{
+			id: "1227B21C424256AD"
+			item: {
+				count: 1
+				id: "stardew_fishing:quality_bobber"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 4
+			id: "0CD5057194809EE7"
+			item: {
+				count: 1
+				id: "tide:bait"
+			}
+			weight: 100.0f
+		}
+		{
+			count: 4
+			id: "7C0588CDBF45C892"
+			item: {
+				count: 1
+				id: "tide:lucky_bait"
+			}
+			weight: 80.0f
+		}
+		{
+			count: 4
+			id: "361EA29504BA28FD"
+			item: {
+				count: 1
+				id: "tide:magnetic_bait"
+			}
+			weight: 60.0f
+		}
+		{
+			id: "5A906D6454E04F21"
+			item: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								catch: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										chance: {
+											initialValue: 0.11338d
+										}
+									}
+								}
+							}
+						}
+						leveling: {
+							experience: 0
+							level: 0
+							luck: 0
+							points: 0
+						}
+					}
+				}
+				count: 1
+				id: "artifacts:anglers_hat"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "61BA15CF4ADC6379"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:sea_terror_stomach"
+			}
+			weight: 90.0f
+		}
+		{
+			id: "11999F8F5953344D"
+			item: {
+				count: 1
+				id: "crabbersdelight:sea_pickle_juice"
+			}
+			weight: 70.0f
+		}
+		{
+			id: "7532D4DD51A1B93A"
+			item: {
+				count: 1
+				id: "crabbersdelight:squid_kebab"
+			}
+			weight: 85.0f
+		}
+		{
+			id: "265BB06E10EABA76"
+			item: {
+				count: 1
+				id: "crabbersdelight:clam_bake"
+			}
+			weight: 65.0f
+		}
+		{
+			id: "1D36DE16BC4DF877"
+			item: {
+				count: 1
+				id: "farmersdelight:fish_stew"
+			}
+			weight: 75.0f
+		}
+		{
+			id: "24D305CB8B85DF59"
+			item: {
+				count: 1
+				id: "crabbersdelight:surf_and_turf"
+			}
+			weight: 55.0f
+		}
+		{
+			id: "11D35E53C9BF5B23"
+			item: {
+				components: {
+					"minecraft:stored_enchantments": {
+						levels: {
+							"minecraft:luck_of_the_sea": 3
+						}
+					}
+				}
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "024B8707D5A91568"
+			item: {
+				components: {
+					"minecraft:stored_enchantments": {
+						levels: {
+							"minecraft:lure": 3
+						}
+					}
+				}
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "186CD7A3CE742D5E"
+			item: {
+				components: {
+					"tiered:tiered_modifier": "tiered:fishing_rods/epic"
+				}
+				count: 1
+				id: "tide:diamond_fishing_rod"
+			}
+			weight: 5.0f
+		}
+		{
+			id: "499D6CD5F73D3896"
+			item: {
+				components: {
+					"tiered:tiered_modifier": "tiered:fishing_rods/rare"
+				}
+				count: 1
+				id: "tide:golden_fishing_rod"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "60635CF2E516A1EA"
+			item: {
+				count: 1
+				id: "oceansdelight:guardian_soup"
+			}
+			weight: 35.0f
+		}
+		{
+			id: "06652A58CCE27687"
+			item: {
+				count: 1
+				id: "tide:netherite_fishing_bobber"
+			}
+			weight: 8.0f
+		}
+	]
+}

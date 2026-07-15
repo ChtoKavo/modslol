@@ -1,0 +1,184 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "324C80A01F773912"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/none.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "324C80A01F773912"
+	images: [
+		{
+			height: 3.0d
+			image: "symrak:textures/enigma_1.3.png"
+			rotation: 0.0d
+			width: 10.0d
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			click: "https://discord.com/invite/vR7kzCMvmx"
+			height: 1.0d
+			hover: ["Дискорд сервер!"]
+			image: "symrak:textures/discord_logo.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			click: "https://www.twitch.tv/symr4k"
+			height: 1.0d
+			hover: ["Стримы тут!"]
+			image: "symrak:textures/twitch-logo.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			click: "https://t.me/symraaak"
+			height: 1.0d
+			hover: ["Новости тут!"]
+			image: "symrak:textures/telegram_logo.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			click: "https://www.tiktok.com/@symrak027"
+			height: 1.0d
+			hover: ["Видео про моды тут!"]
+			image: "symrak:textures/tik-tok-logo.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			click: "https://www.youtube.com/@Symrak"
+			height: 1.0d
+			hover: ["Видео тут!"]
+			image: "symrak:textures/youtube.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			click: "https://boosty.to/symraaak"
+			height: 1.0d
+			hover: ["Обновления тут!"]
+			image: "symrak:textures/boosty.png"
+			rotation: 0.0d
+			width: 0.8312182741116751d
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			height: 2.0d
+			hover: ["Разделы квестов слева!"]
+			image: "ftblibrary:icons/back"
+			rotation: 0.0d
+			width: 2.0d
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			image: "relics:textures/gui/description/icons/arrow_quiver/target.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: -3.5d
+		}
+		{
+			click: "https://enigmamodpack.fandom.com/ru/wiki/Enigma_%D0%92%D0%B8%D0%BA%D0%B8"
+			height: 1.0d
+			hover: ["Официальная вики!"]
+			image: "symrak:textures/fandom_logo.png"
+			rotation: 0.0d
+			width: 0.7d
+			x: 1.89795918367345d
+			y: 0.5051020408163254d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "418E48011B191522"
+			min_width: 500
+			rewards: [{
+				count: 10
+				id: "768CD09E7DA242E3"
+				item: {
+					count: 1
+					id: "farmersdelight:sweet_berry_cookie"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "5562EFCACA6EEFDD"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/gui/sprites/toast/movement_keys.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.44d
+			id: "4C6AADD626D56BED"
+			min_width: 400
+			rewards: [{
+				id: "188B85E8495BD328"
+				item: {
+					count: 1
+					id: "ftbquests:book"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 3.0d
+			tasks: [{
+				id: "1BD1D649FFE1B4E0"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "pvp_flagging:textures/gui/pvp_flag.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.5d
+			id: "3B6F5BA63A9A4855"
+			shape: "none"
+			size: 1.5d
+			tasks: [{
+				id: "16F50448E1471FF4"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+	]
+}

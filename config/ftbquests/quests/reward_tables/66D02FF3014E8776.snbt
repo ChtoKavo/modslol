@@ -1,0 +1,22 @@
+{
+	id: "66D02FF3014E8776"
+	loot_size: 1
+	order_index: 79
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "02E24993B65C7EF6"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "29D8F8834302026A", item: { components: { "tiered:tiered_modifier": "tiered:bows/extraterrestrial" }, count: 1, id: "launchers_and_arrows:bolt_thrower" } }
+		{
+			command: "/puresuffering add night primary nightmare puresuffering:lunar_eclipse max"
+			id: "464A0E4CEA5DC599"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

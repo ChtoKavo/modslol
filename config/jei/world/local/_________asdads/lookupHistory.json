@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"mushroomquest:mini_mushies"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mushroomquest:wood_blewit"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mushroomquest:black_velvet_bolete"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,22 @@
+{
+	id: "3E087B6DF200C473"
+	loot_size: 1
+	order_index: 50
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "05FA130EAC0661AC"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/summon mutantmonsters:mutant_enderman"
+			id: "2A3502830569351D"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "68EB212C5EE214DA", item: { components: { "tiered:tiered_modifier": "tiered:standard_armors/legendary" }, count: 1, id: "iceandfire:armor_amethyst_helmet" } }
+	]
+}

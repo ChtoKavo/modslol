@@ -1,0 +1,5215 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0CC7413DAE0C0183"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/chain_lightning.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "0CC7413DAE0C0183"
+	images: [
+		{
+			height: 1.0d
+			image: "nochatreports:textures/gui/sprites/encryption/crossmark.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -12.5d
+			y: 3.5d
+		}
+		{
+			height: 1.0d
+			image: "irons_spellbooks:textures/gui/spell_icons/wither_skull.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -12.5d
+			y: 4.5d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "37CED831B209208A"
+			rewards: [{
+				auto: "invisible"
+				id: "23C20FD1737C3675"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5F89114AFF288966"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 10
+			}]
+			x: -11.5d
+			y: 3.5d
+		}
+		{
+			id: "2672AB7145EF361D"
+			rewards: [{
+				auto: "invisible"
+				id: "6BBE640816E46589"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "216CCF6500C3C469"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 10
+			}]
+			x: -11.5d
+			y: 4.5d
+		}
+		{
+			id: "35BCC6DC25335504"
+			rewards: [{
+				auto: "invisible"
+				id: "074B8DA8E8A0FECB"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "61FE66ED30F4D4E8"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 15
+			}]
+			x: -10.5d
+			y: 4.5d
+		}
+		{
+			id: "158861CA5F15B4CF"
+			rewards: [{
+				auto: "invisible"
+				id: "2C71817758106596"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "191A0318CF8A1CC8"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 20
+			}]
+			x: -9.5d
+			y: 4.5d
+		}
+		{
+			id: "6C9E1A404B5E7B15"
+			rewards: [{
+				auto: "invisible"
+				id: "7D79F6256438A79D"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "03EE8C8A05139186"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 25
+			}]
+			x: -8.5d
+			y: 4.5d
+		}
+		{
+			id: "100587F28CD5CA89"
+			rewards: [{
+				auto: "invisible"
+				id: "7E7AEC903F77F047"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5C3AD16EA54B4CDE"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 30
+			}]
+			x: -7.5d
+			y: 4.5d
+		}
+		{
+			id: "591DC4AABBE4EFF9"
+			rewards: [{
+				auto: "invisible"
+				id: "23B14F988474DF50"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7B4BFFC146F39937"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 35
+			}]
+			x: -6.5d
+			y: 4.5d
+		}
+		{
+			id: "40EF66194E73ECD9"
+			rewards: [{
+				auto: "invisible"
+				id: "2EF72158B4EB412A"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "28CF7D0535C557F1"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 40
+			}]
+			x: -5.5d
+			y: 4.5d
+		}
+		{
+			id: "2295BBF79F43C32F"
+			rewards: [{
+				auto: "invisible"
+				id: "1F1C8A7B365062E1"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "34944F1586ACD83B"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 45
+			}]
+			x: -4.5d
+			y: 4.5d
+		}
+		{
+			id: "34367BD0FBA789C6"
+			rewards: [{
+				auto: "invisible"
+				id: "723521957553B46B"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "62A515953BCC822F"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 50
+			}]
+			x: -3.5d
+			y: 4.5d
+		}
+		{
+			id: "6F5B23DDDADC4E9D"
+			rewards: [{
+				auto: "invisible"
+				id: "634D6AAEB40142B9"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1810A928B515A3DC"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 55
+			}]
+			x: -2.5d
+			y: 4.5d
+		}
+		{
+			id: "1435DBEEEECF0C7B"
+			rewards: [{
+				auto: "invisible"
+				id: "7CD2854E25209E83"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5B7C8C660B68006E"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 60
+			}]
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			id: "0F026BA06AB0AECE"
+			rewards: [{
+				auto: "invisible"
+				id: "41F0A71D7156EE5F"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3E1A458BFF8B57F6"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 65
+			}]
+			x: -0.5d
+			y: 4.5d
+		}
+		{
+			id: "6251A5A5FBCAA2D3"
+			rewards: [{
+				auto: "invisible"
+				id: "2211DE7C2B92FAAC"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "46C1AE95505E543E"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 12
+			}]
+			x: -10.5d
+			y: 3.5d
+		}
+		{
+			id: "1638D6F1F42E403F"
+			rewards: [{
+				auto: "invisible"
+				id: "460C9082C9260FE1"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "59E7E3D26E124BFE"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 14
+			}]
+			x: -9.5d
+			y: 3.5d
+		}
+		{
+			id: "1195B31D0AC0936A"
+			rewards: [{
+				auto: "invisible"
+				id: "7291B09D98E21CB5"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0F1B832A902A04AA"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 16
+			}]
+			x: -8.5d
+			y: 3.5d
+		}
+		{
+			id: "36E52F1F79E355E0"
+			rewards: [{
+				auto: "invisible"
+				id: "0A1F62519B0158E8"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E41005DEE8FD91E"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 18
+			}]
+			x: -7.5d
+			y: 3.5d
+		}
+		{
+			id: "581F08D21C2F8055"
+			rewards: [{
+				auto: "invisible"
+				id: "4D284CE656131C96"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1AEEFC1AD659FB22"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 20
+			}]
+			x: -6.5d
+			y: 3.5d
+		}
+		{
+			id: "7B489F5CB44EB3D3"
+			rewards: [{
+				auto: "invisible"
+				id: "56C78960EBBA4629"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1D0BD036BFE1DA51"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 22
+			}]
+			x: -5.5d
+			y: 3.5d
+		}
+		{
+			id: "2052D46E7F9BDA5C"
+			rewards: [{
+				auto: "invisible"
+				id: "2DCA564E3852FA9A"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "384F52F557142F13"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 19
+			}]
+			x: -4.5d
+			y: 3.5d
+		}
+		{
+			id: "20EC97D738F9E9C7"
+			rewards: [{
+				auto: "invisible"
+				id: "183B592D562481AD"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4E73549F5C473DA7"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 70
+			}]
+			x: 0.5d
+			y: 4.5d
+		}
+		{
+			id: "46C9DC6E05AC8F23"
+			rewards: [{
+				auto: "invisible"
+				id: "20E62BD78985E062"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1623AE8DA5919A77"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 75
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			id: "1183483ADF307753"
+			rewards: [{
+				auto: "invisible"
+				id: "5568BB35ADF6BEEE"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "604B0BE7DBC8189A"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 80
+			}]
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			id: "62D6D173058DD9BE"
+			rewards: [{
+				auto: "invisible"
+				id: "1DBD02D5C032C625"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "48C46FC9253CB65E"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 85
+			}]
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			id: "0684FBB86D5BE6EE"
+			rewards: [{
+				auto: "invisible"
+				id: "5D097355C4B38020"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "758824E1152AFC6D"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 90
+			}]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			id: "6736E312397BED9D"
+			rewards: [{
+				auto: "invisible"
+				id: "55F8F8FB7D960E77"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "533C22FE934E5B76"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 95
+			}]
+			x: 5.5d
+			y: 4.5d
+		}
+		{
+			id: "2D9FC58FDFA8CEA7"
+			rewards: [{
+				auto: "invisible"
+				id: "23F2E1CEBB584D18"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "33B3F32B0C403D7A"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 100
+			}]
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			id: "0CEA6B465DB0DEF3"
+			rewards: [{
+				auto: "invisible"
+				id: "326800E3F296AD5B"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1F7BC43224474A72"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 105
+			}]
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			id: "4FD709369C339DB5"
+			rewards: [{
+				auto: "invisible"
+				id: "643A1D61480D1528"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1DACCEB639ADD5A6"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 110
+			}]
+			x: 8.5d
+			y: 4.5d
+		}
+		{
+			id: "0D5448C59629D288"
+			rewards: [{
+				auto: "invisible"
+				id: "0C505D03BAA631F5"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "25947396A1D34E38"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 115
+			}]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			id: "2C21F7B63FF58533"
+			rewards: [{
+				auto: "invisible"
+				id: "595DDE6465284B10"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "064465AF991F01D9"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 120
+			}]
+			x: 10.5d
+			y: 4.5d
+		}
+		{
+			id: "459D0CB2D30C6A67"
+			rewards: [{
+				auto: "invisible"
+				id: "61BCAB3E08181F16"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3B6339695F2FDD12"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 125
+			}]
+			x: 11.5d
+			y: 4.5d
+		}
+		{
+			id: "42693E60EDAEBC52"
+			rewards: [{
+				auto: "invisible"
+				id: "75620ECB1FFBA48F"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4F72F1F1F1CCF86D"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 130
+			}]
+			x: 12.5d
+			y: 4.5d
+		}
+		{
+			id: "40B2B9F02AA803F7"
+			rewards: [{
+				auto: "invisible"
+				id: "5FEE8B7947E5BFC4"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "10D9AA1B9090FC28"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 135
+			}]
+			x: 13.5d
+			y: 4.5d
+		}
+		{
+			id: "3895D28930D3A8FA"
+			rewards: [{
+				auto: "invisible"
+				id: "364BEAECFDEAA0F6"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5623F30A46AE8D8A"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 140
+			}]
+			x: 14.5d
+			y: 4.5d
+		}
+		{
+			id: "421FEDA0535C154D"
+			rewards: [{
+				auto: "invisible"
+				id: "0D21F11B62F29319"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "52AFA2F3F3142D8A"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 145
+			}]
+			x: 15.5d
+			y: 4.5d
+		}
+		{
+			id: "5E0042AC768328E2"
+			rewards: [{
+				auto: "invisible"
+				id: "7E54F185B4E698B1"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "65CEB99139296214"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 150
+			}]
+			x: 16.5d
+			y: 4.5d
+		}
+		{
+			id: "657437C1F91CA013"
+			rewards: [{
+				auto: "invisible"
+				id: "27B442F7D525CD9E"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "448B17A3DAF6FC3B"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 155
+			}]
+			x: 17.5d
+			y: 4.5d
+		}
+		{
+			id: "5761817A72C11906"
+			rewards: [{
+				auto: "invisible"
+				id: "4226BBF3B76D1320"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3FC305D02CAA5434"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 160
+			}]
+			x: 18.5d
+			y: 4.5d
+		}
+		{
+			id: "094C1EBDD7BC7A4C"
+			rewards: [{
+				auto: "invisible"
+				command: "/playsound symrak:goblin voice @s"
+				id: "79CC3C90C16B0335"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5F4E1387DF1C56A4"
+				stat: "goblintraders:trade_with_goblin"
+				type: "stat"
+				value: 1
+			}]
+			x: -12.5d
+			y: -5.5d
+		}
+		{
+			id: "24B1F48A84B9A602"
+			rewards: [{
+				auto: "invisible"
+				command: "/playsound symrak:waystone voice @s"
+				id: "450146AB86FC82FF"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "75BC802D82C2156E"
+				stat: "waystones:waystone_activated"
+				type: "stat"
+				value: 1
+			}]
+			x: -12.5d
+			y: -4.0d
+		}
+		{
+			id: "082108ED15CDE001"
+			rewards: [{
+				auto: "invisible"
+				command: "/playsound symrak:nether voice @s"
+				id: "708E673B73DE0443"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "697E0F59DB74EDB2"
+				type: "dimension"
+			}]
+			x: -12.5d
+			y: -2.5d
+		}
+		{
+			id: "7D69AF4D2AE452C0"
+			rewards: [{
+				auto: "invisible"
+				command: "/playsound symrak:end voice @s"
+				id: "46A55C9D5F7E4FE9"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				dimension: "minecraft:the_end"
+				id: "61F0E4B8E7899341"
+				type: "dimension"
+			}]
+			x: -11.0d
+			y: -2.5d
+		}
+		{
+			id: "69C14E4EEEBC391B"
+			rewards: [{
+				auto: "invisible"
+				command: "/playsound symrak:toomuchdamage voice @s"
+				id: "30195D28B98593B9"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "118116C0E6CCE8AB"
+				stat: "minecraft:damage_taken"
+				type: "stat"
+				value: 300000
+			}]
+			x: -12.5d
+			y: -1.0d
+		}
+		{
+			id: "108021706C15053B"
+			rewards: [{
+				auto: "invisible"
+				id: "496DA33492E25B2A"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "79748EFA25586E4C"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 165
+			}]
+			x: 19.5d
+			y: 4.5d
+		}
+		{
+			id: "1DA9599A9E16D772"
+			rewards: [{
+				auto: "invisible"
+				id: "0511A19F5931895C"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "49223C83D2C6FD18"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 170
+			}]
+			x: 20.5d
+			y: 4.5d
+		}
+		{
+			id: "2A1151C503779484"
+			rewards: [{
+				auto: "invisible"
+				id: "0D67F2E9E97A581C"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5FD06A18E7C20CDE"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 175
+			}]
+			x: 21.5d
+			y: 4.5d
+		}
+		{
+			id: "7C15B62216BD50AB"
+			rewards: [{
+				auto: "invisible"
+				id: "539184AEE888F3EB"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "16B94A3AAB193DF1"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 180
+			}]
+			x: 22.5d
+			y: 4.5d
+		}
+		{
+			id: "12FAFA89B0A49757"
+			rewards: [{
+				auto: "invisible"
+				id: "73E1E1C7B63C6725"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4F411191C9F08C88"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 185
+			}]
+			x: 23.5d
+			y: 4.5d
+		}
+		{
+			id: "13BB9E54C4A0EC14"
+			rewards: [{
+				auto: "invisible"
+				id: "290F3B09397F9330"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "38A34F5C88DA4103"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 190
+			}]
+			x: 24.5d
+			y: 4.5d
+		}
+		{
+			id: "7C2733E314A0D6E4"
+			rewards: [{
+				auto: "invisible"
+				id: "4F01AFE8C9AF75EC"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4BF62B7473FA1073"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 195
+			}]
+			x: 25.5d
+			y: 4.5d
+		}
+		{
+			id: "6F1AD4520ED3EF22"
+			rewards: [{
+				auto: "invisible"
+				id: "36050B7DF788FCFB"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "425A6C906723B2F0"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 200
+			}]
+			x: 26.5d
+			y: 4.5d
+		}
+		{
+			id: "6C9981EC3872F0F9"
+			rewards: [{
+				auto: "invisible"
+				id: "33A80049B79A37E0"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "21CD5120719F5E56"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 205
+			}]
+			x: 27.5d
+			y: 4.5d
+		}
+		{
+			id: "3CA03BB7AC5757D4"
+			rewards: [{
+				auto: "invisible"
+				id: "4E1CDA991F7FA89E"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "46258233B3870025"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 210
+			}]
+			x: 28.5d
+			y: 4.5d
+		}
+		{
+			id: "5173CCE194FF439C"
+			rewards: [{
+				auto: "invisible"
+				id: "06024579EE5C02C1"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "073B952BDCD89DB8"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 215
+			}]
+			x: 29.5d
+			y: 4.5d
+		}
+		{
+			id: "049C8FB2E5CDF3C2"
+			rewards: [{
+				auto: "invisible"
+				id: "108FA385D17EF106"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "319F237B86D7395E"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 220
+			}]
+			x: 30.5d
+			y: 4.5d
+		}
+		{
+			id: "75432E8A8B8FE07A"
+			rewards: [{
+				auto: "invisible"
+				id: "6BAF99F0CE893D9C"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3689441EF14DA3E6"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 225
+			}]
+			x: 31.5d
+			y: 4.5d
+		}
+		{
+			id: "753DC8C7D1FA0050"
+			rewards: [{
+				auto: "invisible"
+				id: "2CDA27082F3EA064"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "49A6DF8EC3FEE7C6"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 230
+			}]
+			x: 32.5d
+			y: 4.5d
+		}
+		{
+			id: "304BB0A3121A3F58"
+			rewards: [{
+				auto: "invisible"
+				id: "4D2087747534A0FE"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4B1107271D000405"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 235
+			}]
+			x: 33.5d
+			y: 4.5d
+		}
+		{
+			id: "79AA73A6E99BA35B"
+			rewards: [{
+				auto: "invisible"
+				id: "1EF96A44CFC58878"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6D19152A5F856247"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 240
+			}]
+			x: 34.5d
+			y: 4.5d
+		}
+		{
+			id: "546CFBF074AC6B99"
+			rewards: [{
+				auto: "invisible"
+				id: "0B2443947814ADAE"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "538DB7C9C2D13265"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 245
+			}]
+			x: 35.5d
+			y: 4.5d
+		}
+		{
+			id: "0771629D7D14BA91"
+			rewards: [{
+				auto: "invisible"
+				id: "6A470580DF0370B9"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "28A237E81BB213B3"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 250
+			}]
+			x: 36.5d
+			y: 4.5d
+		}
+		{
+			id: "23B97EA20A69AD60"
+			rewards: [{
+				auto: "invisible"
+				id: "28AED87E37F619B8"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "238472F0FF9E32DC"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 255
+			}]
+			x: 37.5d
+			y: 4.5d
+		}
+		{
+			id: "544CB5AD2993C5CE"
+			rewards: [{
+				auto: "invisible"
+				id: "4F70EB4BB21A4B38"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "14881ABA3BBE5E71"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 260
+			}]
+			x: 38.5d
+			y: 4.5d
+		}
+		{
+			id: "0DC976771B6FC7D9"
+			rewards: [{
+				auto: "invisible"
+				id: "4A7CBAD820C310F4"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E3711892372E8F5"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 265
+			}]
+			x: 39.5d
+			y: 4.5d
+		}
+		{
+			id: "0A57C1CC41AD8BAB"
+			rewards: [{
+				auto: "invisible"
+				id: "199B7835A4ADEDB4"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "65C2E015B944F38C"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 270
+			}]
+			x: 40.5d
+			y: 4.5d
+		}
+		{
+			id: "45F94362199AB311"
+			rewards: [{
+				auto: "invisible"
+				id: "369A8FC8ACC5F4DA"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6875ABD364173CD5"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 275
+			}]
+			x: 41.5d
+			y: 4.5d
+		}
+		{
+			id: "3926002C1825B79C"
+			rewards: [{
+				auto: "invisible"
+				id: "57E7CF354C73AE7F"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2FAA19AE0A2603EA"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 280
+			}]
+			x: 42.5d
+			y: 4.5d
+		}
+		{
+			id: "1CB51427312EC78A"
+			rewards: [{
+				auto: "invisible"
+				id: "0C04A751B1C26C64"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2ABD8076B877E86B"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 285
+			}]
+			x: 43.5d
+			y: 4.5d
+		}
+		{
+			id: "00C6C1B8C6BC039C"
+			rewards: [{
+				auto: "invisible"
+				id: "334EEF2043E16619"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5E7065EBF748A942"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 290
+			}]
+			x: 44.5d
+			y: 4.5d
+		}
+		{
+			id: "1F1C349B1A1FD62A"
+			rewards: [{
+				auto: "invisible"
+				id: "741AF57B66C53637"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3EC6BF257415204A"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 295
+			}]
+			x: 45.5d
+			y: 4.5d
+		}
+		{
+			id: "1A20E56B8D4AD363"
+			rewards: [{
+				auto: "invisible"
+				id: "134F9A61A756459E"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7CB5FF27CF55F94D"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 300
+			}]
+			x: 46.5d
+			y: 4.5d
+		}
+		{
+			id: "4E917F80657A823B"
+			rewards: [{
+				auto: "invisible"
+				id: "732C57BDDA95CFEC"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "01A8E623D877D0C1"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 305
+			}]
+			x: 47.5d
+			y: 4.5d
+		}
+		{
+			id: "22FB35CC0C195313"
+			rewards: [{
+				auto: "invisible"
+				id: "5CE192D2C6E04F99"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7C5C7898DA788398"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 310
+			}]
+			x: 48.5d
+			y: 4.5d
+		}
+		{
+			id: "48549EAF19CC4968"
+			rewards: [{
+				auto: "invisible"
+				id: "404A731C7A42622B"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0CD6E6FB90C8EDAB"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 315
+			}]
+			x: 49.5d
+			y: 4.5d
+		}
+		{
+			id: "01E4ED182EEFC7D1"
+			rewards: [{
+				auto: "invisible"
+				id: "28D9B78FE07AAF8D"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3EADFA68E90F668A"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 320
+			}]
+			x: 50.5d
+			y: 4.5d
+		}
+		{
+			id: "5BAF6FAC6773934A"
+			rewards: [{
+				auto: "invisible"
+				id: "6905D945D6C9644F"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6B389190322F8A02"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 325
+			}]
+			x: 51.5d
+			y: 4.5d
+		}
+		{
+			id: "1665658BFD82553C"
+			rewards: [{
+				auto: "invisible"
+				id: "5BEBC84958531488"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6E07B1CA3510085B"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 330
+			}]
+			x: 52.5d
+			y: 4.5d
+		}
+		{
+			id: "66CD3D579F362F4D"
+			rewards: [{
+				auto: "invisible"
+				id: "6188464B6A5C194A"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3DBA7AEE7612CC6F"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 335
+			}]
+			x: 53.5d
+			y: 4.5d
+		}
+		{
+			id: "52EFF02CD607237E"
+			rewards: [{
+				auto: "invisible"
+				id: "1F626146BE20241B"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "091E0E592717E865"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 340
+			}]
+			x: 54.5d
+			y: 4.5d
+		}
+		{
+			id: "32D372A9F73093D7"
+			rewards: [{
+				auto: "invisible"
+				id: "6DA6F7448D14F2EE"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6EB3C4E6EEF9D70D"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 345
+			}]
+			x: 55.5d
+			y: 4.5d
+		}
+		{
+			id: "5068A72C76C81864"
+			rewards: [{
+				auto: "invisible"
+				id: "6493BA5A9CE6A8E8"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2081A5852F5C2215"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 350
+			}]
+			x: 56.5d
+			y: 4.5d
+		}
+		{
+			id: "60484D2300BA4EFE"
+			rewards: [{
+				auto: "invisible"
+				id: "1BA7F71D015B00ED"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "29484A655723588C"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 355
+			}]
+			x: 57.5d
+			y: 4.5d
+		}
+		{
+			id: "1755B7D77EE46E33"
+			rewards: [{
+				auto: "invisible"
+				id: "3377EED3541E926B"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4FDEB303C03153F6"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 360
+			}]
+			x: 58.5d
+			y: 4.5d
+		}
+		{
+			id: "1A81C6260120F967"
+			rewards: [{
+				auto: "invisible"
+				id: "310467D6CA9CD044"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "27F1DAD15B92A0F7"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 365
+			}]
+			x: 59.5d
+			y: 4.5d
+		}
+		{
+			id: "3D1DEE9F7972F3EB"
+			rewards: [{
+				auto: "invisible"
+				id: "6B4C7305D25137F2"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1779653A9D1E06D7"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 370
+			}]
+			x: 60.5d
+			y: 4.5d
+		}
+		{
+			id: "772210E3E7AD9955"
+			rewards: [{
+				auto: "invisible"
+				id: "7A272DF2C1C3CAFF"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7518D4B86A20AA9F"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 375
+			}]
+			x: 61.5d
+			y: 4.5d
+		}
+		{
+			id: "62ACD982FC91536D"
+			rewards: [{
+				auto: "invisible"
+				id: "1A6BB6F1FD1BC37A"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "250E78E76F75B5D8"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 380
+			}]
+			x: 62.5d
+			y: 4.5d
+		}
+		{
+			id: "4172E38358F9A359"
+			rewards: [{
+				auto: "invisible"
+				id: "18B9854B4A7883CD"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7E726DCAF22D2298"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 385
+			}]
+			x: 63.5d
+			y: 4.5d
+		}
+		{
+			id: "1ACA5DB1938BE8E0"
+			rewards: [{
+				auto: "invisible"
+				id: "361A9C151E1CF3A2"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0D4E90E2DC18FF44"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 390
+			}]
+			x: 64.5d
+			y: 4.5d
+		}
+		{
+			id: "242A80B1BC681BEB"
+			rewards: [{
+				auto: "invisible"
+				id: "1FAE6E89B4EE8C77"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "18F6DC12217CBEC1"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 395
+			}]
+			x: 65.5d
+			y: 4.5d
+		}
+		{
+			id: "434671D33C7E9928"
+			rewards: [{
+				auto: "invisible"
+				id: "061BE105E5AD0EBD"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3331EE94DFBA64C4"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 400
+			}]
+			x: 66.5d
+			y: 4.5d
+		}
+		{
+			id: "799E544C17327275"
+			rewards: [{
+				auto: "invisible"
+				id: "4335150B1C51F3F5"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7015A4C0D01D38E9"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 24
+			}]
+			x: -3.5d
+			y: 3.5d
+		}
+		{
+			id: "601351F94271492E"
+			rewards: [{
+				auto: "invisible"
+				id: "712CA4DA0543C651"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "30ABAF00D141FB07"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 26
+			}]
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			id: "71FF64B564DE18BD"
+			rewards: [{
+				auto: "invisible"
+				id: "2C3EE8E43756E7E5"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5D7B0FC53990DFA4"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 28
+			}]
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			id: "52404019180060D7"
+			rewards: [{
+				auto: "invisible"
+				id: "42BBAA20DCE80946"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0FB49271B9F67A45"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 30
+			}]
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			id: "59AA5F3A8E3147A0"
+			rewards: [{
+				auto: "invisible"
+				id: "52941326A6104953"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "396F69156602EC18"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 32
+			}]
+			x: 0.5d
+			y: 3.5d
+		}
+		{
+			id: "3A94B7850F235E20"
+			rewards: [{
+				auto: "invisible"
+				id: "523AF2339C856B4C"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "643FAF4C4FF8D4DA"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 34
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			id: "158989FA4FD72F94"
+			rewards: [{
+				auto: "invisible"
+				id: "4BFA35A202BBE760"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1285C643DB0A50CF"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 36
+			}]
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			id: "17F5EC4E7D9D0B04"
+			rewards: [{
+				auto: "invisible"
+				id: "0F73C9423AA05291"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "43231A36A5D07F55"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 38
+			}]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			id: "472186DDDC72B11F"
+			rewards: [{
+				auto: "invisible"
+				id: "1A4A3A9DF98E2E37"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "45158971531B1DCB"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 40
+			}]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			id: "5A176857F13D6CCE"
+			rewards: [{
+				auto: "invisible"
+				id: "3325ED8BD24EA3F8"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4A89B6B8DC785115"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 42
+			}]
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			id: "6C1669B4FAD0A392"
+			rewards: [{
+				auto: "invisible"
+				id: "11908A11C51EAA97"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "474015FD51C216EE"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 44
+			}]
+			x: 6.5d
+			y: 3.5d
+		}
+		{
+			id: "059ABDA1E02DD1D9"
+			rewards: [{
+				auto: "invisible"
+				id: "22213D6681E80A7A"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "669773AF7A8281AA"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 46
+			}]
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			id: "6A8CF76C4A9B1BCB"
+			rewards: [{
+				auto: "invisible"
+				id: "3E4B810EB84F3D81"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "28E1176E016F965A"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 48
+			}]
+			x: 8.5d
+			y: 3.5d
+		}
+		{
+			id: "54ACCA62B4BFE97E"
+			rewards: [{
+				auto: "invisible"
+				id: "37564BAAEBFC9092"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "647E376B0563842F"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 50
+			}]
+			x: 9.5d
+			y: 3.5d
+		}
+		{
+			id: "02678541AD66F155"
+			rewards: [{
+				auto: "invisible"
+				id: "2FA39AA5184A64F0"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7C0F077D924B1E7F"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 52
+			}]
+			x: 10.5d
+			y: 3.5d
+		}
+		{
+			id: "59EB550369415702"
+			rewards: [{
+				auto: "invisible"
+				id: "00353E35F4E9EB50"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1CB63287AB8F2DD3"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 54
+			}]
+			x: 11.5d
+			y: 3.5d
+		}
+		{
+			id: "4D5350568CBD69EC"
+			rewards: [{
+				auto: "invisible"
+				id: "1F7AE462B5A29CCA"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "58A1AC2E2EBB5899"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 56
+			}]
+			x: 12.5d
+			y: 3.5d
+		}
+		{
+			id: "44E0F9C20580067C"
+			rewards: [{
+				auto: "invisible"
+				id: "45943D8183BE01FA"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "743B1866D1391FB1"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 58
+			}]
+			x: 13.5d
+			y: 3.5d
+		}
+		{
+			id: "1B539311044EE526"
+			rewards: [{
+				auto: "invisible"
+				id: "24E43A33C3D8624D"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "561ACF5E0CDE1843"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 60
+			}]
+			x: 14.5d
+			y: 3.5d
+		}
+		{
+			id: "14BBCE7F64979285"
+			rewards: [{
+				auto: "invisible"
+				id: "64177C5ABD290782"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "772C47A465017978"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 62
+			}]
+			x: 15.5d
+			y: 3.5d
+		}
+		{
+			id: "1755E2B1E070C7BA"
+			rewards: [{
+				auto: "invisible"
+				id: "24C3D5DA45EE3557"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "03574886404976A3"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 64
+			}]
+			x: 16.5d
+			y: 3.5d
+		}
+		{
+			id: "33880A0802B83E92"
+			rewards: [{
+				auto: "invisible"
+				id: "6B8B0F0C0F8E0C9E"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "78DA0F17754C8DB9"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 66
+			}]
+			x: 17.5d
+			y: 3.5d
+		}
+		{
+			id: "75F4A6B4B0E036E1"
+			rewards: [{
+				auto: "invisible"
+				id: "49599F63AA70B187"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4B37DD7B75B8F929"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 68
+			}]
+			x: 18.5d
+			y: 3.5d
+		}
+		{
+			id: "3A3AB9D27D60DB8E"
+			rewards: [{
+				auto: "invisible"
+				id: "459D106D6F281EB9"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "61B1A3AC7C76DE7E"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 70
+			}]
+			x: 19.5d
+			y: 3.5d
+		}
+		{
+			id: "0939F308CCB15E14"
+			rewards: [{
+				auto: "invisible"
+				id: "73C6430346826B49"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4B6A6A5C28417706"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 72
+			}]
+			x: 20.5d
+			y: 3.5d
+		}
+		{
+			id: "1867BFB84322C4FF"
+			rewards: [{
+				auto: "invisible"
+				id: "2AB97C90A0D9AB71"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4345F7395E2F2386"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 74
+			}]
+			x: 21.5d
+			y: 3.5d
+		}
+		{
+			id: "5509C6321866AE06"
+			rewards: [{
+				auto: "invisible"
+				id: "496ABB63A7A7DBEF"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "357578F515014C91"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 76
+			}]
+			x: 22.5d
+			y: 3.5d
+		}
+		{
+			id: "58890D993AF39626"
+			rewards: [{
+				auto: "invisible"
+				id: "15E508540205D241"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "100D68421E663C4D"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 78
+			}]
+			x: 23.5d
+			y: 3.5d
+		}
+		{
+			id: "735D3C133DB0D78B"
+			rewards: [{
+				auto: "invisible"
+				id: "4528016299BBB07E"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6288D4598CEF5B44"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 80
+			}]
+			x: 24.5d
+			y: 3.5d
+		}
+		{
+			id: "0F14BE39CD9FF74A"
+			rewards: [{
+				auto: "invisible"
+				id: "12689F2B84269AB5"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6C75A4293BF379B9"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 82
+			}]
+			x: 25.5d
+			y: 3.5d
+		}
+		{
+			id: "526C49D412F933E2"
+			rewards: [{
+				auto: "invisible"
+				id: "762A55A0B833B2B8"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "274ACE5A91A1A81D"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 84
+			}]
+			x: 26.5d
+			y: 3.5d
+		}
+		{
+			id: "32F4A30028AE8196"
+			rewards: [{
+				auto: "invisible"
+				id: "5A0040C82B2DF083"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0C665A18FEC19FC8"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 86
+			}]
+			x: 27.5d
+			y: 3.5d
+		}
+		{
+			id: "0A9EEB99707D1F1D"
+			rewards: [{
+				auto: "invisible"
+				id: "416517F5DA742658"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5C2ACE40A8B1B359"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 88
+			}]
+			x: 28.5d
+			y: 3.5d
+		}
+		{
+			id: "267D37FCC119665E"
+			rewards: [{
+				auto: "invisible"
+				id: "51557647486FD32D"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "26FCBAD36C44BE4F"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 90
+			}]
+			x: 29.5d
+			y: 3.5d
+		}
+		{
+			id: "18A18AC43C216401"
+			rewards: [{
+				auto: "invisible"
+				id: "14D51DCB6D6506F6"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "638393A19E32AE14"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 92
+			}]
+			x: 30.5d
+			y: 3.5d
+		}
+		{
+			id: "5758D43A47645B31"
+			rewards: [{
+				auto: "invisible"
+				id: "0A8E56F348E949FA"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5A47CA9236E9AC59"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 94
+			}]
+			x: 31.5d
+			y: 3.5d
+		}
+		{
+			id: "6547EB488927F7DD"
+			rewards: [{
+				auto: "invisible"
+				id: "1C7233EA304DD97A"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "64111A820A1623DB"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 96
+			}]
+			x: 32.5d
+			y: 3.5d
+		}
+		{
+			id: "61F30FBA9FB0A842"
+			rewards: [{
+				auto: "invisible"
+				id: "4FB321C6DD30ACC8"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0986FABE2CEC49AB"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 98
+			}]
+			x: 33.5d
+			y: 3.5d
+		}
+		{
+			id: "22F1DC2A70845219"
+			rewards: [{
+				auto: "invisible"
+				id: "095290E55AFFDA2E"
+				table_id: 8446756416098716474L
+				type: "random"
+			}]
+			tasks: [{
+				id: "487E59BE497EB026"
+				stat: "minecraft:leave_game"
+				type: "stat"
+				value: 100
+			}]
+			x: 34.5d
+			y: 3.5d
+		}
+		{
+			id: "653CC0FAE014D089"
+			rewards: [{
+				auto: "invisible"
+				id: "1798B239948DB2AA"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "336D1B010673DE0D"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 405
+			}]
+			x: 67.5d
+			y: 4.5d
+		}
+		{
+			id: "76D6DA338CC9386F"
+			rewards: [{
+				auto: "invisible"
+				id: "670D304E670DE63A"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "72AB2E314FBA50DE"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 410
+			}]
+			x: 68.5d
+			y: 4.5d
+		}
+		{
+			id: "62BAAB69DB1B5820"
+			rewards: [{
+				auto: "invisible"
+				id: "1E77453A8C98688C"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1BAA7038FF98D2B0"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 415
+			}]
+			x: 69.5d
+			y: 4.5d
+		}
+		{
+			id: "61CC3AB19F6F7227"
+			rewards: [{
+				auto: "invisible"
+				id: "071A98263CB95DFE"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3D1BEFFB16F8425B"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 420
+			}]
+			x: 70.5d
+			y: 4.5d
+		}
+		{
+			id: "7620B806084F58CD"
+			rewards: [{
+				auto: "invisible"
+				id: "4E7C094253D53D5C"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "297F53D51A4A1579"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 425
+			}]
+			x: 71.5d
+			y: 4.5d
+		}
+		{
+			id: "467F164FFA1ED68F"
+			rewards: [{
+				auto: "invisible"
+				id: "292CE09D177EE43D"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "271E88F5776C0588"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 430
+			}]
+			x: 72.5d
+			y: 4.5d
+		}
+		{
+			id: "35FFC5C39DF58650"
+			rewards: [{
+				auto: "invisible"
+				id: "0D57DBCF18A1FED0"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "788622D0D13217AF"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 435
+			}]
+			x: 73.5d
+			y: 4.5d
+		}
+		{
+			id: "52F5FFADB3712D43"
+			rewards: [{
+				auto: "invisible"
+				id: "4BD9AD2241CFA879"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "20C7264151B6152C"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 440
+			}]
+			x: 74.5d
+			y: 4.5d
+		}
+		{
+			id: "117C558C14A09BDD"
+			rewards: [{
+				auto: "invisible"
+				id: "415D1822986CB97B"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3AC7A874574EC693"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 445
+			}]
+			x: 75.5d
+			y: 4.5d
+		}
+		{
+			id: "0910D5F5DA48C289"
+			rewards: [{
+				auto: "invisible"
+				id: "0D17DC6B892C8426"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4B40D29F6F31A08E"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 450
+			}]
+			x: 76.5d
+			y: 4.5d
+		}
+		{
+			id: "56ACD43AD116C9F4"
+			rewards: [{
+				auto: "invisible"
+				id: "3FC8B84149765D5F"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7117471CD4E032DA"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 455
+			}]
+			x: 77.5d
+			y: 4.5d
+		}
+		{
+			id: "3D3B32264447B8C6"
+			rewards: [{
+				auto: "invisible"
+				id: "10069FD1C11EF2E9"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "651E7278D8DB64DE"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 460
+			}]
+			x: 78.5d
+			y: 4.5d
+		}
+		{
+			id: "7EFDE455CF2CCFFE"
+			rewards: [{
+				auto: "invisible"
+				id: "5CE4BAB1BBB55FF6"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "74B9630186D3FC1A"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 465
+			}]
+			x: 79.5d
+			y: 4.5d
+		}
+		{
+			id: "31405162E05E92C0"
+			rewards: [{
+				auto: "invisible"
+				id: "6ABE041ADDA2844E"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "39145B75FADF2249"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 470
+			}]
+			x: 80.5d
+			y: 4.5d
+		}
+		{
+			id: "365946832994DB48"
+			rewards: [{
+				auto: "invisible"
+				id: "47644C033ED18E7E"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6729F3E6CAAB6658"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 475
+			}]
+			x: 81.5d
+			y: 4.5d
+		}
+		{
+			id: "51028E1239498D05"
+			rewards: [{
+				auto: "invisible"
+				id: "52B93CAD0501BD88"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0C52DC92882BF512"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 480
+			}]
+			x: 82.5d
+			y: 4.5d
+		}
+		{
+			id: "4863265F8BA40EAE"
+			rewards: [{
+				auto: "invisible"
+				id: "5927276EB40CA9D3"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "26998DDEA1E63E8A"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 485
+			}]
+			x: 83.5d
+			y: 4.5d
+		}
+		{
+			id: "747E03C7DC2300D6"
+			rewards: [{
+				auto: "invisible"
+				id: "21C4861884F426C7"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2158337F755871BF"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 490
+			}]
+			x: 84.5d
+			y: 4.5d
+		}
+		{
+			id: "759657F311656356"
+			rewards: [{
+				auto: "invisible"
+				id: "04EE5278CAFD5D5A"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6182D16EE5D61672"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 495
+			}]
+			x: 85.5d
+			y: 4.5d
+		}
+		{
+			id: "25250073D1050293"
+			rewards: [{
+				auto: "invisible"
+				id: "00A60AB44A549638"
+				table_id: 9222468775147813870L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3F83DCE520CAF9E9"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 500
+			}]
+			x: 86.5d
+			y: 4.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ftblibrary:icons/settings"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4B53DB7B13C480BA"
+			min_width: 1
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/sk reset"
+					id: "23ECA58FD3BCB47C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/attribute @s unionlib:generic.accuracy base set 0"
+					id: "1833C39375B07B30"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "05F1AB7081D3B707"
+				type: "dimension"
+			}]
+			x: -12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "17E414C40F9D1AEE"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 3C8B23F17EBE7826"
+				id: "751B71822119B8AD"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "02D4F9F09C62F4F8"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 54005
+			}]
+			x: -12.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "5AE5A1C930574C97"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 355292F1300294B6"
+				id: "75BE3FE5916CD4D2"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "693766C6E11A4243"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 108005
+			}]
+			x: -11.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "494FF52C1A234345"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 6BAB98730B8ED639"
+				id: "36BE008696186B0C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "007C9C3371A91CAF"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 162005
+			}]
+			x: -10.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "384F689F37985146"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 67912701D000CB51"
+				id: "4142EB2C822E0E02"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4889D51A6DFF20EE"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 216005
+			}]
+			x: -9.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "1F706EE52D095999"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 737E2C76924F3FF6"
+				id: "4AE6C3C2C74A35FA"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1ED3175B35E40560"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 270005
+			}]
+			x: -8.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "3FCA5D8EF7F1E078"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 0AEA317F34026216"
+				id: "2C2C2A37AA4C13D1"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "79ED97E925A9CE74"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 324005
+			}]
+			x: -7.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "2A5B803FDFDD45E5"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 135B098B8DF6BDA5"
+				id: "1762FFAB0680961D"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "5C0C7FF3C42DB3C3"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 378005
+			}]
+			x: -6.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "03A3CC5DD58DA566"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 162227DBABD02768"
+				id: "74F6776542C9F645"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4D596A60040692B9"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 432005
+			}]
+			x: -5.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "62E3CBDC9A7BB458"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 41E5927BEB1C66A5"
+				id: "7E38CCCB9B6205E9"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "2F4D4FA8FD275344"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 486005
+			}]
+			x: -4.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "51F3D24D11D38ED9"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 40453BB2B7D4AB49"
+				id: "4229F109EF700E22"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "591EEB6778B40928"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 540005
+			}]
+			x: -3.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "2A7D778B2442A3EC"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 0A4E8496293F51B9"
+				id: "4928D384C0D1397D"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "514664871D2BD291"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 594005
+			}]
+			x: -1.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "51C7119ADB0E2E70"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 0E43B947D1EF96B1"
+				id: "488655C3F7EFE237"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "2CB8D1FDDFEDE0AD"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 648005
+			}]
+			x: -0.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "133CA6FDC1D66E0A"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 05ECEEDC138BA162"
+				id: "43DBA61E13DEA2BB"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "00F861166129A37D"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 702005
+			}]
+			x: 0.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "21FDFF0BA62EA6D8"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 71375C544765E832"
+				id: "3C313E4C35FB8C92"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "117355528224C202"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 756005
+			}]
+			x: 1.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "392C6D2CAE7D1E87"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 48B936D8D800040B"
+				id: "1B7B8EDF49C1DA08"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "2DF9A2C4D5274441"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 810005
+			}]
+			x: 2.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "5E0E443E4D37C42E"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 78DBD8C83DCA31B1"
+				id: "27CE6814661529BC"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4C9B9A3B0479FAC8"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 864005
+			}]
+			x: 3.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "06A475F85875F343"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 71F8DD7AC92AB5A0"
+				id: "318BF08C50CD8A1F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "32C296A3A32652E5"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 918005
+			}]
+			x: 4.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "19271CF1F5DA7B4A"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 5B3169042072C368"
+				id: "0B4894C4370B7B04"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "478906C81AA3C6DE"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 972005
+			}]
+			x: 5.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "0E9DC552BDCE64F7"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 3AE7E0973818CBF8"
+				id: "119C179BF4E37C24"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "2297ABDDFAD3E4C1"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1026005
+			}]
+			x: 6.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "40ED39B98491D311"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 45F1438016D04647"
+				id: "55A8AE829140E8DD"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "48EB9A25B63A7734"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1080005
+			}]
+			x: 7.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "4467DA067FC581E2"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 1EE2B8EAD93E8DBB"
+				id: "256497958387078B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4156B8F6C2534A14"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1134005
+			}]
+			x: 9.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "1294ACA6CA3DD908"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 18B1F5006A9D28EA"
+				id: "4252FBB3CD59F9AB"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "432002377A10F455"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1188005
+			}]
+			x: 10.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "15AE039D9ECD6FF7"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 3F9746D39C4D7D9D"
+				id: "449BD12DCA902D83"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1F9A0B366BB6AE55"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1242005
+			}]
+			x: 11.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "1EAB78DD23C53242"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 150A65B7102779DA"
+				id: "5FCAB2941BC87257"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "3DCFF4AA27B71E66"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1296005
+			}]
+			x: 12.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "074E4A67F8422C33"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 397677CCE364BDB1"
+				id: "0FA0CE42313CC94E"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "64537FF182090203"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1350005
+			}]
+			x: 13.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "5EBCE1CF1FCCC756"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 4A60378CF87C689D"
+				id: "2684623211D43084"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "3D25F72FFA88C682"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1404005
+			}]
+			x: 14.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "73514A8DD814B7C3"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 28341FCAC79F5DA4"
+				id: "1FE4CD812521A69F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "526E967A432A32FA"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1566005
+			}]
+			x: 17.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "17AAF1248ED3B60A"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 6220A5EA1A555B71"
+				id: "31506DB817EFC952"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "40850D86954D87FE"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1458005
+			}]
+			x: 15.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "5CF41C42BFB28132"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 50280ADC8665126D"
+				id: "19DF741FB4ECD5D4"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "7129B4C204AE9276"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1512005
+			}]
+			x: 16.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "2B50FC1A11DCE20F"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 4EA97054EC7B5FE9"
+				id: "5B73276A315FA3E2"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "60DC2E89A3616043"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1620005
+			}]
+			x: 18.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "49B8F75CC7FA161D"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 53E520375BDF929C"
+				id: "631D3BBE2DD4A80D"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "49B7074C579DD26C"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1674005
+			}]
+			x: 20.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "17415234CD3DACD4"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 1B9105B89253EB4F"
+				id: "1A2586283199247B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "3F4B7C17FA81859F"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1728005
+			}]
+			x: 21.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "3118BF6A9EBFC4CB"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 42346FAA4C9B95C2"
+				id: "45AE3CA67908040D"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0D3100A878419BBD"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1782005
+			}]
+			x: 22.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "70F772B5E12B63AB"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 03908204E069C87B"
+				id: "1B8EDCC6AC63056A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "01F61E46FA924A00"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1836005
+			}]
+			x: 23.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "3C774040A1170013"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 79240DD66BB04C48"
+				id: "572EBF9A5D35A957"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0AD1D4355EE1A353"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1890005
+			}]
+			x: 24.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "650BE8BDA198AEF7"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 0F98495BA0582BB9"
+				id: "35DA88BA911D3A97"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "617CA47DB7A7C3C3"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1944005
+			}]
+			x: 25.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "43F8BC076D272C90"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 1BB331DCB4CB32B5"
+				id: "1534F9CD0539CBFC"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "5DBFE5CEC17AD802"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1998005
+			}]
+			x: 26.5d
+			y: 8.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/thunderstorm.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "36E8DD9CEB27CDF6"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"Доступен новый режим игры - Абсолютный Хаос. Активировать его можно в квестах.\",\"color\":\"light_purple\"}"
+					id: "3F6B470C2640FF02"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:ambient.cave master @s ~ ~ ~ 10 1"
+					id: "68B70A0055C31D99"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/effect give @s minecraft:darkness 5"
+					id: "51DBD11C613C8CC7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/thunderstorm.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "4BA0FD8E7318ABD6"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 6000
+			}]
+			x: -12.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3C130563BA36E369"]
+			icon: {
+				id: "cataclysm:ceraunus"
+			}
+			id: "6404327C42BBD4A8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/summon minecraft:lightning_bolt ~ ~50 ~"
+					id: "65F50ABA79DA58D8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/summon minecraft:lightning_bolt ~30 ~50 ~"
+					id: "7E48A8A9094D79CF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/summon minecraft:lightning_bolt ~-30 ~50 ~"
+					id: "51AB04FB032DEA2C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/summon minecraft:lightning_bolt ~ ~50 ~30"
+					id: "67139BC4933437BC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/summon minecraft:lightning_bolt ~ ~50 ~-30"
+					id: "3CC10CB92250581C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/summon minecraft:lightning_bolt ~30 ~50 ~30"
+					id: "6F811EE56DFF6EFE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/summon minecraft:lightning_bolt ~-30 ~50 ~30"
+					id: "0590DD6A6C4E8F33"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/summon minecraft:lightning_bolt ~30 ~50 ~-30"
+					id: "1C16F7AF10E9B194"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/summon minecraft:lightning_bolt ~-30 ~50 ~-30"
+					id: "494B3FF8A836FDB6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/weather thunder 3d"
+					id: "0A114349B2130B3E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "4D9482434B8ADA36"
+				type: "dimension"
+			}]
+			x: -12.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "0A9625EAF702529B"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 7BD5DCE1B26C739C"
+				id: "44F070A8D2D61B7F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0F4CB04F64CED8CD"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2052005
+			}]
+			x: 27.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "7D7A5DDAF0CA263E"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 2C66F64DDEA7AA91"
+				id: "4C850F0E08DBBB63"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "62D656EF5CB9761A"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2106005
+			}]
+			x: 28.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "21663CF28FA8CBDE"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 4F71FEE3D9159300"
+				id: "4B2FEF99123C9330"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "6198DC4BD040B331"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2160005
+			}]
+			x: 29.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "4A7C0FC5F923FAE6"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 0EF573476DC30BCA"
+				id: "1B55617FC1F9DCC3"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "49DFC12595EDFAA1"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2214005
+			}]
+			x: 31.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "38AE923545954DB8"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 7CD512F331E00EF9"
+				id: "3E2137C3261E7ED2"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "62E226DC159A4788"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2268005
+			}]
+			x: 32.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "011A9291917B6DEF"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 6132189B2C488D87"
+				id: "37755C7058042089"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "2CADB5C4618918FB"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2322005
+			}]
+			x: 33.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "578B3AE16ED9948D"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 1EFC7941016170E9"
+				id: "45E8019C5565438E"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4751F5D21F7B0B1C"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2376005
+			}]
+			x: 34.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "40A187E15DA829B4"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 7A15662070BAE882"
+				id: "7483F3749EED2C1A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "33D35F128728E0AE"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2430005
+			}]
+			x: 35.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "0AFE40C9AB2C8E70"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 6762BF89B9E8E375"
+				id: "27592A9185673599"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "316384B9B69E4F1F"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2484005
+			}]
+			x: 36.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "66898582A75A6039"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 445E80A6307766FC"
+				id: "768C1EF3D38F6373"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0270185F8E007041"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2538005
+			}]
+			x: 37.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "08063CD43DBF9649"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 1BCC6DD8A288644A"
+				id: "79A0D134D3F8DF3F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "2C1332818E586BB0"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2592005
+			}]
+			x: 38.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "49047CFD561333DA"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 77C0419B4F2D2D98"
+				id: "103D52BA21B75E2F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "215A0D72D7E2B98A"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2646005
+			}]
+			x: 39.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "09153D29A56EE893"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 2FA1F01B2D36AE80"
+				id: "5A5F280351D0CF50"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4AEBBCACF3596F10"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2700005
+			}]
+			x: 40.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "0B50478C99DF5CD7"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 52527A8ADD22296A"
+				id: "7D920E0CA01D021E"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0FBDE3A5B47AAFE2"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2754005
+			}]
+			x: 42.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "39827FDF14A7AA2D"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 0A22A37705BC0ECB"
+				id: "21D4F3FD00EEA5ED"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "5B10FA5E28275D59"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2808005
+			}]
+			x: 43.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "4E8B8562D85EEF96"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 1A627D1BF1055B40"
+				id: "624D7FD0E93A16D5"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "5C25EB33D8CE831E"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2862005
+			}]
+			x: 44.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "0F3478F88B3CFE85"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 6F9FBE70CC4741E2"
+				id: "218087181C1CBBA1"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "74661951DF390AE8"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2916005
+			}]
+			x: 45.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "067521160D8282D2"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 1D304E60B32BB219"
+				id: "0D4B9ED4D99C9F31"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "6B6F766C48AD7EB0"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2970005
+			}]
+			x: 46.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "5FDEEBBDC7BDEABE"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 2C75450FAA8D7094"
+				id: "63A2AE236915E21E"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "081EE8C56D990C2F"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3024005
+			}]
+			x: 47.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "29FB3AD5577E16F4"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 4EC3AE954F18C499"
+				id: "35071CB784CF8F8B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "78D3FE85D0BB5476"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3078005
+			}]
+			x: 48.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "5473D0264C4F6595"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 4B2C92703245A122"
+				id: "7554DBAB9EA0CDE1"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "57256BDF30FCC748"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3132005
+			}]
+			x: 49.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "3BCAE02189725AA8"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 3DC5374BA0D3E18A"
+				id: "4E49D5C5CB7DAD65"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "459D27BB5F768D21"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3186005
+			}]
+			x: 50.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "52670E379007FD0D"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 7F2F5BD208F71294"
+				id: "68C620CDD076BCCF"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "21D7451BBB00F4DE"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3240005
+			}]
+			x: 51.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "470865138C47604A"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 5EBA3919563F86E0"
+				id: "1D815C1D79BCE4B9"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "15FF9659E63FEB7A"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3348005
+			}]
+			x: 53.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "01E52DC3BB91C444"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 7A86CE04D5865E2F"
+				id: "16C9FFFE0E961C8B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4501CFAB359FDC45"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3456005
+			}]
+			x: 54.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "353F5D88176F449A"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 1EC0F3FEFDDAC8BB"
+				id: "1BE22020F1E551E1"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "31CB142FBDB8BED1"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3564005
+			}]
+			x: 55.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "698580FCBFFDB62C"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 51A7A3E0A322764A"
+				id: "245713591F90959A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "03F91DC0C2BB4DAF"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3672005
+			}]
+			x: 56.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "1C376BA4EEC9B944"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 76811D0395FBD04C"
+				id: "16E01F050539FC29"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "7B00D099D782D72E"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3780005
+			}]
+			x: 57.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "34AED0836A374E7E"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 52956B485EE268E3"
+				id: "2EF27CBE66B37C70"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "02810BE1DAB5A528"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3888005
+			}]
+			x: 58.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "668C49B098161F4A"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 4F0524625EF0ECC0"
+				id: "16D6D943C6C768CB"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1C2CDDE7167AFF53"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3996005
+			}]
+			x: 59.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "3E22F9BF7979D685"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 529093F738CA04B6"
+				id: "316EF5F5883B10B6"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "3FE2E9D8566ED3FE"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 4104005
+			}]
+			x: 60.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "4A24D41DBDAC7D47"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 1E7F514D2D4FD45C"
+				id: "4A9418EECE594CF8"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "309158460598F6AD"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 4212005
+			}]
+			x: 61.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "532CB218341BFDB3"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s complete 4F9AED79E2E27B08"
+				id: "4AEFAE18FFBB4907"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "6A3D2DC73657D7D2"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 4320005
+			}]
+			x: 62.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["52956B485EE268E3"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/summon_polar_bear.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "7A01F48EC13077FB"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				command: "/kill @e[type=fdbosses:malkuth_floor]"
+				id: "6597E6D9FED705DD"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "5E5EFC46D47173B5"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3894000
+			}]
+			x: -11.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4F0524625EF0ECC0"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/ice_tomb.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "7A02391AA631701E"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				command: "/kill @e[type=fdbosses:chesed_kinetic_field]"
+				id: "7EB6E2F2C1CAE68F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "13D931C840067E29"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 4002000
+			}]
+			x: -12.5d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				components: {
+					"minecraft:attribute_modifiers": {
+						modifiers: [
+							{
+								amount: 28.0d
+								id: "minecraft:1763383337422"
+								operation: "add_value"
+								slot: "head"
+								type: "minecraft:generic.armor"
+							}
+							{
+								amount: 8.0d
+								id: "minecraft:1763383337423"
+								operation: "add_value"
+								slot: "head"
+								type: "minecraft:generic.armor_toughness"
+							}
+							{
+								amount: 0.1d
+								id: "minecraft:1750941342618"
+								operation: "add_multiplied_total"
+								slot: "head"
+								type: "minecraft:generic.attack_damage"
+							}
+							{
+								amount: 0.1d
+								id: "minecraft:1750941342618"
+								operation: "add_multiplied_total"
+								slot: "head"
+								type: "apothic_attributes:arrow_damage"
+							}
+							{
+								amount: 0.1d
+								id: "minecraft:1750941342621"
+								operation: "add_multiplied_total"
+								slot: "head"
+								type: "irons_spellbooks:spell_power"
+							}
+							{
+								amount: 200.0d
+								id: "minecraft:1750941342620"
+								operation: "add_value"
+								slot: "head"
+								type: "irons_spellbooks:max_mana"
+							}
+						]
+					}
+					"minecraft:custom_name": "{\"extra\":[{\"bold\":true,\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Шлем Хаоса\"}],\"text\":\"\"}"
+					"minecraft:lore": [
+						"{\"extra\":[{\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Данный шлем защитит своего владельца от всех опасностей этого мира...\"}],\"text\":\"\"}"
+						"\"\""
+						"{\"extra\":[{\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Предмет Абсолютного Хаоса\"}],\"text\":\"\"}"
+					]
+					"minecraft:max_damage": 4096
+					"minecraft:rarity": "epic"
+					"tiered:tiered_modifier": "tiered:standard_armors/common"
+				}
+				id: "crystal_chronicles:rogue_helmet"
+			}
+			id: "51201DF33B911597"
+			rewards: [{
+				auto: "enabled"
+				command: "give @a crystal_chronicles:rogue_helmet[custom_name='[\"\",{\"text\":\"Шлем Хаоса\",\"bold\":true,\"italic\":false,\"color\":\"#ff0000\"}]',lore=['[\"\",{\"text\":\"Данный шлем защитит своего владельца от всех опасностей этого мира...\",\"italic\":false,\"color\":\"#ff0000\"}]','[\"\"]','[\"\",{\"text\":\"Предмет Абсолютного Хаоса\",\"italic\":false,\"color\":\"#ff0000\"}]'],rarity=epic,attribute_modifiers={modifiers:[{type:\"generic.armor\",amount:28,slot:head,operation:add_value,id:1763385285847},{type:\"generic.armor_toughness\",amount:8,slot:head,operation:add_value,id:1763385285848},{type:\"generic.attack_damage\",amount:0.1,slot:head,operation:add_multiplied_total,id:1763385285849},{type:\"apothic_attributes:arrow_damage\",amount:0.1,slot:head,operation:add_multiplied_total,id:1763385285850},{type:\"irons_spellbooks:spell_power\",amount:0.1,slot:head,operation:add_multiplied_total,id:1763385285851},{type:\"irons_spellbooks:max_mana\",amount:200,slot:head,operation:add_value,id:1763385285852}]},max_damage=4096]"
+				id: "66221DCEF3B09602"
+				type: "command"
+			}]
+			tasks: [{
+				id: "3EAD7048EAC458FB"
+				type: "checkmark"
+			}]
+			x: -9.5d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [ ]
+						maxSpells: 1
+						mustEquip: 1b
+						spellWheel: 1b
+					}
+					"minecraft:attribute_modifiers": {
+						modifiers: [
+							{
+								amount: 32.0d
+								id: "minecraft:1763383337422"
+								operation: "add_value"
+								slot: "head"
+								type: "minecraft:generic.armor"
+							}
+							{
+								amount: 8.0d
+								id: "minecraft:1763383337423"
+								operation: "add_value"
+								slot: "head"
+								type: "minecraft:generic.armor_toughness"
+							}
+							{
+								amount: 0.1d
+								id: "minecraft:1750941342618"
+								operation: "add_multiplied_total"
+								slot: "head"
+								type: "minecraft:generic.attack_damage"
+							}
+							{
+								amount: 0.1d
+								id: "minecraft:1750941342618"
+								operation: "add_multiplied_total"
+								slot: "head"
+								type: "apothic_attributes:arrow_damage"
+							}
+							{
+								amount: 0.1d
+								id: "minecraft:1750941342621"
+								operation: "add_multiplied_total"
+								slot: "head"
+								type: "irons_spellbooks:spell_power"
+							}
+							{
+								amount: 200.0d
+								id: "minecraft:1750941342620"
+								operation: "add_value"
+								slot: "head"
+								type: "irons_spellbooks:max_mana"
+							}
+						]
+					}
+					"minecraft:custom_name": "{\"extra\":[{\"bold\":true,\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Нагрудник Хаоса\"}],\"text\":\"\"}"
+					"minecraft:lore": [
+						"{\"extra\":[{\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Данный нагрудник защитит своего владельца от всех опасностей этого мира...\"}],\"text\":\"\"}"
+						"\"\""
+						"{\"extra\":[{\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Предмет Абсолютного Хаоса\"}],\"text\":\"\"}"
+					]
+					"minecraft:max_damage": 4096
+					"minecraft:rarity": "epic"
+					"tiered:tiered_modifier": "tiered:standard_armors/common"
+				}
+				id: "crystal_chronicles:rogue_chestplate"
+			}
+			id: "1459EB2F4F20AEBD"
+			rewards: [{
+				auto: "enabled"
+				command: "give @a crystal_chronicles:rogue_chestplate[custom_name='[\"\",{\"text\":\"Нагрудник Хаоса\",\"bold\":true,\"italic\":false,\"color\":\"#ff0000\"}]',lore=['[\"\",{\"text\":\"Данный нагрудник защитит своего владельца от всех опасностей этого мира...\",\"italic\":false,\"color\":\"#ff0000\"}]','[\"\"]','[\"\",{\"text\":\"Предмет Абсолютного Хаоса\",\"italic\":false,\"color\":\"#ff0000\"}]'],rarity=epic,attribute_modifiers={modifiers:[{type:\"generic.armor\",amount:32,slot:chest,operation:add_value,id:1763385285841},{type:\"generic.armor_toughness\",amount:8,slot:chest,operation:add_value,id:1763385285842},{type:\"generic.attack_damage\",amount:0.1,slot:chest,operation:add_multiplied_total,id:1763385285843},{type:\"apothic_attributes:arrow_damage\",amount:0.1,slot:chest,operation:add_multiplied_total,id:1763385285844},{type:\"irons_spellbooks:spell_power\",amount:0.1,slot:chest,operation:add_multiplied_total,id:1763385285845},{type:\"irons_spellbooks:max_mana\",amount:200,slot:chest,operation:add_value,id:1763385285846}]},max_damage=4096]"
+				id: "2F07613BD723C57F"
+				type: "command"
+			}]
+			tasks: [{
+				id: "3FBF4945D2DD0F51"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "crystal_chronicles:rogue_leggings"
+			}
+			id: "43313D7ED1FEE26A"
+			rewards: [{
+				auto: "enabled"
+				command: "give @a crystal_chronicles:rogue_leggings[custom_name='[\"\",{\"text\":\"Поножи Хаоса\",\"bold\":true,\"italic\":false,\"color\":\"#ff0000\"}]',lore=['[\"\",{\"text\":\"Данные поножи защитят своего владельца от всех опасностей этого мира...\",\"italic\":false,\"color\":\"#ff0000\"}]','[\"\"]','[\"\",{\"text\":\"Предмет Абсолютного Хаоса\",\"italic\":false,\"color\":\"#ff0000\"}]'],rarity=epic,attribute_modifiers={modifiers:[{type:\"generic.armor\",amount:30,slot:legs,operation:add_value,id:1763385285835},{type:\"generic.armor_toughness\",amount:8,slot:legs,operation:add_value,id:1763385285836},{type:\"generic.attack_damage\",amount:0.1,slot:legs,operation:add_multiplied_total,id:1763385285837},{type:\"apothic_attributes:arrow_damage\",amount:0.1,slot:legs,operation:add_multiplied_total,id:1763385285838},{type:\"irons_spellbooks:spell_power\",amount:0.1,slot:legs,operation:add_multiplied_total,id:1763385285839},{type:\"irons_spellbooks:max_mana\",amount:200,slot:legs,operation:add_value,id:1763385285840}]},max_damage=4096]"
+				id: "7BBB04DA6EEEF232"
+				type: "command"
+			}]
+			tasks: [{
+				id: "727FE3F9519DF3C0"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "crystal_chronicles:rogue_boots"
+			}
+			id: "1A4DD80F5C9047E0"
+			rewards: [{
+				auto: "enabled"
+				command: "give @a crystal_chronicles:rogue_boots[custom_name='[\"\",{\"text\":\"Ботинки Хаоса\",\"bold\":true,\"italic\":false,\"color\":\"#ff0000\"}]',lore=['[\"\",{\"text\":\"Данные ботинки защитят своего владельца от всех опасностей этого мира...\",\"italic\":false,\"color\":\"#ff0000\"}]','[\"\"]','[\"\",{\"text\":\"Предмет Абсолютного Хаоса\",\"italic\":false,\"color\":\"#ff0000\"}]'],rarity=epic,attribute_modifiers={modifiers:[{type:\"generic.armor\",amount:26,slot:feet,operation:add_value,id:1763385285829},{type:\"generic.armor_toughness\",amount:8,slot:feet,operation:add_value,id:1763385285830},{type:\"generic.attack_damage\",amount:0.1,slot:feet,operation:add_multiplied_total,id:1763385285831},{type:\"apothic_attributes:arrow_damage\",amount:0.1,slot:feet,operation:add_multiplied_total,id:1763385285832},{type:\"irons_spellbooks:spell_power\",amount:0.1,slot:feet,operation:add_multiplied_total,id:1763385285833},{type:\"irons_spellbooks:max_mana\",amount:200,slot:feet,operation:add_value,id:1763385285834}]},max_damage=4096]"
+				id: "3158525B2E0350B6"
+				type: "command"
+			}]
+			tasks: [{
+				id: "5201E76CC4A38DDF"
+				type: "checkmark"
+			}]
+			x: -6.5d
+			y: 10.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "crystal_chronicles:mage_helmet"
+			}
+			id: "66348C0A24100920"
+			rewards: [{
+				auto: "enabled"
+				command: "give @a crystal_chronicles:electromancer_helmet[custom_name='[\"\",{\"text\":\"КОСМИЧЕСКИЙ ШЛЕМ ГАЛАКТУСА\",\"italic\":false,\"color\":\"gold\",\"bold\":true}]',lore=['[\"\",{\"text\":\"Шлем самого Галактуса... или нет?\",\"italic\":false}]','[\"\",{\"text\":\"Ответа вы не знаете...\",\"italic\":false}]','[\"\"]','[\"\",{\"text\":\"Предмет Босс-раша\",\"italic\":false}]'],rarity=epic,attribute_modifiers={modifiers:[{type:\"generic.armor\",amount:30,slot:head,operation:add_value,id:1763385285871},{type:\"generic.max_health\",amount:0.3,slot:head,operation:add_multiplied_total,id:1763385285872},{type:\"generic.attack_damage\",amount:0.15,slot:head,operation:add_multiplied_total,id:1763385285873},{type:\"apothic_attributes:arrow_damage\",amount:0.15,slot:head,operation:add_multiplied_total,id:1763385285874},{type:\"irons_spellbooks:spell_power\",amount:0.15,slot:head,operation:add_multiplied_total,id:1763385285875},{type:\"irons_spellbooks:max_mana\",amount:300,slot:head,operation:add_value,id:1763385285876}]},max_damage=3333]"
+				id: "2731A9C2794EE82F"
+				type: "command"
+			}]
+			tasks: [{
+				id: "0AAEBD82902E1BA3"
+				type: "checkmark"
+			}]
+			x: -12.5d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [ ]
+						maxSpells: 1
+						mustEquip: 1b
+						spellWheel: 1b
+					}
+				}
+				id: "crystal_chronicles:mage_chestplate"
+			}
+			id: "6B343632DB8F30E1"
+			rewards: [{
+				auto: "enabled"
+				command: "give @a crystal_chronicles:electromancer_chestplate[custom_name='[\"\",{\"text\":\"ВНЕЗЕМНОЙ НАГРУДНИК ДРЕЙДОНА\",\"italic\":false,\"color\":\"gold\",\"bold\":true}]',lore=['[\"\",{\"text\":\"Одна из разработок Дрейдона, совершенно случайно попавшая в этот мир. Вам повезло что этот нагрудник попал к вам.\",\"italic\":false}]','[\"\"]','[\"\",{\"text\":\"Предмет Босс-раша\",\"italic\":false}]'],rarity=epic,attribute_modifiers={modifiers:[{type:\"generic.armor\",amount:30,slot:chest,operation:add_value,id:1763385285865},{type:\"generic.max_health\",amount:0.3,slot:chest,operation:add_multiplied_total,id:1763385285866},{type:\"generic.attack_damage\",amount:0.15,slot:chest,operation:add_multiplied_total,id:1763385285867},{type:\"apothic_attributes:arrow_damage\",amount:0.15,slot:chest,operation:add_multiplied_total,id:1763385285868},{type:\"irons_spellbooks:spell_power\",amount:0.15,slot:chest,operation:add_multiplied_total,id:1763385285869},{type:\"irons_spellbooks:max_mana\",amount:300,slot:chest,operation:add_value,id:1763385285870}]},max_damage=3333]"
+				id: "4F5ED5DE33F7C4A0"
+				type: "command"
+			}]
+			tasks: [{
+				id: "078AD116BE1FCFFB"
+				type: "checkmark"
+			}]
+			x: -11.5d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "crystal_chronicles:mage_leggings"
+			}
+			id: "2E6DA6B54FC014D8"
+			rewards: [{
+				auto: "enabled"
+				command: "give @a crystal_chronicles:electromancer_leggings[custom_name='[\"\",{\"text\":\"ГАЛАКТИЧЕСКИЕ ПОНОЖИ ПОЖИРАТЕЛЯ БОГОВ\",\"italic\":false,\"color\":\"gold\",\"bold\":true}]',lore=['[\"\",{\"text\":\"Эти поножи принадлежали Пожирателю Богов, когда он был в своей человеческой форме. Теперь они принадлежат вам.\",\"italic\":false}]','[\"\"]','[\"\",{\"text\":\"Предмет Босс-раша\",\"italic\":false}]'],rarity=epic,attribute_modifiers={modifiers:[{type:\"generic.armor\",amount:30,slot:legs,operation:add_value,id:1763385285859},{type:\"generic.max_health\",amount:0.3,slot:legs,operation:add_multiplied_total,id:1763385285860},{type:\"generic.attack_damage\",amount:0.15,slot:legs,operation:add_multiplied_total,id:1763385285861},{type:\"apothic_attributes:arrow_damage\",amount:0.15,slot:legs,operation:add_multiplied_total,id:1763385285862},{type:\"irons_spellbooks:spell_power\",amount:0.15,slot:legs,operation:add_multiplied_total,id:1763385285863},{type:\"irons_spellbooks:max_mana\",amount:300,slot:legs,operation:add_value,id:1763385285864}]},max_damage=3333]"
+				id: "7133B4B3451D5708"
+				type: "command"
+			}]
+			tasks: [{
+				id: "6BED209946A52ED1"
+				type: "checkmark"
+			}]
+			x: -10.5d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "crystal_chronicles:mage_boots"
+			}
+			id: "20A099588FE906C0"
+			rewards: [{
+				auto: "enabled"
+				command: "give @a crystal_chronicles:electromancer_boots[custom_name='[\"\",{\"text\":\"МУЛЬТИВСЕЛЕНСКИЕ БОТИНКИ ЯРИМА\",\"italic\":false,\"color\":\"gold\",\"bold\":true}]',lore=['[\"\",{\"text\":\"В большинстве случаев, страдания ничего не приносят. Но вы - уникальный случай, ведь эти ботинки выпали именно вам.\",\"italic\":false}]','[\"\"]','[\"\",{\"text\":\"Предмет Босс-раша\",\"italic\":false}]'],rarity=epic,attribute_modifiers={modifiers:[{type:\"generic.armor\",amount:30,slot:feet,operation:add_value,id:1763385285853},{type:\"generic.max_health\",amount:0.3,slot:feet,operation:add_multiplied_total,id:1763385285854},{type:\"generic.attack_damage\",amount:0.15,slot:feet,operation:add_multiplied_total,id:1763385285855},{type:\"apothic_attributes:arrow_damage\",amount:0.15,slot:feet,operation:add_multiplied_total,id:1763385285856},{type:\"irons_spellbooks:spell_power\",amount:0.15,slot:feet,operation:add_multiplied_total,id:1763385285857},{type:\"irons_spellbooks:max_mana\",amount:300,slot:feet,operation:add_value,id:1763385285858}]},max_damage=3333]"
+				id: "59D48A457AC11D18"
+				type: "command"
+			}]
+			tasks: [{
+				id: "6C1C5FAF285BBBC9"
+				type: "checkmark"
+			}]
+			x: -9.5d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "simplyswords:caelestis"
+			}
+			id: "3DF61B09AE380365"
+			rewards: [{
+				auto: "enabled"
+				command: "give @a simplyswords:caelestis[custom_name='[\"\",{\"text\":\"ПЛАНЕТАРНОЕ ЛЕЗВИЕ УНИЧТОЖЕНИЯ\",\"italic\":false,\"color\":\"gold\",\"bold\":true}]',lore=['[\"\",{\"text\":\"Не найдётся оружия более могущественного и смертоносного чем это. Даже божеству неизвестен создатель данного клинка.\",\"italic\":false}]','[\"\",{\"text\":\"Смотря на него, можно увидеть другие вселенные...\",\"italic\":false}]','[\"\"]','[\"\",{\"text\":\"Предмет Босс-раша\",\"italic\":false}]'],rarity=epic,attribute_modifiers={modifiers:[{type:\"generic.attack_damage\",amount:50,slot:mainhand,operation:add_value,id:1756427023440},{type:\"player.sweeping_damage_ratio\",amount:1,slot:mainhand,operation:add_value,id:1756427023441},{type:\"player.entity_interaction_range\",amount:1,slot:mainhand,operation:add_value,id:1756427023442},{type:\"generic.attack_speed\",amount:-2.4,slot:mainhand,operation:add_value,id:1756427023443},{type:\"generic.armor\",amount:4,slot:mainhand,operation:add_value,id:1756427023444}]},max_damage=3333]"
+				id: "4B0528EC7E7AE2EB"
+				type: "command"
+			}]
+			tasks: [{
+				id: "7DD65019517014C2"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "farmersdelight:hamburger"
+			}
+			id: "67989A93A70B0DA1"
+			rewards: [{
+				auto: "enabled"
+				command: "give @a farmersdelight:hamburger[custom_name='[\"\",{\"text\":\"БУРГЕР ВСЕЛЕННОЙ\",\"italic\":false,\"color\":\"gold\",\"bold\":true}]',lore=['[\"\",{\"text\":\"Настолько мощной еды, казалось бы, не должно существовать. Дарует абсолютную неузявимость на 5 минут, остаточный эффект длится 10 минут.\",\"italic\":false}]','[\"\",{\"text\":\"STANDING HERE, I REALIZE...\",\"italic\":false}]','[\"\"]','[\"\",{\"text\":\"Предмет Босс-раша\",\"italic\":false}]'],rarity=epic,enchantment_glint_override=true,food={nutrition:20,saturation:20,can_always_eat:1b,eat_seconds:5,effects:[{effect:{id:absorption,duration:12000,amplifier:69,show_particles:0b},probability:1f},{effect:{id:regeneration,duration:12000,amplifier:5,show_particles:0b},probability:1f},{effect:{id:resistance,duration:6000,amplifier:5,show_particles:0b},probability:1f},{effect:{id:strength,duration:12000,amplifier:5,show_particles:0b},probability:1f},{effect:{id:speed,duration:12000,amplifier:5,show_particles:0b},probability:1f}]}]"
+				id: "0CF9F535B1FF8277"
+				type: "command"
+			}]
+			tasks: [{
+				id: "53B8297597243ADF"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "create:handheld_worldshaper"
+			}
+			id: "22F447555C65D948"
+			rewards: [{
+				auto: "enabled"
+				command: "give @a create:handheld_worldshaper[custom_name='[\"\",{\"text\":\"БОЖЕСТВЕННЫЙ ИЗМЕНИТЕЛЬ РЕАЛЬНОСТИ\",\"italic\":false,\"color\":\"gold\",\"bold\":true}]',lore=['[\"\",{\"text\":\"Ваша реальность полна несовершенства. С этим предметом вы сможете переписать пространство заново так, как вы этого захотите.\",\"italic\":false}]','[\"\"]','[\"\",{\"text\":\"Предмет Босс-раша\",\"italic\":false}]'],rarity=epic,attribute_modifiers={modifiers:[{type:\"generic.armor\",amount:20,slot:mainhand,operation:add_value,id:1750943911702}]}]"
+				id: "65FBAC66E1D401C1"
+				type: "command"
+			}]
+			tasks: [{
+				id: "5EEEC45E0D83AA3F"
+				type: "checkmark"
+			}]
+			x: -6.5d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								protective_bubble: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										attack_blocks: {
+											initialValue: 2.91526d
+										}
+										cooldown: {
+											initialValue: 37.40076d
+										}
+										damage: {
+											initialValue: 0.40082d
+										}
+										projectiles: {
+											initialValue: 17.51795d
+										}
+									}
+								}
+							}
+						}
+						leveling: {
+							experience: 0
+							level: 0
+							luck: 0
+							points: 0
+						}
+					}
+				}
+				id: "reliquified_lenders_cataclysm:void_bubble"
+			}
+			id: "692196186AC8DE7C"
+			rewards: [{
+				auto: "enabled"
+				command: "give @a reliquified_lenders_cataclysm:void_bubble[custom_name='[\"\",{\"text\":\"СФЕРА НЕУЯЗВИМОСТИ\",\"italic\":false,\"color\":\"gold\",\"bold\":true}]',lore=['[\"\",{\"text\":\"Данная сфера наделяет своего владельца практически бессмертием, при правильном его использовании.\",\"italic\":false}]','[\"\"]','[\"\",{\"text\":\"Предмет Босс-раша\",\"italic\":false}]'],rarity=epic]"
+				id: "7BBCBF0A5BEA1093"
+				type: "command"
+			}]
+			tasks: [{
+				id: "56F95FCEBAED03A0"
+				type: "checkmark"
+			}]
+			x: -5.5d
+			y: 12.0d
+		}
+	]
+}

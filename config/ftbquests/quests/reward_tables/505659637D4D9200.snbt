@@ -1,0 +1,15 @@
+{
+	id: "505659637D4D9200"
+	loot_size: 1
+	order_index: 102
+	rewards: [
+		{
+			command: "/summon cataclysm:abyss_mine"
+			id: "06869505EE67AE4B"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "4F9536CC8CD5D279", item: { count: 1, id: "irons_spellbooks:poisonward_ring" } }
+	]
+}

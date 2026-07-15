@@ -1,0 +1,34 @@
+{
+	id: "3C1395C32325ABE1"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "7D7933A71FCB802E"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "07BBF27A6C983956"
+			item: {
+				components: {
+					"tiered:tiered_modifier": "tiered:armors/extraterrestrial"
+				}
+				count: 1
+				id: "create:cardboard_chestplate"
+			}
+			weight: 25.0f
+		}
+		{
+			command: "/effect give @s born_in_chaos_v1:myiasis 600 0"
+			id: "11FB52EC1E6ECDF5"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

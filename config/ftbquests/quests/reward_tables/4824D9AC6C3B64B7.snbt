@@ -1,0 +1,22 @@
+{
+	id: "4824D9AC6C3B64B7"
+	loot_size: 1
+	order_index: 62
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "12514E6725D50D26"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/effect give @s archers:entangling_roots 600 1"
+			id: "361A725B82FC7D6A"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "36440E71E2D9B6F8", item: { count: 1, id: "apothic_enchanting:endshelf" } }
+	]
+}

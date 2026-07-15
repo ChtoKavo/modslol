@@ -1,0 +1,200 @@
+{
+	id: "26CCB0D87102F9EA"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			id: "40C84E1A19C82315"
+			item: {
+				count: 1
+				id: "waystones:waystone"
+			}
+			weight: 30.0f
+		}
+		{ id: "1475185E8D0722D8", item: { count: 1, id: "apothic_enchanting:endshelf" } }
+		{
+			id: "61A2F89CE4357623"
+			item: {
+				count: 1
+				id: "apothic_enchanting:crystal_seashelf"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "1C1469A0A1AAC3D6"
+			item: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "2DAB7756485B43FA"
+			item: {
+				count: 1
+				id: "tiered:weaponsmiths_hammer"
+			}
+			weight: 23.0f
+		}
+		{
+			id: "0D60F65C52600034"
+			item: {
+				count: 1
+				id: "tiered:armorers_hammer"
+			}
+			weight: 21.0f
+		}
+		{
+			count: 5
+			id: "735586A856D28D68"
+			item: {
+				count: 1
+				id: "supplementaries:bomb"
+			}
+			weight: 40.0f
+		}
+		{
+			count: 2
+			id: "6CFC64068EA873E9"
+			item: {
+				count: 1
+				id: "supplementaries:bomb_blue"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "5FCF872A9851A5BA"
+			item: {
+				count: 1
+				id: "ironchest:wood_to_iron_chest_upgrade"
+			}
+			weight: 70.0f
+		}
+		{
+			id: "30CE74EBFC8C8B0C"
+			item: {
+				count: 1
+				id: "tiered:toolsmiths_hammer"
+			}
+			weight: 25.0f
+		}
+		{
+			id: "10411E59573AE6AA"
+			item: {
+				count: 1
+				id: "resptoken:token_part"
+			}
+			weight: 35.0f
+		}
+		{
+			id: "177F8A288EBE45BA"
+			item: {
+				count: 1
+				id: "ends_delight:assorted_salad"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "623C4AD3FA0E1752"
+			item: {
+				count: 1
+				id: "crabbersdelight:frog_leg_kebab"
+			}
+			weight: 95.0f
+		}
+		{
+			count: 8
+			id: "64DE96B432B1122C"
+			item: {
+				count: 1
+				id: "minersdelight:bat_cookie"
+			}
+			weight: 100.0f
+		}
+		{
+			id: "40546849C11AD214"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:dark_atrium"
+			}
+			weight: 45.0f
+		}
+		{
+			count: 2
+			id: "3E8C458E8A1B5C74"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:bone_heart"
+			}
+			weight: 90.0f
+		}
+		{
+			count: 16
+			id: "0059AB7B252F4761"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:dark_charge"
+			}
+			weight: 85.0f
+		}
+		{
+			id: "361A4CA20961302C"
+			item: {
+				count: 1
+				id: "ironchest:diamond_chest"
+			}
+			weight: 24.0f
+		}
+		{
+			id: "2081A792B6975DA0"
+			item: {
+				count: 1
+				id: "mynethersdelight:enchanted_golden_egg"
+			}
+			weight: 55.0f
+		}
+		{
+			count: 2
+			id: "542BB00EB640F822"
+			item: {
+				count: 1
+				id: "amendments:dragon_charge"
+			}
+			weight: 75.0f
+		}
+		{
+			id: "583F14FF5582032C"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			weight: 65.0f
+		}
+		{
+			count: 3
+			id: "466DF35B0E057A9E"
+			item: {
+				count: 1
+				id: "clavis:lock_pick"
+			}
+			weight: 60.0f
+		}
+		{
+			count: 2
+			id: "2AEF1E36E4BDDE63"
+			item: {
+				count: 1
+				id: "irons_spellbooks:mithril_scrap"
+			}
+			weight: 5.0f
+		}
+		{
+			id: "214A6C6347A2DB08"
+			item: {
+				count: 1
+				id: "waystones:warp_scroll"
+			}
+			weight: 80.0f
+		}
+	]
+}

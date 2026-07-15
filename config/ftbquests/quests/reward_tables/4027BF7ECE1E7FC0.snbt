@@ -1,0 +1,27 @@
+{
+	id: "4027BF7ECE1E7FC0"
+	loot_size: 1
+	order_index: 74
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "51F87F8A72622F6B"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/xp add @s 50 levels"
+			id: "507BC29203819923"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/curios clear @s belt"
+			id: "2D26EE38C875AF2A"
+			permission_level: 2
+			type: "command"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	id: "0F85DEAA34892E17"
+	loot_size: 1
+	order_index: 46
+	rewards: [
+		{ id: "203A45BA3FEA16C8", item: { count: 1, id: "iceandfire:dragonegg_red" } }
+		{ id: "42231BB181D0CAFD", item: { count: 1, id: "iceandfire:dragonegg_green" } }
+		{ id: "0678A5ABA10E2246", item: { count: 1, id: "iceandfire:dragonegg_bronze" } }
+		{ id: "1DEACD2AEB114CA2", item: { count: 1, id: "iceandfire:dragonegg_gray" } }
+		{ id: "571DFFCBBCC504CD", item: { count: 1, id: "iceandfire:dragonegg_blue" } }
+		{ id: "261E75E4929DE929", item: { count: 1, id: "iceandfire:dragonegg_white" } }
+		{ id: "42661458980A745E", item: { count: 1, id: "iceandfire:dragonegg_sapphire" } }
+		{ id: "10C3EBC143569AFF", item: { count: 1, id: "iceandfire:dragonegg_silver" } }
+		{ id: "6BA827D6DB48D452", item: { count: 1, id: "iceandfire:dragonegg_electric" } }
+		{ id: "50A14E96E2F117E7", item: { count: 1, id: "iceandfire:dragonegg_amethyst" } }
+		{ id: "6F0FB2D2EEF79511", item: { count: 1, id: "iceandfire:dragonegg_copper" } }
+		{ id: "2AC70958DFF1A552", item: { count: 1, id: "iceandfire:dragonegg_black" } }
+	]
+}

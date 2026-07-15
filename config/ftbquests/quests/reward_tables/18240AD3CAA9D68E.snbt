@@ -1,0 +1,15 @@
+{
+	id: "18240AD3CAA9D68E"
+	loot_size: 1
+	order_index: 110
+	rewards: [
+		{ id: "0F3C154D78E7984E", item: { count: 1, id: "enigmaticlegacyplus:bless_stone" } }
+		{
+			command: "/execute summon gametechbcs_spellbooks:hard_dead_king summon irons_spellbooks:fire_boss summon bosses_of_mass_destruction:void_blossom summon bosses_of_mass_destruction:lich summon bosses_of_mass_destruction:gauntlet summon bosses_of_mass_destruction:obsidilith summon cataclysm:ignis summon cataclysm:maledictus summon cataclysm:scylla summon cataclysm:ender_guardian summon cataclysm:netherite_monstrosity summon darkdoppelganger:dark_doppelganger summon wither summon warden summon block_factorys_bosses:underworld_knight summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:umvuthi summon mowziesmobs:frostmaw summon mowziesmobs:sculptor summon cataclysm:ender_golem summon cataclysm:aptrgangr summon cataclysm:clawdian summon cataclysm:the_prowler run summon cataclysm:the_harbinger ~ ~ ~ {Is_Act:1b}"
+			id: "641D3C6F1BED2875"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

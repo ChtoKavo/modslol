@@ -1,0 +1,24 @@
+{
+	hide_tooltip: true
+	id: "651A59426AFB369C"
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{
+			count: 300
+			id: "2BF8123C1D8DB5F3"
+			item: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+		}
+		{
+			command: "/clear @a"
+			id: "7B40E0BD5455607A"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 99.0f
+		}
+	]
+}

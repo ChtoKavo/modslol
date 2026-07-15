@@ -1,0 +1,22 @@
+{
+	id: "5D05AC74DC9FE860"
+	loot_size: 1
+	order_index: 89
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "6E55322DB6E86F9B"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "40F5504BAFAAF3F6", item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:acupuncture", index: 0, level: 20, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" } }
+		{
+			command: "/summon born_in_chaos_v1:corpse_fly ~ ~ ~ {Health:300f,CustomName:'{\"text\":\"ТРУПНАЯ МУХА ХАОСА\",\"color\":\"red\",\"bold\":true}',CustomNameVisible:1b,PersistenceRequired:1b,attributes:[{id:\"minecraft:generic.armor\",base:50},{id:\"minecraft:generic.max_health\",base:300},{id:\"minecraft:generic.attack_damage\",base:75}]}"
+			id: "6E60D8A6653428C0"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

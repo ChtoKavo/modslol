@@ -1,0 +1,22 @@
+{
+	id: "27779AF6934A602A"
+	loot_size: 1
+	order_index: 51
+	rewards: [
+		{ id: "0D2F543822328C5C", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:mending": 1 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "75B23203BD2EF85A"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/effect give @s born_in_chaos_v1:cursed_mark 1"
+			id: "442E8AEBDA2E54DE"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

@@ -1,0 +1,15 @@
+{
+	id: "001AB83426653A00"
+	loot_size: 1
+	order_index: 103
+	rewards: [
+		{
+			command: "/summon zombie ~ ~ ~ {Health:100f,PersistenceRequired:1b,HandItems:[{id:\"born_in_chaos_v1:darkwarblade\",Count:1b},{id:\"born_in_chaos_v1:death_totem\",Count:1b}],ArmorItems:[{id:\"born_in_chaos_v1:dark_metal_armor_boots\",Count:1b},{id:\"born_in_chaos_v1:dark_metal_armor_leggings\",Count:1b},{id:\"born_in_chaos_v1:dark_metal_armor_chestplate\",Count:1b},{id:\"born_in_chaos_v1:dark_metal_armor_helmet\",Count:1b}],HandDropChances:[0.0f,0.0f],ArmorDropChances:[0.0f,0.0f,0.0f,0.0f],attributes:[{id:\"minecraft:generic.max_health\",base:100}]}"
+			id: "766102D1076E8FC2"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "00D51B3DF8A88B95", item: { count: 1, id: "born_in_chaos_v1:krampuss_bag" } }
+	]
+}

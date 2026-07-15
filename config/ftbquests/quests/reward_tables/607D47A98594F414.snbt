@@ -1,0 +1,15 @@
+{
+	id: "607D47A98594F414"
+	loot_size: 1
+	order_index: 109
+	rewards: [
+		{
+			command: "/summon cataclysm:ender_guardian ~ ~ ~ {Health:1f,Attributes:[{Name:\"generic.max_health\",Base:1}],DeathLootTable:\"minecraft:empty\",HandDropChances:[0f,0f],ArmorDropChances:[0f,0f,0f,0f]}"
+			id: "26DFA3C180273BDB"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "1B25B1EF23DE4F09", item: { count: 1, id: "mowziesmobs:ice_crystal" } }
+	]
+}

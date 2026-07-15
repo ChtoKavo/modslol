@@ -1,0 +1,32 @@
+{
+	hide_tooltip: true
+	id: "0026F618C1F2186C"
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{
+			id: "600F4D3862B0E9B8"
+			item: {
+				count: 1
+				id: "minersdelight:vegan_wrap"
+			}
+			weight: 25.0f
+		}
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "60CE2D4B49F0875C"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			command: "/summon born_in_chaos_v1:decaying_zombie"
+			id: "3F5C4E3E8371BF40"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

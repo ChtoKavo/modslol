@@ -1,0 +1,22 @@
+{
+	id: "5992DDE4695707DC"
+	loot_size: 1
+	order_index: 84
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "08802AE4FCA52ED0"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "2885EBFFAF09544F", item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 30.0d, id: "minecraft:1763385285835", operation: "add_value", slot: "legs", type: "minecraft:generic.armor" }, { amount: 8.0d, id: "minecraft:1763385285836", operation: "add_value", slot: "legs", type: "minecraft:generic.armor_toughness" }, { amount: 0.1d, id: "minecraft:1763385285837", operation: "add_multiplied_total", slot: "legs", type: "minecraft:generic.attack_damage" }, { amount: 0.1d, id: "minecraft:1763385285838", operation: "add_multiplied_total", slot: "legs", type: "apothic_attributes:arrow_damage" }, { amount: 0.1d, id: "minecraft:1763385285839", operation: "add_multiplied_total", slot: "legs", type: "irons_spellbooks:spell_power" }, { amount: 200.0d, id: "minecraft:1763385285840", operation: "add_value", slot: "legs", type: "irons_spellbooks:max_mana" } ] }, "minecraft:custom_name": "{\"extra\":[{\"bold\":true,\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Поножи Хаоса\"}],\"text\":\"\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Данные поножи защитят своего владельца от всех опасностей этого мира...\"}],\"text\":\"\"}", "\"\"", "{\"extra\":[{\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Предмет Абсолютного Хаоса\"}],\"text\":\"\"}" ], "minecraft:max_damage": 4096, "minecraft:rarity": "epic", "tiered:tiered_modifier": "tiered:standard_armors/common" }, count: 1, id: "crystal_chronicles:rogue_leggings" } }
+		{
+			command: "/summon cataclysm:ignis ~ ~ ~ {Health:5000f,CustomName:'{\"text\":\"ИГНИС ХАОСА\",\"color\":\"gold\",\"bold\":true}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.armor\",base:20},{id:\"minecraft:generic.max_health\",base:2950},{id:\"minecraft:generic.attack_damage\",base:100}]}"
+			id: "79AD2963297B9050"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

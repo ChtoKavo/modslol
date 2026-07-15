@@ -1,0 +1,15 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"quest_items:aether_essence"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_spellbooks:ice_spell_book","components":{"irons_spellbooks:spell_container":{"mustEquip":true,"data":[],"maxSpells":12,"spellWheel":true}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:corrupted_grail"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:burning_ashes"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:dying_ember"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:wildfire_essence"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:flame_eye"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:abyssal_sacrifice"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:monstrous_eye"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"bosses_of_mass_destruction:void_lily"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:molten_tablet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:magnificent_clam_shell"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,9 @@
+type = panorama
+
+panorama-meta {
+  name = enigma
+  speed = 1.3
+  fov = 80.0
+  angle = -1.0
+  start_rotation = 337
+}

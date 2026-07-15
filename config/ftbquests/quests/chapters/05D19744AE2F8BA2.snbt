@@ -1,0 +1,219 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "05D19744AE2F8BA2"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/counterspell.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "05D19744AE2F8BA2"
+	images: [
+		{
+			height: 0.6d
+			image: "relics:item/magma_walker_fire"
+			rotation: 30.0d
+			width: 0.6d
+			x: -1.7551020408163254d
+			y: -1.4285714285714306d
+		}
+		{
+			height: 0.6d
+			image: "relics:item/magma_walker_fire"
+			rotation: 90.0d
+			width: 0.6d
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			height: 0.6d
+			image: "relics:item/magma_walker_fire"
+			rotation: -30.0d
+			width: 0.6d
+			x: -2.224489795918366d
+			y: -1.4285714285714306d
+		}
+		{
+			height: 0.6d
+			image: "relics:item/magma_walker_fire"
+			rotation: -90.0d
+			width: 0.6d
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			height: 0.6d
+			image: "relics:item/magma_walker_fire"
+			rotation: 150.0d
+			width: 0.6d
+			x: -1.7653061224489548d
+			y: -0.5459183673469425d
+		}
+		{
+			height: 0.6d
+			image: "relics:item/magma_walker_fire"
+			rotation: -150.0d
+			width: 0.6d
+			x: -2.2346938775509955d
+			y: -0.5663265306122582d
+		}
+	]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			dependencies: ["5879042004696D61"]
+			disable_toast: true
+			id: "03B2E34F53B437F7"
+			rewards: [{
+				auto: "enabled"
+				id: "1685C28EA302E3EE"
+				table_id: 2451811253692260119L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: true
+				id: "7D65439F014775F0"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "tide:lavaproof_fishing_hook"
+			}
+			id: "5879042004696D61"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыта возможность играть в Казино. Удачи.\",\"color\":\"white\"}"
+				id: "3EABEE777786FF9F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "297EFE28F1F4AC68"
+				item: { count: 1, id: "minecraft:bread" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5879042004696D61"]
+			disable_toast: true
+			id: "566343CF70735082"
+			rewards: [{
+				auto: "enabled"
+				id: "08F5112E1A974170"
+				table_id: 3144170097811053650L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: true
+				count: 3L
+				id: "5A4288FB85BF6BC1"
+				item: { count: 1, id: "minecraft:iron_sword" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5879042004696D61"]
+			disable_toast: true
+			id: "62202E25E0F6A2AD"
+			rewards: [{
+				auto: "enabled"
+				id: "38195EDCC2FF0D7A"
+				table_id: 1906677131285200715L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: true
+				count: 3L
+				id: "726AC96FDB13871C"
+				item: { count: 1, id: "irons_spellbooks:legendary_ink" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5879042004696D61"]
+			disable_toast: true
+			id: "21101088CD3614A4"
+			rewards: [{
+				auto: "enabled"
+				id: "0F81EAE33D40E758"
+				table_id: 4710432341033927650L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: true
+				id: "566288396F05E9F5"
+				item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonsteel_fire_ingot)item(iceandfire:dragonsteel_ice_ingot)item(iceandfire:dragonsteel_lightning_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5879042004696D61"]
+			disable_toast: true
+			id: "0D2B97B002476B07"
+			rewards: [{
+				auto: "enabled"
+				id: "6CD2F03CEDAC021B"
+				table_id: 8258652178333137767L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "74C974716551D097"
+				item: { count: 1, id: "minecraft:bread" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5879042004696D61"]
+			disable_toast: true
+			id: "75661AB3CC3F1CEC"
+			rewards: [{
+				auto: "enabled"
+				id: "0AFE2696EADE0CBF"
+				table_id: 1647780147538882624L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: true
+				count: 3L
+				id: "74A28F1B2ABE4768"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+	]
+}

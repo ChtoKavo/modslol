@@ -1,0 +1,32 @@
+{
+	hide_tooltip: true
+	id: "6DC1B19D426E5B6D"
+	loot_size: 1
+	order_index: 13
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "557329B7EC36E68A"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "5EC459AA5F7C945B"
+			item: {
+				count: 1
+				id: "minersdelight:baked_squid"
+			}
+			weight: 25.0f
+		}
+		{
+			command: "/summon born_in_chaos_v1:maggot"
+			id: "735B456A899E9AC2"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

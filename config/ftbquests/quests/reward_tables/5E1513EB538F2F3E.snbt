@@ -1,0 +1,22 @@
+{
+	id: "5E1513EB538F2F3E"
+	loot_size: 1
+	order_index: 65
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "19AC411E78F7DE14"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/effect give @s born_in_chaos_v1:detonation 1"
+			id: "7EDDDF71D4E2FBAF"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "6E52BD2437569BBC", item: { components: { "tiered:tiered_modifier": "tiered:staffs/ancient" }, count: 1, id: "irons_spellbooks:artificer_cane" } }
+	]
+}

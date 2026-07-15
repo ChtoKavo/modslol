@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"spelunkers_charm:blaster"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"spelunkers_charm:candle_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"spelunkers_charm:mining_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

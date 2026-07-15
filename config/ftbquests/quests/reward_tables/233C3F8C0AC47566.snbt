@@ -1,0 +1,35 @@
+{
+	hide_tooltip: true
+	id: "233C3F8C0AC47566"
+	loot_size: 1
+	order_index: 40
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "2C82E3571B176AC4"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			command: "/effect give @s minecraft:levitation 60 1"
+			id: "10F19A21FEC9952E"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "6E4C7E84A225EB1D"
+			item: {
+				components: {
+					"tiered:tiered_modifier": "tiered:armors/ancient"
+				}
+				count: 1
+				id: "create_ironworks:rose_quartz_armor_chestplate"
+			}
+			weight: 25.0f
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+	hide_tooltip: true
+	id: "643D2B0861256F0D"
+	loot_size: 1
+	order_index: 21
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "53A703ED43A3C48C"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/summon born_in_chaos_v1:fallen_chaos_knight"
+			id: "704ED951B8FEDF2F"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/effect give @s born_in_chaos_v1:obsession 1200"
+			id: "018724B3894DF907"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

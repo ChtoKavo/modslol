@@ -1,0 +1,946 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2E1CF63CCF26F79D"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/guiding_bolt.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "2E1CF63CCF26F79D"
+	images: [
+		{
+			height: 3.0d
+			image: "symrak:textures/mace_logo_big.png"
+			rotation: -15.0d
+			width: 3.0d
+			x: 9.5d
+			y: -0.5d
+		}
+		{
+			height: 2.0d
+			image: "irons_spellbooks:item/energized_core_energy"
+			rotation: 0.0d
+			width: 2.0d
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			height: 2.0d
+			image: "minecraft:item/keys/ominous_toxic_key"
+			rotation: 0.0d
+			width: 2.0d
+			x: 8.5d
+			y: 8.5d
+		}
+		{
+			height: 2.0d
+			image: "minecraft:item/keys/nether_key"
+			rotation: 0.0d
+			width: 2.0d
+			x: 7.0d
+			y: -6.5d
+		}
+		{
+			height: 2.0d
+			image: "minecraft:item/keys/monument_boss_key"
+			rotation: 0.0d
+			width: 2.0d
+			x: 15.5d
+			y: -4.0d
+		}
+		{
+			height: 2.0d
+			image: "minecraft:item/keys/ominous_shrine_key"
+			rotation: 0.0d
+			width: 2.0d
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			height: 2.0d
+			image: "minecraft:item/keys/end_ship_key"
+			rotation: 0.0d
+			width: 2.0d
+			x: 15.5d
+			y: 6.0d
+		}
+		{
+			height: 2.0d
+			image: "minecraft:item/keys/citadel_boss_key"
+			rotation: 0.0d
+			width: 2.0d
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			height: 2.0d
+			image: "minecraft:item/keys/toxic_boss_key"
+			rotation: 0.0d
+			width: 2.0d
+			x: 15.5d
+			y: 1.0d
+		}
+		{
+			height: 2.0d
+			image: "minecraft:item/keys/toxic_key"
+			rotation: 0.0d
+			width: 2.0d
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			height: 2.0d
+			image: "minecraft:item/ominous_trial_key"
+			rotation: 0.0d
+			width: 2.0d
+			x: 10.0d
+			y: -6.5d
+		}
+	]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1EEABA3205EA3C70"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5CE6FF25185C86B5"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "nova_structures:adventure/find_lone_citadel"
+				criterion: ""
+				id: "4E916475D16E90A7"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1EEABA3205EA3C70"]
+			id: "72470EA3FFAC3D61"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3719B764D900C318"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				id: "031A015081F942A8"
+				item: { components: { "minecraft:custom_model_data": 713, "minecraft:item_name": "{\"fallback\":\"Citadel Key\",\"translate\":\"item.dnt.citadel_key\"}" }, count: 1, id: "minecraft:trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0FE7EED967C99921"]
+			id: "3A5B26D3123EE8A4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "11989106997BDFA5"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "19E217F05EEC3A26"
+				item: { components: { "minecraft:custom_model_data": 714, "minecraft:item_name": "{\"fallback\":\"Citadel Boss Key\",\"translate\":\"item.dnt.citadel_boss_key\"}" }, count: 1, id: "minecraft:ominous_trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["690B4E9836C89E74"]
+			id: "6C541DC55680EBAA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5DCD78B79DA0BC70"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7CFA0D6049091408"
+				item: { count: 1, id: "minecraft:trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6C541DC55680EBAA"]
+			id: "6DD42A1EC6A4FDF4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1F2B8C4346A8A130"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "4CEB924C1DB7F6BA"
+				item: { count: 1, id: "minecraft:ominous_trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			id: "690B4E9836C89E74"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6DB5C242DDD0C53D"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "minecraft:adventure/minecraft_trials_edition"
+				criterion: ""
+				id: "6D32064646E4D634"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["66EB4AAAC9280F86"]
+			id: "3A70377B432CFC62"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12614C842D424021"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				id: "571750A8B3391A40"
+				item: { components: { "minecraft:custom_model_data": 717, "minecraft:item_name": "{\"fallback\":\"Piglin Donjon Key\",\"translate\":\"item.dnt.piglin_donjon_key\"}" }, count: 1, id: "minecraft:trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0775B7ADFE26E3C3"]
+			id: "302AF01F6DF5AA67"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "326E657713E1B159"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2375B5AAE32B5D04"
+				item: { components: { "minecraft:custom_model_data": 718, "minecraft:item_name": "{\"fallback\":\"Piglin Outstation Key\",\"translate\":\"item.dnt.piglin_outstation_key\"}" }, count: 1, id: "minecraft:trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1530A65C6B9AB317"]
+			id: "4C589D6460BB24F0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "346374E393319D53"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3904A27D84653666"
+				item: { components: { "minecraft:custom_model_data": 715, "minecraft:item_name": "{\"fallback\":\"Trident Trial Key\",\"translate\":\"item.dnt.trident_trial_key\"}" }, count: 1, id: "minecraft:trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["54BC9BF4265EA4CB"]
+			id: "0150EF3328471616"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1FF3BE516EF0B6EB"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3B3B9A93BC4F8A46"
+				item: { components: { "minecraft:custom_model_data": 716, "minecraft:item_name": "{\"fallback\":\"Trident Trial Boss Key\",\"translate\":\"item.dnt.trident_trial_boss_key\"}" }, count: 1, id: "minecraft:ominous_trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17A658F43F8CA78F"]
+			id: "45252FECAC2BAD4C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "15303D53781C76FA"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "03CC1E20F48B16E6"
+				item: { components: { "minecraft:custom_model_data": 711, "minecraft:item_name": "{\"fallback\":\"Ominous Shrine Key\",\"translate\":\"item.dnt.ominous_shrine_key\"}" }, count: 1, id: "minecraft:ominous_trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["555C77550400516D"]
+			id: "17A658F43F8CA78F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7591D89F55FA6288"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				id: "36B915CE91DFC3CF"
+				item: { components: { "minecraft:custom_model_data": 711, "minecraft:item_name": "{\"fallback\":\"Shrine Key\",\"translate\":\"item.dnt.shrine_key\"}" }, count: 1, id: "minecraft:trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["503F56EB12C6687E"]
+			id: "0BC90D80D2705605"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "098B6ED7C9D6A116"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				id: "17C572DA28887CA2"
+				item: { components: { "minecraft:custom_model_data": 719, "minecraft:item_name": "{\"fallback\":\"Nether Keep Key\",\"translate\":\"item.dnt.nether_keep_key\"}" }, count: 1, id: "minecraft:trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["18985A25A9E83FA9"]
+			id: "243423E59867678E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "220D4EC070918F9C"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "698B94616E48E38A"
+				item: { components: { "minecraft:custom_model_data": 723, "minecraft:item_name": "{\"fallback\":\"Toxic Boss Key\",\"translate\":\"item.dnt.toxic_boss_key\"}" }, count: 1, id: "minecraft:ominous_trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["635456D3B31143AE"]
+			id: "4B30C40EF791F5C7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "61B7EDBC2FEC33BE"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0B748E5917B960F5"
+				item: { components: { "minecraft:custom_model_data": 722, "minecraft:item_name": "{\"fallback\":\"Toxic Key\",\"translate\":\"item.dnt.toxic_key\"}" }, count: 1, id: "minecraft:trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4B30C40EF791F5C7"]
+			id: "21ADE4B7772D409B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "133705D86786D073"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "10D1EF3CE29BAABF"
+				item: { components: { "minecraft:custom_model_data": 712, "minecraft:item_name": "{\"fallback\":\"Ominous Toxic Key\",\"translate\":\"item.dnt.ominous_toxic_key\"}" }, count: 1, id: "minecraft:ominous_trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			id: "635456D3B31143AE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "04EC9F84BBB8562D"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "nova_structures:adventure/find_toxic_lair"
+				criterion: ""
+				icon: {
+					id: "minecraft:slime_ball"
+				}
+				id: "687AA74CA3E2FB2B"
+				type: "advancement"
+			}]
+			x: 8.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["635456D3B31143AE"]
+			id: "18985A25A9E83FA9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A7ED3F7B4B06CF7"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "nova_structures:adventure/kill_cave_spider_boss"
+				criterion: ""
+				id: "244F72A901A95894"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["44A72ED2C4973623"]
+			id: "66EB4AAAC9280F86"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A2855CD74272D73"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "nova_structures:nether/find_donjon"
+				criterion: ""
+				id: "4C70D0F36D02378D"
+				type: "advancement"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["44A72ED2C4973623"]
+			id: "0775B7ADFE26E3C3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7D167883E9660BE2"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "nova_structures:nether/find_piglin_outpost"
+				criterion: ""
+				id: "43F4EB4644A42A2E"
+				type: "advancement"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			id: "1530A65C6B9AB317"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "188061350A71905A"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "nova_structures:adventure/find_trident_trial_monument"
+				criterion: ""
+				id: "68F0B4391E70B001"
+				type: "advancement"
+			}]
+			x: 14.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["44A72ED2C4973623"]
+			id: "503F56EB12C6687E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "61B8411A09D7478F"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "nova_structures:nether/find_keep"
+				criterion: ""
+				id: "05D812A9A586A9E3"
+				type: "advancement"
+			}]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1A9DBB0895C33B48"]
+			id: "04A4C1573E4252C4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5371A21CBC69BC40"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				id: "744AC2654E56F1DB"
+				item: { components: { "minecraft:custom_model_data": 712, "minecraft:item_name": "{\"fallback\":\"Creeping Key\",\"translate\":\"item.dnt.creeper_key\"}" }, count: 1, id: "minecraft:trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "minecraft:creeper_head"
+			}
+			id: "1A9DBB0895C33B48"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "443B7202D8D3607A"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				icon: {
+					id: "minecraft:creeper_head"
+				}
+				id: "730A7A200B0F7166"
+				structure: "nova_structures:creeping_crypt"
+				type: "structure"
+			}]
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			id: "7AB5CDF7B4840984"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "080A8F9CD9D43844"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "nova_structures:end/find_end_castle"
+				criterion: ""
+				id: "7EC24E10914380C1"
+				type: "advancement"
+			}]
+			x: 14.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7AB5CDF7B4840984"]
+			id: "63D73C656424DD0D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0822A3C98E394ACD"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				id: "73BFD029B6998AB2"
+				item: { components: { "minecraft:custom_model_data": 721, "minecraft:item_name": "{\"fallback\":\"End Castle Key\",\"translate\":\"item.dnt.end_castle_key\"}" }, count: 1, id: "minecraft:trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 13.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["63BDD79ADD83400B"]
+			id: "340A7B7A7665D93A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "04CD32AC0C20917B"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "5D66477C1E72D692"
+				item: { components: { "minecraft:custom_model_data": 720, "minecraft:item_name": "{\"fallback\":\"End Ship Key\",\"translate\":\"item.dnt.end_ship_key\"}" }, count: 1, id: "minecraft:ominous_trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			id: "555C77550400516D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "336E684BA3B8AAE3"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "nova_structures:adventure/find_shrine"
+				criterion: ""
+				id: "113E86672EDDDF9B"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"6DD42A1EC6A4FDF4"
+				"45252FECAC2BAD4C"
+				"21ADE4B7772D409B"
+				"3A5B26D3123EE8A4"
+				"243423E59867678E"
+				"0150EF3328471616"
+				"340A7B7A7665D93A"
+				"4D24D47AAF4E9DD6"
+				"7B18CC88FF4FF631"
+				"02333101329FBBAC"
+			]
+			dependency_requirement: "one_completed"
+			id: "47F84E57067BC08E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "602428665117E807"
+					table_id: 5583988742291394154L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7E5F9237F7D1E8EA"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B245E68A4BF2610"
+					table_id: 1203952687614121009L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "212B7CC82C354C16"
+				item: { count: 1, id: "minecraft:mace" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4C589D6460BB24F0"]
+			id: "54BC9BF4265EA4CB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "301F4CF20AD587AF"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "nova_structures:adventure/kill_guardian_boss"
+				criterion: ""
+				id: "28526178F0E74C3F"
+				type: "advancement"
+			}]
+			x: 11.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["72470EA3FFAC3D61"]
+			id: "0FE7EED967C99921"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D4E5C8C599B06AF"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "nova_structures:adventure/kill_breeze_boss"
+				criterion: ""
+				id: "2E461CD8B323D714"
+				type: "advancement"
+			}]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["63D73C656424DD0D"]
+			id: "63BDD79ADD83400B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "552939AFEA5B2E44"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "nova_structures:end/kill_phantom_boss"
+				criterion: ""
+				id: "61AE5AB2173A4498"
+				type: "advancement"
+			}]
+			x: 11.5d
+			y: 3.0d
+		}
+		{
+			id: "44A72ED2C4973623"
+			tasks: [{
+				advancement: "minecraft:nether/root"
+				criterion: ""
+				id: "5E238EAB65949966"
+				type: "advancement"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			id: "756AAAAA85932510"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "412C3A11BC697A95"
+					table_id: 1203952687614121009L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "105433ACFD7F4B44"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51BE824B321C1021"
+					table_id: 5583988742291394154L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6956B9C19A036A33"
+					table_id: 7666579675015130012L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "276E3189198F418F"
+					table_id: 7370580252253006697L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			tasks: [{
+				advancement: "nova_structures:adventure/kill_all_minibosses"
+				criterion: ""
+				id: "6699F87DAEC0B0C1"
+				type: "advancement"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			id: "3609E2DD4BA8638E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "730067436E101BEB"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "dungeons_arise:find_infested_temple"
+				criterion: ""
+				id: "005E3F9F227728C6"
+				type: "advancement"
+			}]
+			x: 14.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3609E2DD4BA8638E"]
+			id: "0ABC0E1EB5521424"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4DE427FACE727093"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4212C5B9D21938F1"
+				item: { components: { "minecraft:custom_model_data": 2341668, "minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Ключ от заражённого храма\"}" }, count: 1, id: "minecraft:trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0ABC0E1EB5521424"]
+			id: "4D24D47AAF4E9DD6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "360686C7B2C61800"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "46636F68D8135478"
+				item: { components: { "minecraft:custom_model_data": 2341670, "minecraft:custom_name": "{\"color\":\"light_purple\",\"italic\":false,\"text\":\"Зловещий ключ от зараженного храма\"}", "minecraft:lore": ["{\"italic\":true,\"text\":\"Этот ключ, вызывающий тревогу и невесомость, сам по себе побуждает вас двигаться вперед.\"}"] }, count: 1, id: "minecraft:ominous_trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["04017102625DB0AC"]
+			id: "7B18CC88FF4FF631"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12DD475384F933AD"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "63B726EB70DF5E34"
+				item: { components: { "minecraft:custom_model_data": 2341672, "minecraft:custom_name": "{\"color\":\"light_purple\",\"italic\":false,\"text\":\"Зловещий ключ святилища Кисеги\"}", "minecraft:lore": ["{\"italic\":true,\"text\":\"Этот ключ, покрытый шелком, словно резонирует с голосами тысячи пауков.\"}"] }, count: 1, id: "minecraft:ominous_trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7E381F2F0364A25A"]
+			id: "04017102625DB0AC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A34990F3D35F237"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				id: "67178A1478BA5791"
+				item: { components: { "minecraft:custom_model_data": 2341671, "minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"Ключ святилища Кисеги\"}" }, count: 1, id: "minecraft:trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			id: "7E381F2F0364A25A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F27F70453420A74"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "dungeons_arise:find_kisegi_sanctuary"
+				criterion: ""
+				id: "564AFE76D0BE36CA"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3B24835C6BA257AD"]
+			id: "02333101329FBBAC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "75C81346461A637D"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "1E617A15043DA66C"
+				item: { components: { "minecraft:custom_name": "{\"bold\":true,\"color\":\"aqua\",\"italic\":false,\"text\":\"Зловещий ключ испытаний Незера\"}", "minecraft:fire_resistant": { } }, count: 1, id: "minecraft:ominous_trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["73B801AFF62426B4"]
+			id: "3B24835C6BA257AD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "52D18952A9770877"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			tasks: [{
+				id: "24B13FD2C7E8C723"
+				item: { components: { "minecraft:custom_name": "{\"bold\":true,\"color\":\"red\",\"italic\":false,\"text\":\"Ключ испытаний Незера\"}", "minecraft:fire_resistant": { } }, count: 1, id: "minecraft:trial_key" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			id: "73B801AFF62426B4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "44FD60B11411F46F"
+				table_id: 1203952687614121009L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				icon: {
+					id: "minecraft:nether_bricks"
+				}
+				id: "2038545C1213C42A"
+				structure: "hellish_trials:nether_trial"
+				type: "structure"
+			}]
+			x: 7.0d
+			y: -5.0d
+		}
+	]
+}

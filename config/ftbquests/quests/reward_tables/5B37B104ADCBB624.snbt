@@ -1,0 +1,431 @@
+{
+	id: "5B37B104ADCBB624"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{
+			id: "5564BA58AB5D17BC"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_simple": "irons_jewelry:iron"
+						}
+						pattern: "irons_jewelry:simple_band"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.simple_band.item\",\"with\":[{\"translate\":\"material.irons_jewelry.iron\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 100.0f
+		}
+		{
+			id: "05B7D6415FB72E24"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:chain_simple": "irons_jewelry:copper"
+						}
+						pattern: "irons_jewelry:simple_chain"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.simple_chain.item\",\"with\":[{\"translate\":\"material.irons_jewelry.copper\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:necklace"
+			}
+			weight: 95.0f
+		}
+		{
+			id: "615C22CD8CEC0DE8"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:chain_simple_amulet": "irons_jewelry:gold"
+							"irons_jewelry:gem_simple_amulet": "irons_jewelry:peridot"
+						}
+						pattern: "irons_jewelry:simple_amulet"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.simple_amulet.item\",\"with\":[{\"translate\":\"material.irons_jewelry.peridot\"},{\"translate\":\"material.irons_jewelry.gold\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:necklace"
+			}
+			weight: 90.0f
+		}
+		{
+			id: "463086C1F04F2A92"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_gem": "irons_jewelry:silver"
+							"irons_jewelry:gem_round": "irons_jewelry:moonstone"
+						}
+						pattern: "irons_jewelry:gemset_ring"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.gemset_ring.item\",\"with\":[{\"translate\":\"material.irons_jewelry.moonstone\"},{\"translate\":\"material.irons_jewelry.silver\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 85.0f
+		}
+		{
+			id: "1F4783711D5B6DFC"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_gem_superior": "irons_spellbooks:pyrium"
+							"irons_jewelry:gem_pointy": "irons_spellbooks:divine_pearl"
+							"irons_jewelry:gems_side": "irons_jewelry:peridot"
+						}
+						pattern: "irons_jewelry:superior_gemset_ring"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.superior_gemset_ring.item\",\"with\":[{\"translate\":\"material.irons_spellbooks.divine_pearl\"},{\"translate\":\"material.irons_jewelry.peridot\"},{\"translate\":\"material.irons_spellbooks.pyrium\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 80.0f
+		}
+		{
+			id: "00756C8B0DAA268D"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_gem": "irons_spellbooks:arcane"
+							"irons_jewelry:haggler_stone": "irons_jewelry:emerald"
+						}
+						pattern: "irons_jewelry:haggler_ring"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.haggler_ring.item\",\"with\":[{\"translate\":\"material.irons_jewelry.emerald\"},{\"translate\":\"material.irons_spellbooks.arcane\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 75.0f
+		}
+		{
+			id: "5FF5BCA049AAD0AF"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_tearstone": "irons_spellbooks:mithril"
+							"irons_jewelry:gem_tearstone": "irons_jewelry:onyx"
+						}
+						pattern: "irons_jewelry:tearstone_ring"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.tearstone_ring.item\",\"with\":[{\"translate\":\"material.irons_jewelry.onyx\"},{\"translate\":\"material.irons_spellbooks.mithril\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 70.0f
+		}
+		{
+			id: "50ECFBAB4EF1374F"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_gem_thin": "irons_jewelry:brass"
+							"irons_jewelry:gem_pointy": "irons_jewelry:ruby"
+						}
+						pattern: "irons_jewelry:sharpshooter_loop"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.sharpshooter_loop.item\",\"with\":[{\"translate\":\"material.irons_jewelry.ruby\"},{\"translate\":\"material.irons_jewelry.brass\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 65.0f
+		}
+		{
+			id: "495FD50BD7229672"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_gem": "irons_jewelry:gold"
+							"irons_jewelry:gem_pointy": "irons_jewelry:topaz"
+						}
+						pattern: "irons_jewelry:improved_gemset_ring"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.improved_gemset_ring.item\",\"with\":[{\"translate\":\"material.irons_jewelry.topaz\"},{\"translate\":\"material.irons_jewelry.gold\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 60.0f
+		}
+		{
+			id: "32189CD3E389278B"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_bane_ring": "irons_jewelry:gold"
+							"irons_jewelry:skull_bane_ring": "irons_jewelry:emerald"
+						}
+						pattern: "irons_jewelry:bane_ring"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.bane_ring.item\",\"with\":[{\"translate\":\"material.irons_jewelry.emerald\"},{\"translate\":\"material.irons_jewelry.gold\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 55.0f
+		}
+		{
+			id: "5980F8F2A5752814"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_spellbooks:band_rune_inscribed": "irons_jewelry:gold"
+							"irons_spellbooks:rune_inscription": "irons_spellbooks:rune_cooldown"
+						}
+						pattern: "irons_spellbooks:rune_inscribed_ring"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_spellbooks.rune_inscribed_ring.item\",\"with\":[{\"translate\":\"material.irons_spellbooks.rune_cooldown\"},{\"translate\":\"material.irons_jewelry.gold\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "336D748956C06675"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_gem": "irons_spellbooks:pyrium"
+							"irons_jewelry:piglin_signet": "irons_jewelry:gold"
+						}
+						pattern: "irons_jewelry:piglin_signet_ring"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.piglin_signet_ring.item\",\"with\":[{\"translate\":\"material.irons_jewelry.gold\"},{\"translate\":\"material.irons_spellbooks.pyrium\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 45.0f
+		}
+		{
+			id: "7D01984810AC0279"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:chain_amulet_of_protection": "irons_jewelry:netherite"
+							"irons_jewelry:gem_amulet_of_protection": "irons_jewelry:diamond"
+						}
+						pattern: "irons_jewelry:amulet_of_protection"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.amulet_of_protection.item\",\"with\":[{\"translate\":\"material.irons_jewelry.diamond\"},{\"translate\":\"material.irons_jewelry.netherite\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:necklace"
+			}
+			weight: 35.0f
+		}
+		{
+			id: "03C3FB7F0D4C9E00"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_gem_superior": "irons_jewelry:gold"
+							"irons_jewelry:gem_pointy": "irons_jewelry:garnet"
+							"irons_jewelry:gems_side": "irons_jewelry:amethyst"
+						}
+						pattern: "irons_jewelry:superior_gemset_ring"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.superior_gemset_ring.item\",\"with\":[{\"translate\":\"material.irons_jewelry.garnet\"},{\"translate\":\"material.irons_jewelry.amethyst\"},{\"translate\":\"material.irons_jewelry.gold\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 40.0f
+		}
+		{
+			id: "5250822CCEF4D3FF"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_stalwart": "irons_jewelry:netherite"
+						}
+						pattern: "irons_jewelry:stalwart_ring"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.stalwart_ring.item\",\"with\":[{\"translate\":\"material.irons_jewelry.netherite\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 30.0f
+		}
+		{
+			id: "2825BCDB3A70EB35"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_tearstone": "irons_jewelry:silver"
+							"irons_jewelry:gem_tearstone": "irons_jewelry:garnet"
+						}
+						pattern: "irons_jewelry:tearstone_ring"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.tearstone_ring.item\",\"with\":[{\"translate\":\"material.irons_jewelry.garnet\"},{\"translate\":\"material.irons_jewelry.silver\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 25.0f
+		}
+		{
+			id: "58C2406CEBE7F2CC"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:chain_amulet_of_protection": "irons_jewelry:copper"
+							"irons_jewelry:gem_amulet_of_protection": "irons_jewelry:garnet"
+						}
+						pattern: "irons_jewelry:amulet_of_protection"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.amulet_of_protection.item\",\"with\":[{\"translate\":\"material.irons_jewelry.garnet\"},{\"translate\":\"material.irons_jewelry.copper\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:necklace"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "40E9133A0863D387"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_barbed": "irons_jewelry:iron"
+							"irons_jewelry:gem_band_barbed": "irons_jewelry:diamond"
+						}
+						pattern: "irons_jewelry:barbed_band"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.barbed_band.item\",\"with\":[{\"translate\":\"material.irons_jewelry.diamond\"},{\"translate\":\"material.irons_jewelry.iron\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "6FD6254F8CD1D40D"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_bane_ring": "irons_spellbooks:mithril"
+							"irons_jewelry:skull_bane_ring": "irons_jewelry:moonstone"
+						}
+						pattern: "irons_jewelry:bane_ring"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.bane_ring.item\",\"with\":[{\"translate\":\"material.irons_jewelry.moonstone\"},{\"translate\":\"material.irons_spellbooks.mithril\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "361039EB077A50EC"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:chain_rhinestone": "irons_spellbooks:pyrium"
+							"irons_jewelry:gem_rhinestone_a": "irons_jewelry:diamond"
+							"irons_jewelry:gem_rhinestone_b": "irons_jewelry:ruby"
+							"irons_jewelry:gem_rhinestone_c": "irons_jewelry:emerald"
+						}
+						pattern: "irons_jewelry:rhinestone_amulet"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.rhinestone_amulet.item\",\"with\":[{\"translate\":\"material.irons_jewelry.emerald\"},{\"translate\":\"material.irons_jewelry.ruby\"},{\"translate\":\"material.irons_jewelry.diamond\"},{\"translate\":\"material.irons_spellbooks.pyrium\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:necklace"
+			}
+			weight: 5.0f
+		}
+		{
+			id: "597D5764BCE6AF15"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_gem_thin": "irons_spellbooks:pyrium"
+							"irons_jewelry:gem_pointy": "irons_jewelry:lapis"
+						}
+						pattern: "irons_jewelry:sharpshooter_loop"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.sharpshooter_loop.item\",\"with\":[{\"translate\":\"material.irons_jewelry.lapis\"},{\"translate\":\"material.irons_spellbooks.pyrium\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "0419530DF61D534D"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_gem": "irons_jewelry:netherite"
+							"irons_jewelry:gem_pointy": "irons_jewelry:garnet"
+						}
+						pattern: "irons_jewelry:improved_gemset_ring"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.improved_gemset_ring.item\",\"with\":[{\"translate\":\"material.irons_jewelry.garnet\"},{\"translate\":\"material.irons_jewelry.netherite\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "462A2F21A14F7284"
+			item: {
+				components: {
+					"irons_jewelry:jewelry_data": {
+						parts: {
+							"irons_jewelry:band_barbed": "irons_spellbooks:arcane"
+							"irons_jewelry:gem_band_barbed": "irons_jewelry:onyx"
+						}
+						pattern: "irons_jewelry:barbed_band"
+					}
+					"minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.barbed_band.item\",\"with\":[{\"translate\":\"material.irons_jewelry.onyx\"},{\"translate\":\"material.irons_spellbooks.arcane\"}]}"
+				}
+				count: 1
+				id: "irons_jewelry:ring"
+			}
+			weight: 2.0f
+		}
+		{ id: "27C63BE52EDD3E23", item: { components: { "irons_jewelry:jewelry_data": { parts: { "irons_jewelry:band_gem_superior": "irons_spellbooks:pyrium", "irons_jewelry:gem_pointy": "irons_jewelry:sapphire", "irons_jewelry:gems_side": "irons_jewelry:sapphire" }, pattern: "irons_jewelry:superior_gemset_ring" }, "minecraft:item_name": "{\"translate\":\"pattern.irons_jewelry.superior_gemset_ring.item\",\"with\":[{\"translate\":\"material.irons_jewelry.sapphire\"},{\"translate\":\"material.irons_jewelry.sapphire\"},{\"translate\":\"material.irons_spellbooks.pyrium\"}]}" }, count: 1, id: "irons_jewelry:ring" } }
+		{
+			id: "3B7AC4EB639E8493"
+			item: {
+				count: 1
+				id: "minecraft:villager_spawn_egg"
+			}
+			weight: 12.0f
+		}
+	]
+}

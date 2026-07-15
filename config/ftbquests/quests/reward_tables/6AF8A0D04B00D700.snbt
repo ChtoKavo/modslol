@@ -1,0 +1,32 @@
+{
+	hide_tooltip: true
+	id: "6AF8A0D04B00D700"
+	loot_size: 1
+	order_index: 27
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "608E3FB814661735"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "27C91D91769EACDE"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:elixir_of_vampirism"
+			}
+			weight: 25.0f
+		}
+		{
+			command: "/summon cataclysm:cindaria"
+			id: "7524C74B82CFB9B8"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

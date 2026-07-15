@@ -1,0 +1,112 @@
+{
+	id: "7FFCCA7CFED13BEE"
+	loot_size: 1
+	order_index: 42
+	rewards: [
+		{
+			command: "/playsound symrak:death1 voice @s"
+			id: "43EE0AF5B142DF1E"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:death2 voice @s"
+			id: "4389738ACFF62D85"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:death3 voice @s"
+			id: "746CFB6900F6BA3E"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:death4 voice @s"
+			id: "2DAE01DA4424DE0C"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:death5 voice @s"
+			id: "0AC25FE57B1DD35B"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:death6 voice @s"
+			id: "39459201EEC017D4"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:death7 voice @s"
+			id: "0F0079E1BFA154ED"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:death8 voice @s"
+			id: "100572E1D05E4B01"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:death9 voice @s"
+			id: "218BB5344BEAF59F"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:death10 voice @s"
+			id: "1E360A25DA2F1E53"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:death11 voice @s"
+			id: "3D39A5F0DF437F74"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:death12 voice @s"
+			id: "6D982727E59A064A"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:death13 voice @s"
+			id: "669C470213250A5B"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:death14 voice @s"
+			id: "7C229D18D79AF1E1"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/playsound symrak:death15 voice @s"
+			id: "4D1F7876E4D563E6"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

@@ -1,0 +1,28 @@
+{
+	id: "676DE7A64E5101F1"
+	loot_size: 1
+	order_index: 75
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "3D2DE51996F63137"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/curios add ring @s 1"
+			id: "50E40335141A9687"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/kill @e[type=!player]"
+			id: "1FC565E32D8E0A20"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

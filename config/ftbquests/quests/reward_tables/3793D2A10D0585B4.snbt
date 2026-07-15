@@ -1,0 +1,32 @@
+{
+	hide_tooltip: true
+	id: "3793D2A10D0585B4"
+	loot_size: 1
+	order_index: 33
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "535DDAB717467244"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "105995B4CA90C541"
+			item: {
+				count: 1
+				id: "tiered:toolsmiths_hammer"
+			}
+			weight: 25.0f
+		}
+		{
+			command: "/effect give @s minecraft:darkness 600"
+			id: "4C5A0C80517EE1C8"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

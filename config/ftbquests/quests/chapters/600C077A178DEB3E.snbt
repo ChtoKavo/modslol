@@ -1,0 +1,3976 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "600C077A178DEB3E"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/electrocute.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "600C077A178DEB3E"
+	images: [{
+		height: 0.0d
+		image: "symrak:textures/quests/bosses.png"
+		order: -1
+		rotation: 0.0d
+		width: 160.0d
+		x: 13.5d
+		y: 14.5d
+	}]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2EED0C3BFDDC00CC"]
+			icon: {
+				id: "minecraft:rotten_flesh"
+			}
+			id: "45C5B6C03ACFD271"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "58191037228C2C19"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "mutantmonsters:mutant_zombie"
+				id: "1034E8217D0B873E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: -19.5d
+		}
+		{
+			dependencies: ["2EED0C3BFDDC00CC"]
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "64E7AEED2FFEB365"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0E2AF3CE6EB4F072"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "mutantmonsters:mutant_skeleton"
+				id: "68382D0E974DA3D1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: -17.5d
+		}
+		{
+			dependencies: ["2EED0C3BFDDC00CC"]
+			icon: {
+				id: "minecraft:gunpowder"
+			}
+			id: "219E6B3E36D845B4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "506D7739A3E363C4"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "mutantmonsters:mutant_creeper"
+				id: "206BFEB8D4C1BF05"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: -16.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2EED0C3BFDDC00CC"]
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:item/ender_pearl"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3F5C9680DFA177F6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "65141B599F56C903"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "mutantmonsters:mutant_enderman"
+				id: "0CE731D16FB601DA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: -18.5d
+		}
+		{
+			dependencies: ["62AA75BBAE69681F"]
+			id: "56048AA9BF9690BB"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				id: "04101DCC1488E87A"
+				item: { count: 1, id: "bosses_of_mass_destruction:void_lily" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["3265FED2A0DB4E62"]
+			id: "7A528BA607487651"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				count: 4L
+				id: "48EC25A5707A9148"
+				item: { count: 1, id: "bosses_of_mass_destruction:soul_star" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["7569F9F7F1B70097"]
+			id: "4CA7E6EFE3A98674"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				icon: {
+					id: "minecraft:gilded_blackstone"
+				}
+				id: "2DD7D589A4E17328"
+				structure: "bosses_of_mass_destruction:gauntlet_arena"
+				type: "structure"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0DD812CAEC00EBA8"]
+			id: "253EEBFC71E0DB4A"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				icon: {
+					id: "minecraft:crying_obsidian"
+				}
+				id: "7079B8043076672A"
+				structure: "bosses_of_mass_destruction:obsidilith_arena"
+				type: "structure"
+			}]
+			x: 15.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["7A528BA607487651"]
+			id: "6D2D7FA77E8D16B3"
+			tasks: [{
+				icon: {
+					id: "minecraft:stone_bricks"
+				}
+				id: "6B7D0FCE8BFDADC3"
+				structure: "bosses_of_mass_destruction:lich_tower"
+				type: "structure"
+			}]
+			x: 17.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["56048AA9BF9690BB"]
+			id: "59E1A398A6A22407"
+			tasks: [{
+				icon: {
+					id: "minecraft:flowering_azalea_leaves"
+				}
+				id: "63ECAB57A5ED76A8"
+				structure: "bosses_of_mass_destruction:void_blossom"
+				type: "structure"
+			}]
+			x: 9.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["4CA7E6EFE3A98674"]
+			icon_scale: 1.42d
+			id: "55F226D1EF9BE8EC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E1E01924130A767"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:gauntlet"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/scorch.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "4CAF7E47A5B46FC6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D2D7FA77E8D16B3"]
+			icon_scale: 1.42d
+			id: "6BB8C6883D488472"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6FFE0C314C81F2BC"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				entity: "bosses_of_mass_destruction:lich"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/evasion.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "25841EE49E787CE2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 19.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["59E1A398A6A22407"]
+			icon_scale: 1.42d
+			id: "347A1BEBE7FDC027"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5CDCF4C9A09E1E3C"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:void_blossom"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/firefly_swarm.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "1C43E4492FAC5872"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["253EEBFC71E0DB4A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/black_hole.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "66069D79E6A326A1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "25E5D66E8F4B333E"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:obsidilith"
+				icon: {
+					id: "bosses_of_mass_destruction:obsidian_heart"
+				}
+				id: "79AC9CD76C3C569E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 13.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["65DDB5F3AA28CC82"]
+			id: "35DBDAECF2234D19"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				id: "2C8F1FF05799B94F"
+				item: { count: 1, id: "cataclysm:flame_eye" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["3FD29B799B3C48A2"]
+			id: "28A9C8D8D7132220"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				id: "22426CB15DA13FFE"
+				item: { count: 1, id: "cataclysm:monstrous_eye" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6A3055ECC11C618F"]
+			id: "6C17AFC2DCA12205"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				id: "6C4CC24B441C07E2"
+				item: { count: 1, id: "cataclysm:abyss_eye" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6BB8C6883D488472"]
+			id: "702F3E0AC16C3D20"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				id: "0CE529CC4C0364AC"
+				item: { count: 1, id: "cataclysm:desert_eye" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["22F7C09552E98C1B"]
+			id: "34157E1B1914037C"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				id: "6EDAE9DA6D5762F1"
+				item: { count: 1, id: "cataclysm:cursed_eye" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["702F3E0AC16C3D20"]
+			id: "613770492F0C4893"
+			tasks: [{
+				icon: {
+					id: "cataclysm:polished_sandstone"
+				}
+				id: "59CCF476F7BA6F8F"
+				structure: "cataclysm:cursed_pyramid"
+				type: "structure"
+			}]
+			x: 17.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["62BD7DC3810A6E07"]
+			id: "0548F40E1FE14E14"
+			tasks: [{
+				icon: {
+					id: "cataclysm:altar_of_fire"
+				}
+				id: "5588F85B44C0E705"
+				structure: "cataclysm:burning_arena"
+				type: "structure"
+			}]
+			x: 11.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7B107123F35D7B07"]
+			id: "5EFBD0DBF629BD8B"
+			tasks: [{
+				icon: {
+					id: "cataclysm:dungeon_block"
+				}
+				id: "3D5C29C6D0628A6B"
+				structure: "cataclysm:ancient_factory"
+				type: "structure"
+			}]
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D99814F3CF2D212"]
+			id: "634818DE2B4DA0DE"
+			tasks: [{
+				icon: {
+					id: "cataclysm:frosted_stone_bricks"
+				}
+				id: "12F3C49D7A2FCAC7"
+				structure: "cataclysm:frosted_prison"
+				type: "structure"
+			}]
+			x: 7.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["28A9C8D8D7132220"]
+			id: "6598364A1F3D98C5"
+			tasks: [{
+				icon: {
+					id: "minecraft:polished_blackstone_bricks"
+				}
+				id: "0031A189BE914BC6"
+				structure: "cataclysm:soul_black_smith"
+				type: "structure"
+			}]
+			x: 9.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6C17AFC2DCA12205"]
+			id: "5BC7963B582B773B"
+			tasks: [{
+				icon: {
+					id: "minecraft:stone_bricks"
+				}
+				id: "6AA40BE28D28A97C"
+				structure: "cataclysm:sunken_city"
+				type: "structure"
+			}]
+			x: 15.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0548F40E1FE14E14"]
+			icon_scale: 1.42d
+			id: "22F7C09552E98C1B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "061E452BA19C977F"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "cataclysm:ignis"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/burning_dash.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "03DF24DD35D93825"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["35DBDAECF2234D19"]
+			id: "62BD7DC3810A6E07"
+			tasks: [{
+				id: "0019A455588EFD72"
+				item: { count: 1, id: "cataclysm:burning_ashes" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5BC7963B582B773B"]
+			id: "40B5D33455F0845A"
+			tasks: [{
+				id: "7D650073F5188AC9"
+				item: { count: 1, id: "cataclysm:abyssal_sacrifice" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["40B5D33455F0845A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wololo.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "774C21E276AD6C80"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3E9F5B6E40B7663E"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				id: "5E7219B529471ACF"
+				type: "kill"
+				value: 1L
+			}]
+			x: 19.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5EFBD0DBF629BD8B"]
+			icon_scale: 1.42d
+			id: "7569F9F7F1B70097"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5B8FF66C659B6E43"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/charge.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "200B8D41F1A57673"
+				type: "kill"
+				value: 1L
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12262047812ECE15"]
+			icon_scale: 1.42d
+			id: "62AA75BBAE69681F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "62E99007463A0E26"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/blessing_of_life.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "62A3BA235D7933B9"
+				type: "kill"
+				value: 1L
+			}]
+			x: 13.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["613770492F0C4893"]
+			id: "12262047812ECE15"
+			tasks: [{
+				id: "57AE48F0B2CE2D15"
+				item: { count: 1, id: "cataclysm:necklace_of_the_desert" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["634818DE2B4DA0DE"]
+			icon: {
+				id: "cataclysm:aptrgangr_head"
+			}
+			id: "3F0181C1982B8558"
+			tasks: [{
+				entity: "cataclysm:aptrgangr"
+				id: "3CDD25E51E2C8189"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["3F0181C1982B8558"]
+			icon_scale: 1.42d
+			id: "4FECF68073AB87B3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6389D2A83CE150AF"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/cone_of_cold.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "0AF9B99AF1DF3395"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["6598364A1F3D98C5"]
+			icon_scale: 1.42d
+			id: "34F395C49DBFD2F1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4CE9781E13248838"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/fire_breath.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "26BDE102E113E590"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["774C21E276AD6C80"]
+			id: "5F0677DD910E0D1A"
+			tasks: [{
+				id: "446672AB515B9A18"
+				item: { count: 1, id: "cataclysm:tidal_claws" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["774C21E276AD6C80"]
+			id: "3DDCF147C9EC7091"
+			tasks: [{
+				id: "030998F7E1EC5F58"
+				item: { count: 1, id: "cataclysm:abyssal_egg" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["34F395C49DBFD2F1"]
+			id: "12E7136F7C4AEADC"
+			tasks: [{
+				id: "29B0DDD45F61ECF9"
+				item: { count: 1, id: "cataclysm:monstrous_horn" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["34F395C49DBFD2F1"]
+			id: "2DD8E5E16D66ADCE"
+			tasks: [{
+				id: "5BEB66E20748EADB"
+				item: { count: 1, id: "cataclysm:infernal_forge" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["49B9D2F46ED9EFD3"]
+			icon_scale: 1.42d
+			id: "6A3055ECC11C618F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7146410B4817498B"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "irons_spellbooks:fire_boss"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "67E547795D503439"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2EED0C3BFDDC00CC"]
+			icon_scale: 1.42d
+			id: "40242243024238FE"
+			min_width: 350
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "65F991B8A6263369"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "mowziesmobs:frostmaw"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/ice_block.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "7840A3416ADC6611"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.5d
+			y: -17.0d
+		}
+		{
+			dependencies: ["72F57183EF5CB448"]
+			icon_scale: 1.42d
+			id: "04F8E3339F914DBB"
+			min_width: 350
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "18D749134B6C57C7"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "mowziesmobs:umvuthi"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/sunbeam.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "6DDA04DF0453BF1E"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["287AAFD13854228D"]
+			icon_scale: 1.42d
+			id: "1E2D487B8C12AD16"
+			min_width: 350
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "348E042B1897BF46"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "mowziesmobs:ferrous_wroughtnaut"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/spectral_hammer.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "4CCE3D62179F78BD"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.5d
+			y: -16.0d
+		}
+		{
+			dependencies: ["323F708739BD0F8C"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/earthquake.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "3CC3A15206362A0A"
+			min_width: 350
+			shape: "square"
+			tasks: [{
+				id: "18448C8EB68D7EF2"
+				item: { count: 1, id: "mowziesmobs:earthrend_gauntlet" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -19.0d
+		}
+		{
+			dependencies: ["6A3055ECC11C618F"]
+			id: "14A416B2477FCB8E"
+			tasks: [{
+				id: "199B95F627614C21"
+				item: { count: 1, id: "endrem:lost_eye" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["55F226D1EF9BE8EC"]
+			id: "012DCB475C76CFB3"
+			tasks: [{
+				id: "2832CEE61E4B3547"
+				item: { count: 1, id: "endrem:cursed_eye" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["347A1BEBE7FDC027"]
+			id: "5126307EA73506FD"
+			tasks: [{
+				id: "1424199EF8CBB57F"
+				item: { count: 1, id: "endrem:rogue_eye" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["6BB8C6883D488472"]
+			id: "6AD32C256F406B98"
+			tasks: [{
+				id: "6B18634ABE44A75B"
+				item: { count: 1, id: "endrem:undead_eye" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: -20.5d
+		}
+		{
+			dependencies: ["34F395C49DBFD2F1"]
+			id: "24686CD4DDBD98BB"
+			tasks: [{
+				id: "178421AECDEBB935"
+				item: { count: 1, id: "endrem:guardian_eye" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["62AA75BBAE69681F"]
+			id: "7586835F3189DE96"
+			tasks: [{
+				id: "27B99AF1AB329F5E"
+				item: { count: 1, id: "endrem:old_eye" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["774C21E276AD6C80"]
+			id: "63B466A9C3953C16"
+			tasks: [{
+				id: "4F7B33AD5DA23FF8"
+				item: { count: 1, id: "endrem:black_eye" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7569F9F7F1B70097"]
+			id: "3B3D84581F1E8565"
+			tasks: [{
+				id: "1A239712030B17E8"
+				item: { count: 1, id: "endrem:corrupted_eye" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4FECF68073AB87B3"]
+			id: "27F1BDE472785142"
+			tasks: [{
+				id: "5B3E45CB3F22E80E"
+				item: { count: 1, id: "endrem:cold_eye" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["22F7C09552E98C1B"]
+			id: "16C0A93CD833A995"
+			tasks: [{
+				id: "05CC244B4413533F"
+				item: { count: 1, id: "endrem:nether_eye" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "simplyswords:iron_greataxe"
+			}
+			id: "2EED0C3BFDDC00CC"
+			min_width: 300
+			shape: "gear"
+			size: 3.0d
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "26B72E5C49DCD82D"
+				type: "kill"
+				value: 3L
+			}]
+			x: 0.0d
+			y: -18.0d
+		}
+		{
+			dependencies: [
+				"45C5B6C03ACFD271"
+				"219E6B3E36D845B4"
+				"64E7AEED2FFEB365"
+				"3F5C9680DFA177F6"
+			]
+			dependency_requirement: "one_completed"
+			id: "268FE7C50C4AA5AF"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				id: "5D965919A947D682"
+				item: { count: 1, id: "irons_spellbooks:wayward_compass" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["268FE7C50C4AA5AF"]
+			id: "1F6EEC06C9BDE6BB"
+			tasks: [{
+				icon: {
+					id: "minecraft:skeleton_skull"
+				}
+				id: "01FAF3BAA429DB39"
+				structure: "irons_spellbooks:catacombs"
+				type: "structure"
+			}]
+			x: 11.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["1F6EEC06C9BDE6BB"]
+			icon_scale: 1.42d
+			id: "3265FED2A0DB4E62"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A1FED672C3AC594"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "irons_spellbooks:dead_king"
+				icon: {
+					components: {
+						"ftbquests:icon": "gametechbcs_spellbooks:textures/gui/spell_icons/call_forth_the_dead_king.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "0167D6E4BEF311C1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 13.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3265FED2A0DB4E62"]
+			id: "6D4D260DCD97126B"
+			tasks: [{
+				id: "45E71CD42B0D805D"
+				item: { count: 1, id: "endrem:evil_eye" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -22.0d
+		}
+		{
+			dependencies: ["3265FED2A0DB4E62"]
+			id: "774CFCF39F7CB232"
+			tasks: [{
+				id: "3262449B63D925ED"
+				item: { count: 1, id: "irons_spellbooks:blood_staff" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -21.5d
+		}
+		{
+			dependencies: ["3265FED2A0DB4E62"]
+			id: "389B6C54D44F158A"
+			tasks: [{
+				id: "29F0CD35284FEA11"
+				item: { components: { "irons_spellbooks:affinity_data": { bonuses: { "irons_spellbooks:raise_dead": 2 } }, "irons_spellbooks:spell_container": { data: [ { id: "irons_spellbooks:blood_slash", index: 0, level: 5, locked: 1b }, { id: "irons_spellbooks:blood_step", index: 1, level: 5, locked: 1b }, { id: "irons_spellbooks:ray_of_siphoning", index: 2, level: 5, locked: 1b }, { id: "irons_spellbooks:blaze_storm", index: 3, level: 5, locked: 1b } ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:necronomicon_spell_book" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -21.0d
+		}
+		{
+			dependencies: ["6BB8C6883D488472"]
+			id: "642E1A54C15B20A1"
+			tasks: [{
+				id: "6B376218F10BC711"
+				item: { count: 1, id: "launchers_and_arrows:long_bow" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["6BB8C6883D488472"]
+			id: "3419AA862D497418"
+			tasks: [{
+				id: "116A63A02F8E30EF"
+				item: { count: 1, id: "simplyswords:slumbering_lichblade" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: -21.0d
+		}
+		{
+			dependencies: ["6BB8C6883D488472"]
+			id: "26F9309F674EECBF"
+			tasks: [{
+				id: "39CEA4EF45BFFF3E"
+				item: { count: 1, id: "bosses_of_mass_destruction:ancient_anima" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: -19.5d
+		}
+		{
+			dependencies: ["4FECF68073AB87B3"]
+			id: "209B9FFDB94A5512"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				id: "617C6A663304A666"
+				item: { count: 1, id: "cataclysm:storm_eye" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["209B9FFDB94A5512"]
+			id: "642E553479DDC5FB"
+			tasks: [{
+				icon: {
+					id: "cataclysm:polished_azure_seastone"
+				}
+				id: "6E4B78A654BFE64C"
+				structure: "cataclysm:acropolis"
+				type: "structure"
+			}]
+			x: 15.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["642E553479DDC5FB"]
+			icon_scale: 1.42d
+			id: "624CF9052B277ED0"
+			shape: "square"
+			tasks: [{
+				entity: "cataclysm:clawdian"
+				icon: {
+					id: "cataclysm:azure_seastone_mural_clawdian"
+				}
+				id: "6A407EB8E3D5FBC6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 17.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["624CF9052B277ED0"]
+			icon_scale: 1.42d
+			id: "3C130563BA36E369"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "033EAECF9EAAF8AB"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "cataclysm:scylla"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/sonic_boom.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "73AC4A2426EAF791"
+				type: "kill"
+				value: 1L
+			}]
+			x: 19.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["347A1BEBE7FDC027"]
+			id: "57D696852D08FC17"
+			tasks: [{
+				id: "3F155AE2532DA6ED"
+				item: { count: 1, id: "bosses_of_mass_destruction:crystal_fruit" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["347A1BEBE7FDC027"]
+			id: "2571E788F0D34E8F"
+			tasks: [{
+				id: "44C3B6F81C41569C"
+				item: { count: 1, id: "bosses_of_mass_destruction:void_thorn" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["347A1BEBE7FDC027"]
+			id: "76EEC627E34B21B0"
+			tasks: [{
+				id: "1F91CC7F378667C3"
+				item: { count: 1, id: "simplyswords:bramblethorn" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["347A1BEBE7FDC027"]
+			icon_scale: 1.42d
+			id: "3FD29B799B3C48A2"
+			shape: "square"
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "43784FB2B344A95E"
+				type: "dimension"
+			}]
+			x: 7.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["34F395C49DBFD2F1"]
+			id: "2740D3EDC47B0A89"
+			tasks: [{
+				id: "3C551DD2595CEB26"
+				item: { count: 1, id: "cataclysm:lava_power_cell" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["34F395C49DBFD2F1"]
+			id: "5AE4A12107C843D4"
+			tasks: [{
+				id: "4C60D6D081B4A4C5"
+				item: { count: 1, id: "simplyswords:brimstone_claymore" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["62AA75BBAE69681F"]
+			id: "6E102858CF5FDE4B"
+			tasks: [{
+				id: "6DE47124A53E5E06"
+				item: { count: 1, id: "cataclysm:ancient_metal_block" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["62AA75BBAE69681F"]
+			id: "69B795ED82751EE8"
+			tasks: [{
+				id: "4E5BFF2BC5852A1B"
+				item: { count: 1, id: "cataclysm:remnant_skull" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["22F7C09552E98C1B"]
+			id: "55FB9AC0810F6D3F"
+			tasks: [{
+				id: "0E0CC2DAB7642FF5"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:blaze_spell_book" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["347A1BEBE7FDC027"]
+			id: "01A39E34E0B384D4"
+			tasks: [{
+				id: "63142B60663FD8C3"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:druidic_spell_book" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["6BB8C6883D488472"]
+			id: "2DF579CD796BC799"
+			tasks: [{
+				id: "6C759D622DCC96F0"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ { id: "irons_spellbooks:fang_strike", index: 0, level: 6, locked: 1b }, { id: "irons_spellbooks:fang_ward", index: 1, level: 4, locked: 1b }, { id: "irons_spellbooks:summon_vex", index: 2, level: 4, locked: 1b } ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:evoker_spell_book" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: -18.5d
+		}
+		{
+			dependencies: ["3265FED2A0DB4E62"]
+			id: "34549074091C3771"
+			tasks: [{
+				id: "257B0F90B90F51F1"
+				item: { count: 1, id: "simplyswords:soulstealer" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: -21.0d
+		}
+		{
+			dependencies: ["6C35984911358FB3"]
+			id: "7C4DF11F8EBC013A"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 3L
+					id: "03C9BF528DF4DD8A"
+					item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2D5E7B6C30FC87CD"
+					item: { count: 1, id: "minecraft:soul_sand" }
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3E8663DDA7EC418B"]
+			id: "2954BFE1EF3149F5"
+			tasks: [{
+				id: "6C9F76FD5DEF4D7C"
+				item: { count: 1, id: "minecraft:nether_star" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7C4DF11F8EBC013A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wither_skull.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "3E8663DDA7EC418B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5E6C554E0847ECFB"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "20F1830046A6B74C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 19.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3E8663DDA7EC418B"]
+			id: "37B8CCE882A91620"
+			tasks: [{
+				id: "2B4E9FF848CAE6CC"
+				item: { count: 1, id: "endrem:wither_eye" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["34F395C49DBFD2F1"]
+			id: "4EBDAE4C5544C01D"
+			tasks: [{
+				advancement: "minecraft:nether/find_fortress"
+				criterion: ""
+				id: "37DB09824F5FBAC9"
+				type: "advancement"
+			}]
+			x: 13.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4EBDAE4C5544C01D"]
+			id: "6C35984911358FB3"
+			tasks: [{
+				advancement: "minecraft:nether/get_wither_skull"
+				criterion: ""
+				icon: {
+					components: {
+						"ftbquests:icon": "realmrpg_skeletons:block/wither_skeleton_base"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "4F1FCDD82AFD6051"
+				type: "advancement"
+			}]
+			x: 15.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2954BFE1EF3149F5"]
+			id: "7B107123F35D7B07"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				id: "309FC02D2A616258"
+				item: { count: 1, id: "cataclysm:mech_eye" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7569F9F7F1B70097"]
+			id: "62DF57E7D40590D0"
+			tasks: [{
+				id: "7406A6EAC9934256"
+				item: { count: 1, id: "cataclysm:witherite_ingot" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7569F9F7F1B70097"]
+			id: "56377AC1087CCB0A"
+			tasks: [{
+				id: "551322F427139E92"
+				item: { count: 1, id: "create_sa:heat_engine" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7569F9F7F1B70097"]
+			id: "56770C28FEF02C81"
+			tasks: [{
+				id: "17F53961472FA78D"
+				item: { count: 1, id: "create_sa:steam_engine" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7569F9F7F1B70097"]
+			id: "38A6E7B7063DF824"
+			tasks: [{
+				id: "62E69BB896BB4C4F"
+				item: { count: 1, id: "create_sa:hydraulic_engine" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7569F9F7F1B70097"]
+			id: "63826194514FFBF5"
+			tasks: [{
+				id: "24332FCF70C84D3A"
+				item: { count: 1, id: "simplyswords:harbinger" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["55F226D1EF9BE8EC"]
+			id: "76EA54B5B005B870"
+			tasks: [{
+				id: "6613A0149F84B053"
+				item: { count: 1, id: "bosses_of_mass_destruction:blazing_eye" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55F226D1EF9BE8EC"]
+			id: "682BA55718CDDB3E"
+			tasks: [{
+				id: "5E46E91EA170FA17"
+				item: { count: 1, id: "simplyswords:hearthflame" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["55F226D1EF9BE8EC"]
+			id: "71CF73E12B9C2988"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				id: "02A8231A140CBA7C"
+				item: { count: 1, id: "irons_spellbooks:furled_map_citadel" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3F7ADA6998EA20BB"]
+			id: "49B9D2F46ED9EFD3"
+			tasks: [{
+				icon: {
+					id: "irons_spellbooks:chained_book"
+				}
+				id: "3EE9E32C6D821C1C"
+				structure: "irons_spellbooks:citadel"
+				type: "structure"
+			}]
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["71CF73E12B9C2988"]
+			id: "3F7ADA6998EA20BB"
+			tasks: [{
+				id: "48E75C95495CB69F"
+				item: { count: 1, id: "irons_spellbooks:cinderous_soulcaller" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6A3055ECC11C618F"]
+			id: "7D72CC6F6BA10BE6"
+			tasks: [{
+				id: "5AAC02BB178064D4"
+				item: { count: 1, id: "irons_spellbooks:betrayer_signet" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6A3055ECC11C618F"]
+			id: "5CFA208FF24C7792"
+			tasks: [{
+				id: "44B0E7E6E207C882"
+				item: { count: 1, id: "irons_spellbooks:decrepit_scythe" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6A3055ECC11C618F"]
+			id: "44C96B6D837CD365"
+			tasks: [{
+				id: "51722DCC02454CCD"
+				item: { count: 1, id: "irons_spellbooks:divine_soulshard" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6A3055ECC11C618F"]
+			id: "22DEEF2D85065A30"
+			tasks: [{
+				id: "72EFFE62AA650FE9"
+				item: { count: 1, id: "irons_spellbooks:decrepit_key" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["774C21E276AD6C80"]
+			id: "4140139C2E874B8B"
+			tasks: [{
+				id: "48B347C0AC6F7F39"
+				item: { count: 1, id: "simplyswords:livyatan" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["22F7C09552E98C1B"]
+			id: "7A8DA6B4909A08F7"
+			tasks: [{
+				id: "54F5981FBAD1913B"
+				item: { count: 1, id: "cataclysm:ignitium_ingot" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["22F7C09552E98C1B"]
+			id: "411C831691AEC385"
+			tasks: [{
+				id: "46B3CB400DDD8003"
+				item: { count: 1, id: "simplyswords:emberblade" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["34157E1B1914037C"]
+			id: "1D99814F3CF2D212"
+			tasks: [{
+				id: "3AE7216AF66FBAC6"
+				item: { count: 1, id: "cataclysm:strange_key" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["4FECF68073AB87B3"]
+			id: "483FBEEFB20E50F3"
+			tasks: [{
+				id: "330939DA9E7DCD08"
+				item: { count: 1, id: "cataclysm:cursium_ingot" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["4FECF68073AB87B3"]
+			id: "68425432D575815E"
+			tasks: [{
+				id: "28097C26D316E686"
+				item: { count: 1, id: "simplyswords:icewhisper" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["66069D79E6A326A1"]
+			id: "3611328E710C0522"
+			tasks: [{
+				id: "5B6884DCFEDC1354"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 12, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:netherite_spell_book" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["3C130563BA36E369"]
+			icon_scale: 1.42d
+			id: "792CDF82BAE98F00"
+			shape: "square"
+			tasks: [{
+				dimension: "minecraft:the_end"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/portal.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "75B905D477BCB30C"
+				type: "dimension"
+			}]
+			x: 19.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["792CDF82BAE98F00"]
+			id: "636EE6D0BC978C05"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				count: 4L
+				id: "4178557190438A3A"
+				item: { count: 1, id: "minecraft:end_crystal" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["636EE6D0BC978C05"]
+			icon_scale: 1.42d
+			id: "0DD812CAEC00EBA8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "73D00E2F260AB51A"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/dragon_breath.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "2D323C02B7E5D8E9"
+				type: "kill"
+				value: 1L
+			}]
+			x: 17.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["66069D79E6A326A1"]
+			id: "334C1326F0A87863"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				id: "63C363C856FF3B4D"
+				item: { count: 1, id: "cataclysm:void_eye" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["334C1326F0A87863"]
+			id: "722738273C33FE82"
+			tasks: [{
+				icon: {
+					id: "cataclysm:void_lantern_block"
+				}
+				id: "2B6201B97D442190"
+				structure: "cataclysm:ruined_citadel"
+				type: "structure"
+			}]
+			x: 9.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["722738273C33FE82"]
+			id: "4FE2D0D47B0B1B0C"
+			tasks: [{
+				entity: "cataclysm:ender_golem"
+				icon: {
+					id: "cataclysm:void_core"
+				}
+				id: "127E23C8E3184FB7"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4FE2D0D47B0B1B0C"]
+			icon_scale: 1.42d
+			id: "67B4665B5CB033DA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34A2A4A9DF8E9F9C"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/starfall.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "6406602239BD9A33"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["3C130563BA36E369"]
+			id: "725DBF968D140741"
+			tasks: [{
+				id: "37F04DF9EE09CDC3"
+				item: { count: 1, id: "endrem:magical_eye" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["3C130563BA36E369"]
+			id: "0C5F14849ADDB370"
+			tasks: [{
+				id: "1F73F5402C70D8CA"
+				item: { count: 1, id: "cataclysm:essence_of_the_storm" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 16.5d
+		}
+		{
+			dependencies: ["3C130563BA36E369"]
+			id: "3C1B743C286497C2"
+			tasks: [{
+				id: "0323B624D0E2F68A"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "aero_additions:updraft", index: 0, level: 5, locked: 1b }], maxSpells: 8, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "aero_additions:updraft_tome" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["3C130563BA36E369"]
+			id: "6CF210749A963CA7"
+			tasks: [{
+				id: "2405A259884E768E"
+				item: { count: 1, id: "simplyswords:mjolnir" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["66069D79E6A326A1"]
+			id: "47F001F04DBB332C"
+			tasks: [{
+				id: "713B17A0BEAEEFE8"
+				item: { count: 1, id: "simplyswords:caelestis" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["66069D79E6A326A1"]
+			id: "4B5C4F1D1227DEA8"
+			tasks: [{
+				id: "4F0BB296754A07E5"
+				item: { count: 1, id: "bosses_of_mass_destruction:obsidian_heart" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 23.0d
+		}
+		{
+			dependencies: ["0DD812CAEC00EBA8"]
+			id: "5CB83DF2BF315E6D"
+			tasks: [{
+				id: "0A1AE934AF3E70C8"
+				item: { count: 1, id: "irons_spellbooks:dragonskin" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["0DD812CAEC00EBA8"]
+			id: "5D60352183182942"
+			tasks: [{
+				id: "2B1BBA6387C8CD51"
+				item: { count: 1, id: "minecraft:dragon_egg" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["0DD812CAEC00EBA8"]
+			id: "6E70C987D15574B4"
+			tasks: [{
+				id: "423FC16FDBA4AEFB"
+				item: { count: 1, id: "minecraft:dragon_head" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 22.0d
+		}
+		{
+			dependencies: ["67B4665B5CB033DA"]
+			id: "2B688CF9BC9D880C"
+			tasks: [{
+				id: "72946A088B0CA0DC"
+				item: { count: 1, id: "cataclysm:gauntlet_of_guard" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["67B4665B5CB033DA"]
+			id: "55E7990234D6E90D"
+			tasks: [{
+				id: "578E8AEDEBAB1EC8"
+				item: { components: { "relics:data": { abilities: { abilities: { spawn_vortex: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 27.45231d }, damage: { initialValue: 7.78731d }, height: { initialValue: 3.16916d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "reliquified_lenders_cataclysm:void_vortex_in_bottle" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 31.0d
+		}
+		{
+			dependencies: ["1E2D487B8C12AD16"]
+			id: "1867CF4FA16D330D"
+			tasks: [{
+				id: "3F4300897BED1A4B"
+				item: { count: 1, id: "mowziesmobs:wrought_axe" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -17.0d
+		}
+		{
+			dependencies: ["1E2D487B8C12AD16"]
+			id: "1FC9A2FDB9583ABA"
+			tasks: [{
+				id: "120FEF832591542B"
+				item: { count: 1, id: "mowziesmobs:wrought_helmet" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -16.0d
+		}
+		{
+			dependencies: ["2EED0C3BFDDC00CC"]
+			id: "287AAFD13854228D"
+			tasks: [{
+				icon: {
+					id: "minecraft:smooth_stone"
+				}
+				id: "0597F26E701D3B88"
+				structure: "mowziesmobs:wrought_chamber"
+				type: "structure"
+			}]
+			x: -3.5d
+			y: -16.0d
+		}
+		{
+			dependencies: ["2EED0C3BFDDC00CC"]
+			id: "323F708739BD0F8C"
+			tasks: [{
+				icon: {
+					id: "minecraft:calcite"
+				}
+				id: "619392AB43612F9A"
+				structure: "mowziesmobs:monastery"
+				type: "structure"
+			}]
+			x: -3.5d
+			y: -19.0d
+		}
+		{
+			dependencies: ["2EED0C3BFDDC00CC"]
+			id: "72F57183EF5CB448"
+			tasks: [{
+				icon: {
+					id: "minecraft:stripped_mangrove_log"
+				}
+				id: "23E71933D14C7BDA"
+				structure: "mowziesmobs:umvuthana_grove"
+				type: "structure"
+			}]
+			x: -3.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["04F8E3339F914DBB"]
+			id: "7ECBC3796AD743B6"
+			tasks: [{
+				id: "686E1255A55150C0"
+				item: { count: 1, id: "mowziesmobs:sol_visage" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -19.0d
+		}
+		{
+			dependencies: ["40242243024238FE"]
+			id: "4EFEBEB50B5648F1"
+			tasks: [{
+				id: "52F697A029CF754A"
+				item: { count: 1, id: "mowziesmobs:ice_crystal" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3265FED2A0DB4E62"]
+			id: "6E7F87F93AA1EFE7"
+			tasks: [{
+				id: "04086E7EF67D10B7"
+				item: { count: 1, id: "launchers_and_arrows:rapid_bow" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["62AA75BBAE69681F"]
+			id: "7B23CD0A39BE3F6A"
+			tasks: [{
+				id: "2A177F4D38CA4345"
+				item: { count: 1, id: "launchers_and_arrows:multishot_bow" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["347A1BEBE7FDC027"]
+			id: "07CA4B449C906625"
+			tasks: [{
+				id: "2231D1B1AC5B4D20"
+				item: { count: 1, id: "irons_spellbooks:autoloader_crossbow" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["7569F9F7F1B70097"]
+			id: "0303ED02C7B90E3E"
+			tasks: [{
+				id: "1B6045F7C05F8A34"
+				item: { count: 1, id: "launchers_and_arrows:mechanical_bow" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["774C21E276AD6C80"]
+			id: "646FB80CA7674336"
+			tasks: [{
+				id: "59F17680617AF2DA"
+				item: { count: 1, id: "launchers_and_arrows:quick_bolt_thrower" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["55F226D1EF9BE8EC"]
+			id: "72AFC36135B2CEDD"
+			tasks: [{
+				id: "7D235CED8178D2E8"
+				item: { count: 1, id: "launchers_and_arrows:bolt_thrower" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["702F3E0AC16C3D20"]
+			id: "59C606109C2565A7"
+			tasks: [{
+				id: "7ACE68C747131179"
+				item: { count: 1, id: "cataclysm:sticky_gloves" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["624CF9052B277ED0"]
+			id: "3B8AC04515542126"
+			tasks: [{
+				id: "413444AD68BA40C9"
+				item: { count: 1, id: "cataclysm:chitin_claw" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["347A1BEBE7FDC027"]
+			id: "364B7D20A99EAA55"
+			tasks: [{
+				id: "7998C00C4DDA01F9"
+				item: { components: { "relics:data": { abilities: { abilities: { spore_mist: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { amount: { initialValue: 4.4921d }, damage: { initialValue: 0.19048d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:spore_sack" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6A3055ECC11C618F"]
+			id: "5A66315C9EBC5307"
+			tasks: [{
+				id: "15A4D1D89FD6425C"
+				item: { count: 1, id: "quest_items:wildfire_essence" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3265FED2A0DB4E62"]
+			id: "6A939A8D8946210E"
+			tasks: [{
+				id: "0AE143A71517270C"
+				item: { count: 1, id: "quest_items:cursed_crown" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: -22.0d
+		}
+		{
+			dependencies: ["62AA75BBAE69681F"]
+			id: "58C33D194639C547"
+			tasks: [{
+				id: "1CC01E19B77E4B98"
+				item: { count: 1, id: "quest_items:desert_rose" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["22F7C09552E98C1B"]
+			id: "739F57CB69269400"
+			tasks: [{
+				id: "47088D1DB72FB39F"
+				item: { count: 1, id: "quest_items:molten_tablet" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4FECF68073AB87B3"]
+			id: "6C626E83F4F81D04"
+			tasks: [{
+				id: "1E81685055E13E83"
+				item: { count: 1, id: "quest_items:frozen_skull" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["4FECF68073AB87B3"]
+			id: "7801686E472545CB"
+			tasks: [{
+				id: "6718D9CCCEE0BF07"
+				item: { count: 1, id: "quest_items:frozen_grail" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["774C21E276AD6C80"]
+			id: "194A6524B056522B"
+			tasks: [{
+				id: "03466C2BE3866668"
+				item: { count: 1, id: "quest_items:deep_see_crystal" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["67B4665B5CB033DA"]
+			id: "13EA366F0314D487"
+			tasks: [{
+				id: "425AE524605A14AB"
+				item: { count: 1, id: "quest_items:corruption_orb" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 30.0d
+		}
+		{
+			dependencies: ["34F395C49DBFD2F1"]
+			id: "61C9595A58A2062A"
+			tasks: [{
+				id: "02C850D12E197325"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:firebolt", index: 0, level: 1, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["347A1BEBE7FDC027"]
+			id: "51CD01C390AEC51A"
+			tasks: [{
+				id: "6439D2E2593D777C"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:acid_orb", index: 0, level: 1, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["6BB8C6883D488472"]
+			id: "4B1B6136A657ECFA"
+			tasks: [{
+				id: "780A892C6180AD9F"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:acupuncture", index: 0, level: 1, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: -20.5d
+		}
+		{
+			dependencies: ["55F226D1EF9BE8EC"]
+			id: "516963AF04C64B51"
+			tasks: [{
+				id: "0FC01A5B4131183A"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:fire_breath", index: 0, level: 6, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["62AA75BBAE69681F"]
+			id: "0E0E5C1022D23F04"
+			tasks: [{
+				id: "32C13F604A4A1C82"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:summon_vex", index: 0, level: 1, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["3265FED2A0DB4E62"]
+			id: "5D11C723916C7A8F"
+			tasks: [{
+				id: "69F42564D1C127C1"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:summon_vex", index: 0, level: 1, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["3265FED2A0DB4E62"]
+			id: "6A9BD189650342DF"
+			tasks: [{
+				id: "19D6EF224F85B522"
+				item: { count: 1, id: "irons_spellbooks:blank_rune" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: -19.0d
+		}
+		{
+			dependencies: ["3265FED2A0DB4E62"]
+			id: "6247D691037694D2"
+			tasks: [{
+				id: "004D967D9914EC75"
+				item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:rare_ink)item(irons_spellbooks:epic_ink)item(irons_spellbooks:legendary_ink))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -19.0d
+		}
+		{
+			dependencies: ["774C21E276AD6C80"]
+			id: "40630E7D0733EBD3"
+			tasks: [{
+				id: "2A6901276813A289"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:black_hole", index: 0, level: 1, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7569F9F7F1B70097"]
+			id: "109324B19D373965"
+			tasks: [{
+				id: "18C4773DFC36587D"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:chain_lightning", index: 0, level: 9, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["55F226D1EF9BE8EC"]
+			id: "5D605AC7808879B6"
+			tasks: [{
+				id: "206D35D889D093E9"
+				item: { count: 1, id: "apothic_enchanting:sightshelf_t2" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["22F7C09552E98C1B"]
+			id: "2C0D88D64701E46B"
+			tasks: [{
+				id: "33EA498D8604218E"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:firebolt", index: 0, level: 10, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4FECF68073AB87B3"]
+			id: "0B5E62515E3B49AA"
+			tasks: [{
+				id: "633EB001758E11C3"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:ice_block", index: 0, level: 6, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 17.0d
+		}
+		{
+			dependencies: ["66069D79E6A326A1"]
+			id: "3807F6C55B1D30FF"
+			tasks: [{
+				id: "7B56C2F04DC5512F"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:black_hole", index: 0, level: 4, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 23.0d
+		}
+		{
+			dependencies: ["774C21E276AD6C80"]
+			id: "1E9FB21C4AE1E33C"
+			tasks: [{
+				id: "6C37D200092D5154"
+				item: { count: 1, id: "quest_items:black_pearl" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3C130563BA36E369"]
+			id: "7B6866A0143BB89C"
+			tasks: [{
+				id: "1A246BFF489FC4ED"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "aero_additions:asphyxiate", index: 0, level: 3, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 19.5d
+		}
+		{
+			dependencies: ["3C130563BA36E369"]
+			id: "2A2AC19F41FAB969"
+			tasks: [{
+				id: "5566B514E1F693BE"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:thunderstorm", index: 0, level: 2, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["62AA75BBAE69681F"]
+			id: "68B309C18987B996"
+			tasks: [{
+				id: "4635E3E52E165D08"
+				item: { count: 1, id: "quest_items:pharaohs_mask" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["67B4665B5CB033DA"]
+			id: "71EA75F49D2D121D"
+			tasks: [{
+				id: "6D489FE18FD8888A"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:recall", index: 0, level: 1, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["67B4665B5CB033DA"]
+			id: "181BA8250BF34EE0"
+			tasks: [{
+				id: "619FE01E3E4420C7"
+				item: { components: { "minecraft:custom_name": "{\"bold\":false,\"color\":\"gold\",\"italic\":false,\"obfuscated\":false,\"strikethrough\":false,\"text\":\"Смотритель\",\"underlined\":false}", "simplyswords:gem_power": { has_nether_power: 0b, has_runic_power: 0b, nether_power: "simplyswords:empty_power", runic_power: "simplyswords:empty_power" }, "tiered:tiered_modifier": "tiered:standard_weapons/common" }, count: 1, id: "simplyswords:watcher_claymore" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 32.5d
+		}
+		{
+			dependencies: ["66069D79E6A326A1"]
+			id: "5E939A7B345DF894"
+			tasks: [{
+				id: "7E00829D3B76D892"
+				item: { components: { "relics:data": { abilities: { abilities: { protective_bubble: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { attack_blocks: { initialValue: 2.02312d }, cooldown: { initialValue: 31.70185d }, damage: { initialValue: 0.42629d }, projectiles: { initialValue: 18.17418d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "reliquified_lenders_cataclysm:void_bubble" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["28368117A9249ED0"]
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [ ]
+						maxSpells: 1
+						mustEquip: 1b
+						spellWheel: 1b
+					}
+				}
+				id: "irons_spellbooks:tarnished_helmet"
+			}
+			id: "3D3F9F3B71055AE8"
+			rewards: [{
+				auto: "enabled"
+				command: "/summon irons_spellbooks:dead_king ~ ~ ~ {Health:5000f,PersistenceRequired:1b,CustomName:'{\"text\":\"ВЕЛИЧАЙШИЙ НЕКРОМАНТ\",\"color\":\"red\",\"bold\":true}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.armor\",base:30},{id:\"minecraft:generic.max_health\",base:5000},{id:\"minecraft:generic.attack_damage\",base:100}]}"
+				id: "0AB7773F8822ADB7"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "26CC2D0FF08F893D"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 72000
+			}]
+			x: 7.0d
+			y: 38.0d
+		}
+		{
+			dependencies: ["3548B0A61D41A0FE"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "cataclysm:cursed_eye"
+			}
+			id: "0A417C5608AAA6B1"
+			rewards: [{
+				auto: "enabled"
+				command: "/summon cataclysm:maledictus ~ ~ ~ {Health:10000f,CustomName:'{\"text\":\"РЫЦАРЬ СМЕРТИ\",\"color\":\"aqua\",\"bold\":true,\"italic\":false}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.max_health\",base:1480},{id:\"minecraft:generic.attack_damage\",base:70}]}"
+				id: "18307793BDF6456C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "3313455B604AFEB2"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 72000
+			}]
+			x: 17.0d
+			y: 48.0d
+		}
+		{
+			dependencies: ["421B62A68A006184"]
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"ftbquests:icon": "artifacts:item/fire_gauntlet"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7F6024241832F30A"
+			rewards: [{
+				auto: "enabled"
+				command: "/summon bosses_of_mass_destruction:gauntlet ~ ~ ~ {Health:6666f,PersistenceRequired:1b,CustomName:'{\"text\":\"РУКА АДА\",\"color\":\"dark_red\",\"bold\":true}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.armor\",base:10},{id:\"minecraft:generic.max_health\",base:6666},{id:\"minecraft:generic.attack_damage\",base:100}]}"
+				id: "7AA1F4C53C343403"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "0A581C9E65D9C7F0"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 72000
+			}]
+			x: 7.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["65C8E2AF3C8CA48A"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "cataclysm:the_incinerator"
+			}
+			id: "25A232CBA335641D"
+			rewards: [{
+				auto: "enabled"
+				command: "/summon cataclysm:ignis ~ ~ ~ {Health:5000f,CustomName:'{\"text\":\"ВОИН ИНФЕРНАЛЬНОГО ОГНЯ\",\"color\":\"gold\",\"bold\":true}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.armor\",base:50},{id:\"minecraft:generic.max_health\",base:950},{id:\"minecraft:generic.attack_damage\",base:100}]}"
+				id: "0BBE7E664032DA6E"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "718E552D0C1CF1F9"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 72000
+			}]
+			x: 13.0d
+			y: 48.0d
+		}
+		{
+			dependencies: ["7B5B92787B146979"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "bosses_of_mass_destruction:void_lily"
+			}
+			id: "6E1B0889A53F06B4"
+			rewards: [{
+				auto: "enabled"
+				command: "/summon bosses_of_mass_destruction:void_blossom ~ ~ ~ {Health:10000f,CustomName:'{\"text\":\"НАСТОЯЩАЯ ПЛАНТЕРА\",\"color\":\"green\",\"bold\":true}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.armor\",base:10},{id:\"minecraft:generic.max_health\",base:7000},{id:\"minecraft:generic.attack_damage\",base:120}]}"
+				id: "43835EE19F62EFAE"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "11DBA6696DB58083"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 72000
+			}]
+			x: 19.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["4247D1E1CD84AADB"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "cataclysm:monstrous_eye"
+			}
+			id: "465B1339F3FF5533"
+			rewards: [{
+				auto: "enabled"
+				command: "/summon cataclysm:netherite_monstrosity ~ ~ ~ {Health:3000f,CustomName:'{\"text\":\"Ч У Д О В И Щ Е\",\"color\":\"red\",\"bold\":true}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.max_health\",base:2900},{id:\"minecraft:generic.attack_damage\",base:100}]}"
+				id: "6B4D8F5EE13292EF"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5E8D4821F6B0CAA2"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 72000
+			}]
+			x: 15.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["17F8BFEC279A5630"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "cataclysm:mech_eye"
+			}
+			id: "28506455D9E7AC4B"
+			rewards: [{
+				auto: "enabled"
+				command: "/summon cataclysm:the_harbinger ~ ~ ~ {Health:10000f,Is_Act:1b,CustomName:'{\"text\":\"АБСОЛЮТНАЯ МАШИНА ВОЙНЫ\",\"color\":\"red\",\"bold\":true}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.armor\",base:20},{id:\"minecraft:generic.max_health\",base:1690},{id:\"minecraft:generic.attack_damage\",base:150}]}"
+				id: "3D6BA0B238325F4A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "559EAF26759B51BB"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 72000
+			}]
+			x: 11.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["0A3409A94924F34D"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "cataclysm:storm_eye"
+			}
+			id: "376E9852433FCD32"
+			rewards: [{
+				auto: "enabled"
+				command: "/summon cataclysm:scylla ~ ~ ~ {Health:10000f,CustomName:'{\"text\":\"БОГИНЯ ШТОРМА\",\"color\":\"dark_aqua\",\"bold\":true}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.armor\",base:50},{id:\"minecraft:generic.max_health\",base:1100},{id:\"minecraft:generic.attack_damage\",base:150}]}"
+				id: "2B4973AAEBFB43D5"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "0C8E08DEAA63478C"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 72000
+			}]
+			x: 9.0d
+			y: 48.0d
+		}
+		{
+			dependencies: ["279479C5E1192AE4"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "irons_spellbooks:decrepit_scythe"
+			}
+			id: "494D5AD7641663F1"
+			rewards: [{
+				auto: "enabled"
+				command: "/summon irons_spellbooks:fire_boss ~ ~ ~ {Health:20000f,PersistenceRequired:1b,CustomName:'{\"text\":\"ТИРОС ОГНЕРОЖДЁННЫЙ\",\"color\":\"red\",\"bold\":true}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.armor\",base:50},{id:\"minecraft:generic.max_health\",base:15550},{id:\"minecraft:generic.attack_damage\",base:200}]}"
+				id: "37E1A665628EBDF2"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "1C81BCFA20728F07"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 72000
+			}]
+			x: 7.0d
+			y: 50.0d
+		}
+		{
+			dependencies: ["3F36A4D751875E75"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "mutantmonsters:hulk_hammer"
+			}
+			id: "31505C0155109270"
+			rewards: [{
+				auto: "enabled"
+				command: "/summon mutantmonsters:mutant_zombie ~ ~ ~ {Health:2128f,PersistenceRequired:1b,CustomName:'{\"text\":\"НЕВЕРОЯТНЫЙ ХАЛК\",\"color\":\"dark_green\",\"bold\":true}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.armor\",base:50},{id:\"minecraft:generic.max_health\",base:2128},{id:\"minecraft:generic.attack_damage\",base:100}]}"
+				id: "3CA3A8BD02C969D6"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "613291CE5FA78427"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 72000
+			}]
+			x: 9.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["72FC91FE93D96D7B"]
+			hide_until_deps_complete: true
+			id: "206A7058A8485C30"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 3F36A4D751875E75"
+					id: "2D9964DDDF22AD28"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 31505C0155109270"
+					id: "33926C858541BD96"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 3D3F9F3B71055AE8"
+					id: "462AB12A815DF740"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 421B62A68A006184"
+					id: "4C102F145FE0FCD0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 28368117A9249ED0"
+					id: "5F9BCB18F384ADD9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 7F6024241832F30A"
+					id: "79032C856AEFD5A0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 17F8BFEC279A5630"
+					id: "27463449C2755D6F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 465B1339F3FF5533"
+					id: "3D9C4257E8953600"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 7B5B92787B146979"
+					id: "2C5D95FC9756D03F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 28506455D9E7AC4B"
+					id: "2EDB85C55A2B4CE9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 4247D1E1CD84AADB"
+					id: "194513BD5F573C69"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 6E1B0889A53F06B4"
+					id: "1DDDF00ED696549C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 76857F7B1ED8A8EB"
+					id: "46C0B7691D1526D8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 0A417C5608AAA6B1"
+					id: "65B6188E46C53F81"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 65C8E2AF3C8CA48A"
+					id: "6A4B8AC77C8D11D1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 25A232CBA335641D"
+					id: "12CCCBEACE81231D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 0A3409A94924F34D"
+					id: "02DC83A487316CB7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 376E9852433FCD32"
+					id: "18738C002FC6D4DB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 279479C5E1192AE4"
+					id: "15E3D85FDDB52A18"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 494D5AD7641663F1"
+					id: "68F9A0EA47DCA6A6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 72FC91FE93D96D7B"
+					id: "452C776AD2BD9F49"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 255982ADB8C43EA9"
+					id: "5F435085E5364311"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @s reset 3548B0A61D41A0FE"
+					id: "0B0E04AA08DCDC20"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					id: "36A432B9A71A0D1E"
+					table_id: 5065724684639325996L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "01C477936A84587E"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 54.0d
+		}
+		{
+			dependencies: ["7B9917BC6AE44D57"]
+			icon: {
+				components: {
+					"ftbquests:icon": "cataclysm:textures/mob_effect/blazing_brand.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.2d
+			id: "3F36A4D751875E75"
+			min_width: 400
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests change_progress @s reset 206A7058A8485C30"
+				id: "18E120C3B38F73C9"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "57AD5B42B3DEA078"
+					type: "checkmark"
+				}
+				{
+					id: "2AC21106E517B45C"
+					type: "checkmark"
+				}
+				{
+					id: "1228958E863D0DB5"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["31505C0155109270"]
+			hide_until_deps_complete: true
+			id: "28368117A9249ED0"
+			tasks: [{
+				entity: "mutantmonsters:mutant_zombie"
+				id: "6BCB14B69AF969F1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["3D3F9F3B71055AE8"]
+			hide_until_deps_complete: true
+			id: "421B62A68A006184"
+			tasks: [{
+				entity: "irons_spellbooks:dead_king"
+				id: "21DF3D4348F07181"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["494D5AD7641663F1"]
+			hide_until_deps_complete: true
+			id: "72FC91FE93D96D7B"
+			tasks: [{
+				entity: "irons_spellbooks:fire_boss"
+				id: "5F48BE8D616F116A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["376E9852433FCD32"]
+			hide_until_deps_complete: true
+			id: "279479C5E1192AE4"
+			tasks: [{
+				entity: "cataclysm:scylla"
+				id: "09479153FADCCCE3"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 48.0d
+		}
+		{
+			dependencies: ["0A417C5608AAA6B1"]
+			hide_until_deps_complete: true
+			id: "65C8E2AF3C8CA48A"
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				id: "383B4B38505AAC37"
+				type: "kill"
+				value: 1L
+			}]
+			x: 15.0d
+			y: 48.0d
+		}
+		{
+			dependencies: ["25A232CBA335641D"]
+			hide_until_deps_complete: true
+			id: "0A3409A94924F34D"
+			tasks: [{
+				entity: "cataclysm:ignis"
+				id: "6C74EB8EB71B9876"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.0d
+			y: 48.0d
+		}
+		{
+			dependencies: ["6E1B0889A53F06B4"]
+			hide_until_deps_complete: true
+			id: "76857F7B1ED8A8EB"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:void_blossom"
+				id: "4464659D83581AFF"
+				type: "kill"
+				value: 1L
+			}]
+			x: 19.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["28506455D9E7AC4B"]
+			hide_until_deps_complete: true
+			id: "4247D1E1CD84AADB"
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				id: "01B61402F25C788C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 13.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["465B1339F3FF5533"]
+			hide_until_deps_complete: true
+			id: "7B5B92787B146979"
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				id: "7B92B3F25561F42F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 17.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["7F6024241832F30A"]
+			hide_until_deps_complete: true
+			id: "17F8BFEC279A5630"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:gauntlet"
+				id: "1BB5C05EDC43316C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["76857F7B1ED8A8EB"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "cataclysm:void_eye"
+			}
+			id: "255982ADB8C43EA9"
+			rewards: [{
+				auto: "enabled"
+				command: "/summon cataclysm:ender_guardian ~ ~ ~ {Health:7000f,CustomName:'{\"text\":\"ВЛАДЫКА ПУСТОТЫ\",\"color\":\"light_purple\",\"bold\":true}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.armor\",base:20},{id:\"minecraft:generic.max_health\",base:-4667},{id:\"minecraft:generic.attack_damage\",base:100}]}"
+				id: "0CF5ADA516A0A3CC"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "151AF9478E01F95D"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 72000
+			}]
+			x: 19.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["255982ADB8C43EA9"]
+			id: "3548B0A61D41A0FE"
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				id: "52DF89CE5DD4B0E7"
+				type: "kill"
+				value: 1L
+			}]
+			x: 19.0d
+			y: 48.0d
+		}
+		{
+			dependencies: ["4FECF68073AB87B3"]
+			id: "68BF6E04A7C8FC48"
+			tasks: [{
+				id: "2B396399B80E8520"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 12, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:ice_spell_book" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["6A3055ECC11C618F"]
+			id: "136C9EDDE163430A"
+			tasks: [{
+				id: "4C4A29D1C67D32A7"
+				item: { count: 1, id: "simplyswords:sunfire" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3C130563BA36E369"]
+			id: "220DC91E928DA400"
+			tasks: [{
+				id: "799B22B1DB237980"
+				item: { count: 1, id: "simplyswords:thunderbrand" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["4FECF68073AB87B3"]
+			id: "063646EE2B2BE13E"
+			tasks: [{
+				id: "7299489411794DF7"
+				item: { count: 1, id: "simplyswords:frostfall" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 17.0d
+		}
+		{
+			dependencies: ["3C130563BA36E369"]
+			id: "6C8F045923C1A9BB"
+			tasks: [{
+				id: "3A3BC4E623C2250C"
+				item: { count: 1, id: "launchers_and_arrows:rainshot_bow" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["34F395C49DBFD2F1"]
+			id: "216ACEF8608104F4"
+			tasks: [{
+				id: "106EA8D930EDD08D"
+				item: { count: 1, id: "launchers_and_arrows:crosslauncher" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["65DDB5F3AA28CC82"]
+			id: "082D4165F17C5DEA"
+			tasks: [{
+				id: "46174AFC1B66F988"
+				item: { count: 1, id: "launchers_and_arrows:modular_bow" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4FECF68073AB87B3"]
+			id: "7A91BF181AC8D46C"
+			tasks: [{
+				id: "1CFC7EE152107219"
+				item: { count: 1, id: "simplyswords:soulpyre" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["3265FED2A0DB4E62"]
+			id: "0A5EC99DF8FFBDEE"
+			tasks: [{
+				id: "64190D4773BF4A73"
+				item: { count: 1, id: "simplyswords:soulrender" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -21.5d
+		}
+		{
+			dependencies: ["774C21E276AD6C80"]
+			id: "10A91D0854ACE939"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				id: "2275DAB15D58121C"
+				item: { count: 1, id: "fdbosses:eye_of_chesed" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["49DB9F65FEC7CB8D"]
+			icon_scale: 1.42d
+			id: "65DDB5F3AA28CC82"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "49F81A9D71A0F018"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "fdbosses:qliphoth_awakening/chesed"
+				criterion: ""
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/shockwave.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "7A419AB34EACFEAD"
+				type: "advancement"
+			}]
+			x: 17.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["65DDB5F3AA28CC82"]
+			id: "155FB27B82482255"
+			tasks: [{
+				id: "430C3F9DDFA07A2B"
+				item: { count: 1, id: "endrem:witch_eye" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["65DDB5F3AA28CC82"]
+			id: "628B05D7985921F4"
+			tasks: [{
+				id: "0CD3A50D6B4CBB60"
+				item: { count: 1, id: "simplyswords:stormbringer" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["65DDB5F3AA28CC82"]
+			id: "6D5CB9D413C7EAD2"
+			tasks: [{
+				id: "10A2DD0FD16527E2"
+				item: { count: 1, id: "simplyswords:storms_edge" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["65DDB5F3AA28CC82"]
+			id: "280C033C98755287"
+			tasks: [{
+				id: "2C12892A69906424"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:thunderstorm", index: 0, level: 7, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["10A91D0854ACE939"]
+			id: "49DB9F65FEC7CB8D"
+			tasks: [{
+				icon: {
+					id: "minecraft:sculk"
+				}
+				id: "6F9955E14B9AB8D1"
+				structure: "fdbosses:chesed_arena"
+				type: "structure"
+			}]
+			x: 19.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["65DDB5F3AA28CC82"]
+			id: "62718E07491173D8"
+			tasks: [{
+				id: "0D1BD26F1EED0F8A"
+				item: { count: 1, id: "fdbosses:chesed_trophy" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["65DDB5F3AA28CC82"]
+			id: "3A343C9AAC854018"
+			tasks: [{
+				id: "43D8F6AB9E7D465F"
+				item: { count: 1, id: "fdbosses:lightning_core" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["6A3055ECC11C618F"]
+			id: "291B3B63F6A51694"
+			tasks: [{
+				id: "40B51472838A676C"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:firebolt", index: 0, level: 5, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6BB8C6883D488472"]
+			id: "17E9C337B3038F28"
+			tasks: [{
+				id: "395EE5D1886F6682"
+				item: { count: 1, id: "alshanex_familiars:necromancer_trinket" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: -21.0d
+		}
+		{
+			dependencies: ["6BB8C6883D488472"]
+			id: "763109DE3537465F"
+			tasks: [{
+				id: "703B0D1DE2CEE4D4"
+				item: { count: 1, id: "quest_items:evil_codex" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: -16.5d
+		}
+		{
+			dependencies: ["347A1BEBE7FDC027"]
+			id: "245C78C6ECA3AC28"
+			tasks: [{
+				id: "3841F1B138160EBE"
+				item: { count: 1, id: "quest_items:mossy_tablet" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["68E9F9F5730E68BF"]
+			hide_until_deps_complete: true
+			id: "7B9917BC6AE44D57"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				id: "1DED1C6A1A1C6FAE"
+				type: "checkmark"
+			}]
+			x: 13.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["7B9917BC6AE44D57"]
+			icon: {
+				id: "minecraft:bedrock"
+			}
+			id: "3FF50F25A8F7C70D"
+			rewards: [{
+				auto: "invisible"
+				command: "/fill ~90 ~-1 ~90 ~-90 ~-1 ~-90 minecraft:bedrock"
+				id: "585FC458E6ED9B49"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "076EB6830281DE73"
+				type: "checkmark"
+			}]
+			x: 13.0d
+			y: 34.0d
+		}
+		{
+			dependencies: ["62AA75BBAE69681F"]
+			id: "55599297927E93CC"
+			tasks: [{
+				id: "4D11A9756193E4FB"
+				item: { components: { "minecraft:custom_name": "{\"bold\":false,\"color\":\"gold\",\"italic\":false,\"obfuscated\":false,\"strikethrough\":false,\"text\":\"Ленточный тесак\",\"underlined\":false}", "simplyswords:gem_power": { has_nether_power: 0b, has_runic_power: 0b, nether_power: "simplyswords:empty_power", runic_power: "simplyswords:empty_power" }, "tiered:tiered_modifier": "tiered:standard_weapons/common" }, count: 1, id: "simplyswords:ribboncleaver" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["22F7C09552E98C1B"]
+			id: "69377800D1353DC4"
+			tasks: [{
+				id: "163AE4A45374634B"
+				item: { count: 1, id: "quest_items:corrupted_grail" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["22F7C09552E98C1B"]
+			id: "5E6D680D92BEDEA9"
+			tasks: [{
+				id: "059F7923AC134069"
+				item: { components: { "relics:data": { abilities: { abilities: { phlebotomy: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { attack_speed: { initialValue: 0.00669d }, heal: { initialValue: 2.2E-4d }, movement_speed: { initialValue: 0.02339d } } }, rage: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { dealt_damage: { initialValue: 0.04305d }, duration: { initialValue: 1.46123d }, incoming_damage: { initialValue: 0.09659d } } }, spurt: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 16.00285d }, damage: { initialValue: 0.11718d }, distance: { initialValue: 5.0123d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:rage_glove" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["774C21E276AD6C80"]
+			id: "1F72EFD2CFACAA3E"
+			tasks: [{
+				id: "1144242058F33122"
+				item: { components: { "relics:data": { abilities: { abilities: { 1up: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { attribute_modifier: { initialValue: 0.0196d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relicsofrain:irradiant_pearl" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["67B4665B5CB033DA"]
+			id: "1A93C6EF96C659C1"
+			tasks: [{
+				id: "3EBD10FBD3AA14FB"
+				item: { components: { "relics:data": { abilities: { abilities: { seismic_zone: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 0 }, points: 0, research: { links: { }, researched: 0b }, stats: { damage: { initialValue: 23.91951d }, radius: { initialValue: 2.681d }, waves: { initialValue: 3.24571d } } }, void_invulnerability: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { } }, void_rune: { extender: { cooldown: 0, cooldownCap: 0, ticking: 1b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 14.6698d }, damage: { initialValue: 23.81697d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "reliquified_lenders_cataclysm:void_cloak" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 29.0d
+		}
+		{
+			dependencies: ["307EEF4B354331A5"]
+			id: "0263101A480D9C75"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				id: "5FA2357E8035EFD7"
+				item: { count: 1, id: "darkdoppelganger:shadow_orb" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["0263101A480D9C75"]
+			icon_scale: 1.42d
+			id: "1C41E1EB00EF5DFE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "718D6F55D962A127"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "darkdoppelganger:dark_doppelganger"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/planar_sight.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "6D2B7A09163EC6E8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 19.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["67B4665B5CB033DA"]
+			hide_until_deps_complete: true
+			id: "6935CA6CE9479332"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				id: "5194D294237C4340"
+				item: { count: 1, id: "fdbosses:eye_of_malkuth" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["6935CA6CE9479332"]
+			id: "6D7DD332DC1C5885"
+			tasks: [{
+				icon: {
+					id: "minecraft:magma_block"
+				}
+				id: "3AC2A2C9BB8B5EC1"
+				structure: "fdbosses:malkuth_arena"
+				type: "structure"
+			}]
+			x: 11.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["6D7DD332DC1C5885"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/heat_surge.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "307EEF4B354331A5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "54D2827A60F80EB1"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "fdbosses:qliphoth_awakening/malkuth"
+				criterion: ""
+				id: "3B52C9DFD87D37CF"
+				type: "advancement"
+			}]
+			x: 13.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["307EEF4B354331A5"]
+			id: "3FF2BD0FC51C1D0B"
+			tasks: [{
+				id: "18ADD7526CAA153E"
+				item: { components: { "minecraft:custom_name": "{\"bold\":false,\"color\":\"gold\",\"italic\":false,\"obfuscated\":false,\"strikethrough\":false,\"text\":\"Буря\",\"underlined\":false}", "simplyswords:gem_power": { has_nether_power: 1b, has_runic_power: 0b, nether_power: "simplyswords:empty_power", runic_power: "simplyswords:empty_power" }, "tiered:tiered_modifier": "tiered:standard_weapons/common" }, count: 1, id: "simplyswords:tempest" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["307EEF4B354331A5"]
+			id: "61DB5DAD480531CE"
+			tasks: [{
+				id: "132FB91D5294C7EB"
+				item: { count: 1, id: "fdbosses:malkuth_trophy" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["307EEF4B354331A5"]
+			id: "1BA02E8CF20552FF"
+			tasks: [{
+				id: "37554A3122E562E3"
+				item: { count: 1, id: "fdbosses:fire_and_ice_core" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 27.5d
+		}
+		{
+			dependencies: ["307EEF4B354331A5"]
+			id: "1078A9CDD00725F8"
+			tasks: [{
+				id: "70E697C2A8CC1F98"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:fire_breath", index: 0, level: 4, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 29.0d
+		}
+		{
+			dependencies: ["307EEF4B354331A5"]
+			id: "788D5DA6CDB4E7E6"
+			tasks: [{
+				id: "16D34B1AFD466013"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "irons_spellbooks:cone_of_cold", index: 0, level: 5, locked: 1b }], maxSpells: 1, mustEquip: 0b, spellWheel: 0b } }, count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 29.0d
+		}
+		{
+			dependencies: ["65DDB5F3AA28CC82"]
+			id: "7480A6D1F71B9E75"
+			tasks: [{
+				id: "37E7794F2076F212"
+				item: { count: 1, id: "quest_items:supercooled_core" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7569F9F7F1B70097"]
+			id: "48EAD6DD36BB847F"
+			tasks: [{
+				id: "7B9ED4818ED3E4EC"
+				item: { count: 1, id: "quest_items:steel_heart" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["347A1BEBE7FDC027"]
+			id: "672E15E1BDA0A094"
+			tasks: [{
+				id: "3BB20497484E583B"
+				item: { count: 1, id: "quest_items:crystal_petal" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["1C41E1EB00EF5DFE"]
+			id: "118CC5BE613EEB3A"
+			tasks: [{
+				id: "31ED05453E647ECB"
+				item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "darkdoppelganger:doppel_portal", index: 0, level: 1, locked: 1b }], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "darkdoppelganger:doppelganger_ring" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 28.5d
+		}
+		{
+			dependencies: ["1C41E1EB00EF5DFE"]
+			id: "2199851CC610FF4D"
+			tasks: [{
+				id: "341A034630CE4BD0"
+				item: { count: 1, id: "darkdoppelganger:elder_necklace" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["1C41E1EB00EF5DFE"]
+			id: "766364091524BA0A"
+			tasks: [{
+				id: "6898733B7066B57E"
+				item: { count: 1, id: "darkdoppelganger:summons_necklace" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["2EED0C3BFDDC00CC"]
+			id: "0C01C0A556D96C2C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "073A1E913504957B"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "born_in_chaos_v1:sir_pumpkinhead_without_horse"
+				id: "3CF21DCD0FC49CAE"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["0C01C0A556D96C2C"]
+			id: "60ADFD5E1A34CBB2"
+			tasks: [{
+				id: "4D5CBA3F84D03661"
+				item: { count: 1, id: "born_in_chaos_v1:transmuting_elixir" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["60ADFD5E1A34CBB2"]
+			icon_scale: 1.42d
+			id: "06A8B594F42AF79F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "68CE6CC081A57B38"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "born_in_chaos_v1:lord_pumpkinhead_head"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/haste.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "778CF3C15525B9B5"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["3265FED2A0DB4E62"]
+			icon_scale: 1.42d
+			id: "45B59E0916952A54"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D517DDD9A4B3A7B"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "gametechbcs_spellbooks:hard_dead_king"
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/acupuncture.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "31ABE77880C4695F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 13.0d
+			y: -16.5d
+		}
+		{
+			dependencies: ["2EED0C3BFDDC00CC"]
+			id: "0E85389A822C2D29"
+			tasks: [{
+				id: "17409C8F1A3BA292"
+				item: { count: 1, id: "skyarena:crimson_eye" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["2EED0C3BFDDC00CC"]
+			id: "0C671778D82DE2E2"
+			tasks: [{
+				id: "4DA7F6EC0D56E249"
+				item: { count: 1, id: "skyarena:ice_eye" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["0C671778D82DE2E2"]
+			id: "3FA69A955AD225FB"
+			tasks: [{
+				icon: {
+					id: "minecraft:packed_ice"
+				}
+				id: "661D2233409BE27B"
+				structure: "skyarena:ice_arena"
+				type: "structure"
+			}]
+			x: -1.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["0E85389A822C2D29"]
+			id: "4F843A383410BE68"
+			tasks: [{
+				icon: {
+					id: "minecraft:polished_blackstone"
+				}
+				id: "2D844CD306078A96"
+				structure: "skyarena:sky_arena"
+				type: "structure"
+			}]
+			x: 1.0d
+			y: -13.0d
+		}
+		{
+			dependencies: [
+				"3FA69A955AD225FB"
+				"4F843A383410BE68"
+			]
+			dependency_requirement: "one_completed"
+			id: "3AD17ECB03F246FF"
+			tasks: [{
+				id: "4243B9AC773879C1"
+				item: { count: 1, id: "skyarena:oak_trophy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3AD17ECB03F246FF"]
+			id: "29335B1E3862C846"
+			tasks: [{
+				id: "09AE8395F6CBBA72"
+				item: { count: 1, id: "skyarena:stone_trophy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["29335B1E3862C846"]
+			id: "18DCAA5E3363DE2E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6CAF665B62DBB49B"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3A5443AC9086138F"
+				item: { count: 1, id: "skyarena:iron_trophy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["18DCAA5E3363DE2E"]
+			id: "6874321500591BE0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3180AFB60BE1A97F"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "029455F441D0659A"
+				item: { count: 1, id: "skyarena:gold_trophy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6874321500591BE0"]
+			id: "2CE9D5E5AD9950C4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7EE7065FA81A9FA8"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6FD098DAE7D9AD77"
+				item: { count: 1, id: "skyarena:diamond_trophy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2CE9D5E5AD9950C4"]
+			id: "1944F9F3F0271600"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4712E62DC4C46CFF"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [{
+				id: "47A09339648A0765"
+				item: { count: 1, id: "skyarena:netherite_trophy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0DD812CAEC00EBA8"]
+			id: "1D4F9D79933834AF"
+			tasks: [{
+				id: "57B1B3D2E714942F"
+				item: { count: 1, id: "minecraft:dragon_breath" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 22.0d
+		}
+		{
+			dependencies: ["3685A2CC0E3A6825"]
+			icon_scale: 1.42d
+			id: "68E9F9F5730E68BF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "53C9A81E02A26003"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "fdbosses:qliphoth_awakening/geburah"
+				criterion: ""
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/angel_wing.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "2F283C099669063C"
+				type: "advancement"
+			}]
+			x: 16.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["35155D9BCCFC9928"]
+			id: "3685A2CC0E3A6825"
+			tasks: [{
+				icon: {
+					id: "fdbosses:justicestone_bricks"
+				}
+				id: "0215829B3B622529"
+				structure: "fdbosses:geburah_arena"
+				type: "structure"
+			}]
+			x: 19.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["1C41E1EB00EF5DFE"]
+			id: "35155D9BCCFC9928"
+			min_width: 400
+			shape: "rsquare"
+			tasks: [{
+				id: "748D084929CD6B64"
+				item: { count: 1, id: "fdbosses:eye_of_geburah" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 33.0d
+		}
+		{
+			dependencies: ["68E9F9F5730E68BF"]
+			id: "322FEE7022E4F9DC"
+			tasks: [{
+				id: "28D83B010B64EA6D"
+				item: { count: 1, id: "fdbosses:justice_core" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 34.0d
+		}
+		{
+			dependencies: ["68E9F9F5730E68BF"]
+			id: "2C3F3AE0C08E2F1B"
+			tasks: [{
+				id: "2BC5CAB964851BF9"
+				item: { count: 1, id: "fdbosses:geburah_trophy" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 34.0d
+		}
+		{
+			dependencies: ["3FD29B799B3C48A2"]
+			id: "1E9EE3E4900D0065"
+			tasks: [{
+				icon: {
+					id: "block_factorys_bosses:underworld_arena_door"
+				}
+				id: "35CEEFA0EFF44582"
+				structure: "block_factorys_bosses:underworld_arena"
+				type: "structure"
+			}]
+			x: 5.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["1C476A7560D24598"]
+			icon_scale: 1.42d
+			id: "7EBC72C492DE663D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "11F7898A9A1CF1FD"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "block_factorys_bosses:underworld_knight"
+				icon: {
+					components: {
+						"ftbquests:icon": "ess_requiem:textures/gui/spell_icons/lord_of_the_final_frost.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "1A872B261C60BDBC"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1E9EE3E4900D0065"]
+			id: "1C476A7560D24598"
+			tasks: [{
+				id: "501FF1A8C9DE9FD2"
+				item: { count: 1, id: "block_factorys_bosses:underworld_arena_key" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -7.0d
+		}
+	]
+}

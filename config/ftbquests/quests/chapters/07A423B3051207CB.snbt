@@ -1,0 +1,1338 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "07A423B3051207CB"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/summon_ender_chest.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "07A423B3051207CB"
+	images: [
+		{
+			height: 0.5d
+			image: "minecraft:block/soul_campfire_fire"
+			rotation: 0.0d
+			width: 0.5d
+			x: 0.5136054421768534d
+			y: -1.0068027210884338d
+		}
+		{
+			height: 0.5d
+			image: "minecraft:block/soul_campfire_fire"
+			rotation: 180.0d
+			width: 0.5d
+			x: 0.5136054421768534d
+			y: 1.0136054421768677d
+		}
+		{
+			height: 0.5d
+			image: "minecraft:block/soul_campfire_fire"
+			rotation: 90.0d
+			width: 0.5d
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			height: 0.5d
+			image: "minecraft:block/soul_campfire_fire"
+			rotation: -90.0d
+			width: 0.5d
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			height: 0.5d
+			image: "minecraft:block/soul_campfire_fire"
+			rotation: -45.0d
+			width: 0.5d
+			x: -0.18367346938776308d
+			y: -0.7074829931972957d
+		}
+		{
+			height: 0.5d
+			image: "minecraft:block/soul_campfire_fire"
+			rotation: 45.0d
+			width: 0.5d
+			x: 1.2448979591836604d
+			y: -0.7442176870748725d
+		}
+		{
+			height: 0.5d
+			image: "minecraft:block/soul_campfire_fire"
+			rotation: 135.0d
+			width: 0.5d
+			x: 1.224489795918359d
+			y: 0.7251700680271824d
+		}
+		{
+			height: 0.5d
+			image: "minecraft:block/soul_campfire_fire"
+			rotation: -135.0d
+			width: 0.5d
+			x: -0.20408163265306456d
+			y: 0.7047619047618738d
+		}
+	]
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/mob_effect/trial_omen.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.2d
+			id: "463986AC96AA725D"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Доступен интерактивный раздел квестов - Рулетка. Испытайте свою удачу!\",\"color\":\"aqua\"}"
+				id: "347124776745B8AC"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				icon: {
+					id: "minecraft:stone"
+				}
+				id: "7DB55269F10747D5"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:stone"
+				type: "observation"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["463986AC96AA725D"]
+			hide_until_deps_complete: true
+			id: "3E236F630F4B050D"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 1 уровень рулетки! Чтобы открыть 2 убейте 1х Скелет-крушитель.\",\"color\":\"aqua\"}"
+				id: "1DDACD8D855FE8B4"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				entity: "minecraft:zombie"
+				icon: {
+					id: "minecraft:zombie_head"
+				}
+				id: "1D83D832239FD242"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"6BB13260284B7F75"
+				"55F226D1EF9BE8EC"
+			]
+			hide_until_deps_complete: true
+			id: "59C567C4E5CB651F"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 10 уровень рулетки! Чтобы открыть 11 убейте 1х Эхо Тироса, Первого Огненосца.\",\"color\":\"aqua\"}"
+				id: "07775DD1D3296F69"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					components: {
+						"ftbquests:icon": "artifacts:item/fire_gauntlet"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "613E36E364A23142"
+				type: "dimension"
+			}]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"77866224FB88698B"
+			]
+			hide_until_deps_complete: true
+			id: "3BE807DE7FC2F74F"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 3 уровень рулетки! Чтобы открыть 4 убейте 1х Мёртвый Король.\",\"color\":\"aqua\"}"
+				id: "6168418E91A46A22"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				entity: "born_in_chaos_v1:nightmare_stalker"
+				icon: {
+					id: "born_in_chaos_v1:nightmare_stalker_skull"
+				}
+				id: "0AFC749D02C2C48B"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"589F7597B6EB8B69"
+				"7569F9F7F1B70097"
+			]
+			hide_until_deps_complete: true
+			id: "6BB13260284B7F75"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 9 уровень рулетки! Чтобы открыть 10 убейте 1х Перчатка Незера.\",\"color\":\"aqua\"}"
+				id: "508B47F267F804B0"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					components: {
+						"ftbquests:icon": "born_in_chaos_v1:textures/mob_effect/dark_ward.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "13BD251DE2F75CB4"
+				type: "dimension"
+			}]
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"7211FF9E85614E0B"
+				"774C21E276AD6C80"
+			]
+			hide_until_deps_complete: true
+			id: "6381CCBEF4B78A44"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 12 уровень рулетки! Чтобы открыть 13 убейте 1х Хесед.\",\"color\":\"aqua\"}"
+				id: "72EEEA3A2742687A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					components: {
+						"ftbquests:icon": "cataclysm:textures/mob_effect/abyssal_burn.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "1503C9AEEB08700E"
+				type: "dimension"
+			}]
+			x: 5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"55FB15BEB6E99AE6"
+				"347A1BEBE7FDC027"
+			]
+			hide_until_deps_complete: true
+			id: "7B80DA436A4A052C"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 7 уровень рулетки! Чтобы открыть 8 убейте 1х Незеритовое Чудище.\",\"color\":\"aqua\"}"
+				id: "33414D14EFCAEC6F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "bosses_of_mass_destruction:void_lily"
+				}
+				id: "3FBE237A31885AA1"
+				type: "dimension"
+			}]
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"3BE807DE7FC2F74F"
+				"3265FED2A0DB4E62"
+			]
+			hide_until_deps_complete: true
+			id: "71536576A968BF2C"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 4 уровень рулетки! Чтобы открыть 5 убейте 1х Ночной Лич.\",\"color\":\"aqua\"}"
+				id: "6A379FD631097DFD"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					components: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 1
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+					id: "irons_spellbooks:tarnished_helmet"
+				}
+				id: "4DC4D2524731DE84"
+				type: "dimension"
+			}]
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"71536576A968BF2C"
+				"6BB8C6883D488472"
+			]
+			hide_until_deps_complete: true
+			id: "32AB293C6270B15F"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 5 уровень рулетки! Чтобы открыть 6 убейте 1х Древний Ревенант.\",\"color\":\"aqua\"}"
+				id: "319D23A25B23580A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "bosses_of_mass_destruction:soul_star"
+				}
+				id: "5484D3C768B3E38F"
+				type: "dimension"
+			}]
+			x: -4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"7B80DA436A4A052C"
+				"34F395C49DBFD2F1"
+			]
+			hide_until_deps_complete: true
+			id: "589F7597B6EB8B69"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 8 уровень рулетки! Чтобы открыть 9 убейте 1х Предвестник.\",\"color\":\"aqua\"}"
+				id: "207B1A87BC6520A0"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					components: {
+						"ftbquests:icon": "cataclysm:textures/mob_effect/monstrous.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "48C500793B6FC119"
+				type: "dimension"
+			}]
+			x: -0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"3E236F630F4B050D"
+			]
+			hide_until_deps_complete: true
+			id: "77866224FB88698B"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 2 уровень рулетки! Чтобы открыть 3 убейте 1х Кошмарный сталкер.\",\"color\":\"aqua\"}"
+				id: "0D5E8F9003280E12"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				entity: "born_in_chaos_v1:skeleton_thrasher"
+				icon: {
+					id: "born_in_chaos_v1:shattered_skull"
+				}
+				id: "621224C9A5CA8272"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"32AB293C6270B15F"
+				"62AA75BBAE69681F"
+			]
+			hide_until_deps_complete: true
+			id: "55FB15BEB6E99AE6"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 6 уровень рулетки! Чтобы открыть 7 убейте 1х Цветок Пустоты.\",\"color\":\"aqua\"}"
+				id: "3E5C9D70C4A5F23C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "cataclysm:remnant_skull"
+				}
+				id: "6A2BC799AD6AB3FE"
+				type: "dimension"
+			}]
+			x: -3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"59C567C4E5CB651F"
+				"6A3055ECC11C618F"
+			]
+			hide_until_deps_complete: true
+			id: "7211FF9E85614E0B"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 11 уровень рулетки! Чтобы открыть 12 убейте 1х Левиафан.\",\"color\":\"aqua\"}"
+				id: "26D0F5F757BE0E76"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "irons_spellbooks:decrepit_scythe"
+				}
+				id: "1135E6947D03FB59"
+				type: "dimension"
+			}]
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"6381CCBEF4B78A44"
+				"65DDB5F3AA28CC82"
+			]
+			hide_until_deps_complete: true
+			id: "2A2DC9AF8E40D8E0"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 13 уровень рулетки! Чтобы открыть 14 убейте 1х Игнис.\",\"color\":\"aqua\"}"
+				id: "4572F03FA66725F7"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "fdbosses:eye_of_chesed"
+				}
+				id: "0520E99F94D21F98"
+				type: "dimension"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"2A2DC9AF8E40D8E0"
+				"22F7C09552E98C1B"
+			]
+			hide_until_deps_complete: true
+			id: "31526B71C9A9A848"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 14 уровень рулетки! Чтобы открыть 15 убейте 1х Маледиктус.\",\"color\":\"aqua\"}"
+				id: "74FF8C1F7DB345C0"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					components: {
+						"ftbquests:icon": "cataclysm:textures/mob_effect/blazing_brand.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "16E39CF33334D3C8"
+				type: "dimension"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"31526B71C9A9A848"
+				"4FECF68073AB87B3"
+			]
+			hide_until_deps_complete: true
+			id: "30F6FC03485AD4DA"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 15 уровень рулетки! Чтобы открыть 16 убейте 1х Сцилла.\",\"color\":\"aqua\"}"
+				id: "538DD8EF61779ED5"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					components: {
+						"ftbquests:icon": "cataclysm:textures/mob_effect/ghost_form.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "1647447D378447DA"
+				type: "dimension"
+			}]
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"30F6FC03485AD4DA"
+				"3C130563BA36E369"
+			]
+			hide_until_deps_complete: true
+			id: "4258678344754B75"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 16 уровень рулетки! Чтобы открыть 17 убейте 1х Обсидилит.\",\"color\":\"aqua\"}"
+				id: "58855F490F13BD60"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "cataclysm:essence_of_the_storm"
+				}
+				id: "6B1680432FC3FB4F"
+				type: "dimension"
+			}]
+			x: 4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"4258678344754B75"
+				"66069D79E6A326A1"
+			]
+			hide_until_deps_complete: true
+			id: "050E2667D249798F"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 17 уровень рулетки! Чтобы открыть 18 убейте 1х Эндер-Хранитель.\",\"color\":\"aqua\"}"
+				id: "65A59DC666444138"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:crying_obsidian"
+				}
+				id: "660D74487D421558"
+				type: "dimension"
+			}]
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"050E2667D249798F"
+				"67B4665B5CB033DA"
+			]
+			hide_until_deps_complete: true
+			id: "7D7EF639E7DA246E"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 18 уровень рулетки! Чтобы открыть 19 убейте 1х Малхут.\",\"color\":\"aqua\"}"
+				id: "066766A2DFCE2C06"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "cataclysm:void_lantern_block"
+				}
+				id: "46EDAE09AEBEBE58"
+				type: "dimension"
+			}]
+			x: 1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"7D7EF639E7DA246E"
+				"307EEF4B354331A5"
+			]
+			hide_until_deps_complete: true
+			id: "09D292A63D5BF0F6"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 19 уровень рулетки! Чтобы открыть 20 убейте 1х Танатос.\",\"color\":\"aqua\"}"
+				id: "3F7460C60C585BD7"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "fdbosses:fire_and_ice_core"
+				}
+				id: "489D546CA18D0BC1"
+				type: "dimension"
+			}]
+			x: -0.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"463986AC96AA725D"
+				"09D292A63D5BF0F6"
+				"1C41E1EB00EF5DFE"
+			]
+			hide_until_deps_complete: true
+			id: "5BC1EEC7B897CA6A"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @s {\"text\":\"Открыт 20 уровень рулетки!\",\"color\":\"aqua\"}"
+				id: "4D27952E351CD74F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "irons_spellbooks:shadowwalker_helmet"
+				}
+				id: "2E6DCFE89D8D4A63"
+				type: "dimension"
+			}]
+			x: -2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3E236F630F4B050D"]
+			id: "07B8EE66FA20116F"
+			rewards: [{
+				auto: "invisible"
+				id: "2520FCCC09E07EBA"
+				table_id: 4523113178133399598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "441E590AC3DBCF29"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["07B8EE66FA20116F"]
+			id: "79011F391574AA2C"
+			rewards: [{
+				auto: "invisible"
+				id: "4BCADD62431BCB28"
+				table_id: 4816922898721040038L
+				type: "random"
+			}]
+			tasks: [{
+				id: "500E1DD48BF1BE1A"
+				type: "checkmark"
+			}]
+			x: -6.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["77866224FB88698B"]
+			id: "19E03C4C4DDCF1EB"
+			rewards: [{
+				auto: "invisible"
+				id: "566E7091F8912327"
+				table_id: 8196445558219140120L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1F9F3C43C0A088EF"
+				type: "checkmark"
+			}]
+			x: -6.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["19E03C4C4DDCF1EB"]
+			id: "7793DE9CDE610487"
+			rewards: [{
+				auto: "invisible"
+				id: "42C58F91C76B6EDB"
+				table_id: 5377784884941002967L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7ACDED5564E71952"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3BE807DE7FC2F74F"]
+			id: "1F8938EAD5CA7218"
+			rewards: [{
+				auto: "invisible"
+				id: "4F35D04BA0869E56"
+				table_id: 7173308041734169035L
+				type: "random"
+			}]
+			tasks: [{
+				id: "053A46B5269EF0DF"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1F8938EAD5CA7218"]
+			id: "6387BB9AF9EACA6A"
+			rewards: [{
+				auto: "invisible"
+				id: "48D598F938A6BCDD"
+				table_id: 7025289977639606598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "250E39F746777665"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["71536576A968BF2C"]
+			id: "0288EF7D660EE6B9"
+			rewards: [{
+				auto: "invisible"
+				id: "5C0C0CDFA68DC093"
+				table_id: 2747297760836137255L
+				type: "random"
+			}]
+			tasks: [{
+				id: "45D46F59B3976E7A"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0288EF7D660EE6B9"]
+			id: "3C865D455C83692A"
+			rewards: [{
+				auto: "invisible"
+				id: "0BD2A13739C98DC0"
+				table_id: 6743365823369530029L
+				type: "random"
+			}]
+			tasks: [{
+				id: "77B37D2D73AD666C"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["32AB293C6270B15F"]
+			id: "4ACB756BCA1D4957"
+			rewards: [{
+				auto: "invisible"
+				id: "6E192665A3F6AE87"
+				table_id: 8529766989602228642L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1DA152B5EE6D5B50"
+				type: "checkmark"
+			}]
+			x: -6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4ACB756BCA1D4957"]
+			id: "121C4D6E427B8FED"
+			rewards: [{
+				auto: "invisible"
+				id: "52B25F93AFCD4B3E"
+				table_id: 8973994719875728965L
+				type: "random"
+			}]
+			tasks: [{
+				id: "369895AFBBF33CBB"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["55FB15BEB6E99AE6"]
+			id: "3B8F628D57C7006B"
+			rewards: [{
+				auto: "invisible"
+				id: "24E4F6BF379FC303"
+				table_id: 5788912654870221312L
+				type: "random"
+			}]
+			tasks: [{
+				id: "47042C99EDC61474"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3B8F628D57C7006B"]
+			id: "02453CF060573C84"
+			rewards: [{
+				auto: "invisible"
+				id: "5F158C815C8AA685"
+				table_id: 6952792193146090516L
+				type: "random"
+			}]
+			tasks: [{
+				id: "456917088CA7E622"
+				type: "checkmark"
+			}]
+			x: -6.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7B80DA436A4A052C"]
+			id: "2013766BE13E45AE"
+			rewards: [{
+				auto: "invisible"
+				id: "4677EEE562891F23"
+				table_id: 6120007926127477333L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4E9F29EF9355284E"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2013766BE13E45AE"]
+			id: "4B3444C0764F9857"
+			rewards: [{
+				auto: "invisible"
+				id: "1EEE2857C460AC61"
+				table_id: 5169499913089575425L
+				type: "random"
+			}]
+			tasks: [{
+				id: "34B5DD68862ABAB2"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["589F7597B6EB8B69"]
+			id: "6F55FB2BF49BD33F"
+			rewards: [{
+				auto: "invisible"
+				id: "52265AE8AC3F633E"
+				table_id: 6456891225467467699L
+				type: "random"
+			}]
+			tasks: [{
+				id: "084FAC1FE22D32E3"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6F55FB2BF49BD33F"]
+			id: "368F62C523B16AD8"
+			rewards: [{
+				auto: "invisible"
+				id: "6CFD2741146685A5"
+				table_id: 1176500055585277255L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2A27C3A6ACC2F08C"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["6BB13260284B7F75"]
+			id: "0575C940C3066168"
+			rewards: [{
+				auto: "invisible"
+				id: "2B0AE2F4FDB74A9F"
+				table_id: 7520883516455424L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4D931A8C8BCA5093"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0575C940C3066168"]
+			id: "09DEB398C58659DA"
+			rewards: [{
+				auto: "invisible"
+				id: "32BF1BC392B485D1"
+				table_id: 5975117177958698983L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5890EEA0AEA1957A"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["59C567C4E5CB651F"]
+			id: "5E49CB5079EB7B7F"
+			rewards: [{
+				auto: "invisible"
+				id: "736F7E70838BA43E"
+				table_id: 5837303775552119306L
+				type: "random"
+			}]
+			tasks: [{
+				id: "07A5260A1E6962E7"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5E49CB5079EB7B7F"]
+			id: "73D6F870CDEA5BDF"
+			rewards: [{
+				auto: "invisible"
+				id: "2C5145BA3009846B"
+				table_id: 1728227330955632677L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5B421E50203BBF23"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7211FF9E85614E0B"]
+			id: "75D89698FD32563D"
+			rewards: [{
+				auto: "invisible"
+				id: "4BAD6010F4D968E0"
+				table_id: 6330096958809093656L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1D24AE303C6A6FA0"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["75D89698FD32563D"]
+			id: "7BD6CE0A8159726F"
+			rewards: [{
+				auto: "invisible"
+				id: "1F2BAEB2F5F3EA0F"
+				table_id: 576696100113271320L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7507513DA426EDF1"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6381CCBEF4B78A44"]
+			id: "2FB189A245CF2EE9"
+			rewards: [{
+				auto: "invisible"
+				id: "2DCE7203895102DD"
+				table_id: 2217653614347415765L
+				type: "random"
+			}]
+			tasks: [{
+				id: "54668FA3CB274689"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2FB189A245CF2EE9"]
+			id: "62DC79607D222564"
+			rewards: [{
+				auto: "invisible"
+				id: "0744DE5AE67FAB5E"
+				table_id: 8467696027776843872L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2FC8C88BA1601260"
+				type: "checkmark"
+			}]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2A2DC9AF8E40D8E0"]
+			id: "3DC82DBD9FF2B422"
+			rewards: [{
+				auto: "invisible"
+				id: "42B4DCD6EA062DD7"
+				table_id: 5813672610284077047L
+				type: "random"
+			}]
+			tasks: [{
+				id: "273D8BDD359EA6EC"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3DC82DBD9FF2B422"]
+			id: "09F2E24154982150"
+			rewards: [{
+				auto: "invisible"
+				id: "44D3BF697154AE6C"
+				table_id: 7276810051136640280L
+				type: "random"
+			}]
+			tasks: [{
+				id: "537DCC4469E8AC2C"
+				type: "checkmark"
+			}]
+			x: 11.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["31526B71C9A9A848"]
+			id: "23265BC31F5AD4E7"
+			rewards: [{
+				auto: "invisible"
+				id: "1A76EA34275E3421"
+				table_id: 7398471095041769220L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2CDEE1F3EB5721F6"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["23265BC31F5AD4E7"]
+			id: "0D9DDE63F174C936"
+			rewards: [{
+				auto: "invisible"
+				id: "32DBD5E288B906E8"
+				table_id: 4594837041201113814L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0704686BB666F919"
+				type: "checkmark"
+			}]
+			x: 11.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["30F6FC03485AD4DA"]
+			id: "258AF32B68FEA28A"
+			rewards: [{
+				auto: "invisible"
+				id: "572E198393D4C31B"
+				table_id: 7373149929450374126L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4EAA29A8274F4789"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["258AF32B68FEA28A"]
+			id: "3D7719DF98647F62"
+			rewards: [{
+				auto: "invisible"
+				id: "72308506E2F2E98E"
+				table_id: 3991224347167332150L
+				type: "random"
+			}]
+			tasks: [{
+				id: "510C6EDC3685E64A"
+				type: "checkmark"
+			}]
+			x: 9.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4258678344754B75"]
+			id: "4B33D4652781B1FA"
+			rewards: [{
+				auto: "invisible"
+				id: "48603051E033E6DF"
+				table_id: 6473505284476997283L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7A09C3C753B311DC"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4B33D4652781B1FA"]
+			id: "005654A5243B3640"
+			rewards: [{
+				auto: "invisible"
+				id: "3F4FCBDDBEC30659"
+				table_id: 789601219327533562L
+				type: "random"
+			}]
+			tasks: [{
+				id: "743F97C1CC8A1A5E"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["050E2667D249798F"]
+			id: "53A079ABBFEE1375"
+			rewards: [{
+				auto: "invisible"
+				id: "5D2D9F95BAC423DB"
+				table_id: 2784973461067607258L
+				type: "random"
+			}]
+			tasks: [{
+				id: "78119E634ED9909F"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["53A079ABBFEE1375"]
+			id: "4401CE04A0F1D2D3"
+			rewards: [{
+				auto: "invisible"
+				id: "29FA107408F66B0D"
+				table_id: 8789815656383459911L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2ADCDDCC88C1A419"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["7D7EF639E7DA246E"]
+			id: "6034E5E4627F76DD"
+			rewards: [{
+				auto: "invisible"
+				id: "0E646B25BBC23CFB"
+				table_id: 410846543418710376L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3B2A68F8C56B22C3"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6034E5E4627F76DD"]
+			id: "33A854B9CBDDC14C"
+			rewards: [{
+				auto: "invisible"
+				id: "53934A0168F0C388"
+				table_id: 4050278569553438396L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E32310EEEDC7344"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["09D292A63D5BF0F6"]
+			id: "088637AA18DF3557"
+			rewards: [{
+				auto: "invisible"
+				id: "3756D952751690BC"
+				table_id: 4020857584493075987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3A4AAE3012B5F4F0"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["088637AA18DF3557"]
+			id: "48BCD411EC7B7612"
+			rewards: [{
+				auto: "invisible"
+				id: "477CA31C799E358D"
+				table_id: 4702906707108954677L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0604B7FC7BCB075C"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["5BC1EEC7B897CA6A"]
+			id: "7738252D9295FA61"
+			rewards: [{
+				auto: "invisible"
+				id: "32A40742E4F869E1"
+				table_id: 5299940978622418002L
+				type: "random"
+			}]
+			tasks: [{
+				id: "005AC83EBA214538"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7738252D9295FA61"]
+			id: "268C6F38646FAF72"
+			rewards: [{
+				auto: "invisible"
+				id: "211F7EB25D75047B"
+				table_id: 1739527260826359438L
+				type: "random"
+			}]
+			tasks: [{
+				id: "035E85359D481FDC"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: -9.0d
+		}
+	]
+}

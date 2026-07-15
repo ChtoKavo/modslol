@@ -1,0 +1,14 @@
+{
+	id: "6652B0CBD49603EE"
+	loot_size: 1
+	order_index: 114
+	rewards: [
+		{ id: "42C5819F0A5D90DE", item: { components: { "minecraft:damage": 16383, "minecraft:enchantments": { levels: { "apothic_enchanting:life_mending": 3, "minecraft:vanishing_curse": 1 } }, "minecraft:repair_cost": 1, "tiered:tiered_modifier": "tiered:bows/broken" }, count: 1, id: "launchers_and_arrows:rainshot_bow" } }
+		{
+			command: "/attribute @s combat_roll:count modifier add 1 -1 add_value"
+			id: "284404521AEC9DDA"
+			permission_level: 2
+			type: "command"
+		}
+	]
+}

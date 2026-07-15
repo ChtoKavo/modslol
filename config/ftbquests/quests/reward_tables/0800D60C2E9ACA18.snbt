@@ -1,0 +1,15 @@
+{
+	id: "0800D60C2E9ACA18"
+	loot_size: 1
+	order_index: 120
+	rewards: [
+		{ id: "2D36519ACA28992D", item: { count: 1, id: "tiered:armorers_hammer" } }
+		{
+			command: "/summon irons_spellbooks:black_hole ~ ~-20 ~ {Radius:5000.0f,Damage:10.0f,Duration:1200}"
+			id: "2C115BD07FFC6F6D"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

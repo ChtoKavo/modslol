@@ -1,0 +1,153 @@
+{
+	id: "415ED141D9D6C3E2"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{
+			id: "5886AA5D580B6826"
+			item: {
+				components: {
+					"minecraft:stored_enchantments": {
+						levels: {
+							"minecraft:protection": 12
+						}
+					}
+				}
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "5DE5C6E62F5C202E"
+			item: {
+				count: 1
+				id: "irons_spellbooks:upgrade_orb"
+			}
+			weight: 70.0f
+		}
+		{
+			id: "17F2AC85A0E644C9"
+			item: {
+				count: 1
+				id: "irons_spellbooks:mana_upgrade_orb"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "7CD4CA2A6A483A7D"
+			item: {
+				count: 1
+				id: "irons_spellbooks:cooldown_upgrade_orb"
+			}
+			weight: 25.0f
+		}
+		{
+			id: "0D566F4B0CA18DFC"
+			item: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			weight: 100.0f
+		}
+		{
+			id: "0303BE191AA60806"
+			item: {
+				components: {
+					"minecraft:stored_enchantments": {
+						levels: {
+							"minecraft:mending": 1
+						}
+					}
+				}
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "5ED52A7854C25015"
+			item: {
+				count: 1
+				id: "tiered:armorers_hammer"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "152EFB50E968EBA8"
+			item: {
+				count: 1
+				id: "skyarena:crimson_key"
+			}
+			weight: 35.0f
+		}
+		{ id: "4F36E304256C55DF", item: { count: 1, id: "skyarena:ender_key" } }
+		{
+			id: "10EDB1EE0DB2FA17"
+			item: {
+				components: {
+					"tiered:tiered_modifier": "tiered:standard_armors/legendary"
+				}
+				count: 1
+				id: "cataclysm:cursium_chestplate"
+			}
+			weight: 30.0f
+		}
+		{
+			command: "/puffish_skills points add @s puffish_skills:skilltree 1"
+			id: "7683A968B01E9EF9"
+			permission_level: 2
+			type: "command"
+			weight: 80.0f
+		}
+		{
+			command: "/xp add @s 5 levels"
+			id: "21DA08474282873A"
+			permission_level: 2
+			type: "command"
+			weight: 90.0f
+		}
+		{
+			count: 8
+			id: "11C3FE8E96C152E8"
+			item: {
+				count: 1
+				id: "ends_delight:steamed_dragon_egg"
+			}
+			weight: 95.0f
+		}
+		{
+			id: "5D9A56C8ECDCA80D"
+			item: {
+				components: {
+					"tiered:tiered_modifier": "tiered:melee_weapons/legendary"
+				}
+				count: 1
+				id: "iceandfire:dragonsteel_lightning_sword"
+			}
+			weight: 40.0f
+		}
+		{
+			id: "39C576A3A7E16743"
+			item: {
+				components: {
+					"tiered:tiered_modifier": "tiered:bows/legendary"
+				}
+				count: 1
+				id: "launchers_and_arrows:multishot_bow"
+			}
+			weight: 40.0f
+		}
+		{
+			id: "070E4753C4D57566"
+			item: {
+				components: {
+					"tiered:tiered_modifier": "tiered:staffs/legendary"
+				}
+				count: 1
+				id: "irons_spellbooks:artificer_cane"
+			}
+			weight: 40.0f
+		}
+	]
+}

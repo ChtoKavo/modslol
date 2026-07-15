@@ -1,0 +1,34 @@
+{
+	hide_tooltip: true
+	id: "44E7279E0A509137"
+	loot_size: 1
+	order_index: 23
+	rewards: [
+		{
+			auto: "invisible"
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "1FB514FA20EFF838"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "2D5655988B9CFD9D"
+			item: {
+				count: 1
+				id: "mynethersdelight:roast_stuffed_hoglin"
+			}
+			weight: 25.0f
+		}
+		{
+			auto: "invisible"
+			command: "/effect give @s minecraft:instant_damage 1 1"
+			id: "45BB2D90519C0546"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

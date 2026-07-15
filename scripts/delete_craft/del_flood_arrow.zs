@@ -1,0 +1,1 @@
+craftingTable.remove(<item:launchers_and_arrows:flood_arrow>);

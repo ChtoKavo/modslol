@@ -1,0 +1,22 @@
+{
+	id: "2DA5C49C88EA9B03"
+	loot_size: 1
+	order_index: 69
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "67EFCBCBF1ECE68C"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "5B704076BBAF02E7", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:unbreaking": 10 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{
+			command: "/summon bosses_of_mass_destruction:gauntlet"
+			id: "5029342ED1FE45A3"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

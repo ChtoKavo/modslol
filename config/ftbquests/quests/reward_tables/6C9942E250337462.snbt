@@ -1,0 +1,29 @@
+{
+	id: "6C9942E250337462"
+	loot_size: 1
+	order_index: 55
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "1A4CF5449CDA0EFE"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			count: 5
+			id: "0F2817C58614AB97"
+			item: {
+				count: 1
+				id: "iceandfire:dragonsteel_ice_ingot"
+			}
+		}
+		{
+			command: "/summon iceandfire:hydra"
+			id: "32BCE17DE9E7D188"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

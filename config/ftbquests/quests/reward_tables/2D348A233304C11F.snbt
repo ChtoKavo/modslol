@@ -1,0 +1,34 @@
+{
+	hide_tooltip: true
+	id: "2D348A233304C11F"
+	loot_size: 1
+	order_index: 29
+	rewards: [
+		{
+			auto: "invisible"
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "6269688D92EBD7EA"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			count: 3
+			id: "7CE2C788172F49A9"
+			item: {
+				count: 1
+				id: "ends_delight:steamed_dragon_egg"
+			}
+			weight: 25.0f
+		}
+		{
+			command: "/summon minecraft:piglin_brute"
+			id: "11D865EC6E479E0A"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

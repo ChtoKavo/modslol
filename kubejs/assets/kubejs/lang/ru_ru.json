@@ -1,0 +1,8 @@
+{
+  "spell.kubejs.nature_nourishment": "Насыщение",
+  "spell.kubejs.nature_nourishment.guide": "Позволяет за счёт маны утолить часть голода и получить насыщение.",
+  "spell.kubejs.mass_fire_resistance": "Огнестойкость",
+  "spell.kubejs.mass_fire_resistance.guide": "Окружает заклинателя и его ближайших союзников магическим пламенем, дарующим иммунитет к огню и лаве.",
+  "spell.kubejs.thunder_storm": "Грозовой Шторм",
+  "spell.kubejs.thunder_storm.guide": "Вызывает непрерывный поток медленно летящих электрических сфер, которые поражают врагов молниями при контакте."
+}

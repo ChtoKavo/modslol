@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"enigmaticlegacyplus:cosmic_heart"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enigmaticlegacyplus:desolation_ring","components":{"enigmaticlegacyplus:eldritch_timer":1.0}},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,22 @@
+{
+	id: "15B4762770D72097"
+	loot_size: 1
+	order_index: 86
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "18D45FDCF0398BBE"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "3C96C3A0AA134F73", item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 28.0d, id: "minecraft:1763385285847", operation: "add_value", slot: "head", type: "minecraft:generic.armor" }, { amount: 8.0d, id: "minecraft:1763385285848", operation: "add_value", slot: "head", type: "minecraft:generic.armor_toughness" }, { amount: 0.1d, id: "minecraft:1763385285849", operation: "add_multiplied_total", slot: "head", type: "minecraft:generic.attack_damage" }, { amount: 0.1d, id: "minecraft:1763385285850", operation: "add_multiplied_total", slot: "head", type: "apothic_attributes:arrow_damage" }, { amount: 0.1d, id: "minecraft:1763385285851", operation: "add_multiplied_total", slot: "head", type: "irons_spellbooks:spell_power" }, { amount: 200.0d, id: "minecraft:1763385285852", operation: "add_value", slot: "head", type: "irons_spellbooks:max_mana" } ] }, "minecraft:custom_name": "{\"extra\":[{\"bold\":true,\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Шлем Хаоса\"}],\"text\":\"\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Данный шлем защитит своего владельца от всех опасностей этого мира...\"}],\"text\":\"\"}", "\"\"", "{\"extra\":[{\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Предмет Абсолютного Хаоса\"}],\"text\":\"\"}" ], "minecraft:max_damage": 4096, "minecraft:rarity": "epic", "tiered:tiered_modifier": "tiered:standard_armors/common" }, count: 1, id: "crystal_chronicles:rogue_helmet" } }
+		{
+			command: "/execute summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut summon mowziesmobs:ferrous_wroughtnaut run summon mowziesmobs:ferrous_wroughtnaut"
+			id: "12C8887CD2C36DD1"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

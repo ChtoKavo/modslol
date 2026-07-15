@@ -1,0 +1,153 @@
+{
+	id: "16DE175059FEF040"
+	loot_size: 1
+	order_index: 48
+	rewards: [
+		{
+			id: "344232900DE188D6"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:bone_heart"
+			}
+			weight: 90.0f
+		}
+		{
+			count: 5
+			id: "2A82998689DF6BC3"
+			item: {
+				count: 1
+				id: "minecraft:wind_charge"
+			}
+			weight: 100.0f
+		}
+		{
+			id: "0F36416896D3301C"
+			item: {
+				count: 1
+				id: "supplementaries:bomb"
+			}
+			weight: 80.0f
+		}
+		{
+			count: 3
+			id: "71708A7E1B4EC9DA"
+			item: {
+				count: 1
+				id: "minecraft:fire_charge"
+			}
+			weight: 95.0f
+		}
+		{
+			id: "4600F42C30902025"
+			item: {
+				count: 1
+				id: "amendments:dragon_charge"
+			}
+			weight: 85.0f
+		}
+		{
+			id: "51BE994B50A826F5"
+			item: {
+				count: 1
+				id: "clavis:lock_pick"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "162E17F52E74AF71"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:dark_atrium"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "6007CC6C4D171B5C"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			weight: 30.0f
+		}
+		{
+			id: "5C54678D2ED6B73F"
+			item: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "1FD629001A48CB8E"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:death_totem"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "0B1C2B499594A07E"
+			item: {
+				count: 1
+				id: "endermanoverhaul:ancient_pearl"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "3B54DB99573B3B95"
+			item: {
+				count: 1
+				id: "iceandfire:rotten_egg"
+			}
+			weight: 40.0f
+		}
+		{
+			id: "68E331DFB00E6EA9"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:elixirof_ice_barrier"
+			}
+			weight: 25.0f
+		}
+		{
+			id: "10113F74182F388B"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:elixirof_wither_resistance"
+			}
+			weight: 60.0f
+		}
+		{
+			id: "6995E9AA57AED4A9"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:potion_of_rampage"
+			}
+			weight: 55.0f
+		}
+		{
+			id: "3F3328CBE9223846"
+			item: {
+				count: 1
+				id: "ironchest:wood_to_iron_chest_upgrade"
+			}
+			weight: 75.0f
+		}
+		{
+			id: "3EA4B627D2EB04AD"
+			item: {
+				count: 1
+				id: "ironchest:iron_to_gold_chest_upgrade"
+			}
+			weight: 45.0f
+		}
+		{
+			id: "6B871A412F2D6858"
+			item: {
+				count: 1
+				id: "ironchest:gold_to_diamond_chest_upgrade"
+			}
+			weight: 10.0f
+		}
+	]
+}

@@ -1,0 +1,15 @@
+{
+	id: "75834CAC69A00060"
+	loot_size: 1
+	order_index: 118
+	rewards: [
+		{ id: "16BFB447A521F54D", item: { count: 1, id: "enigmaticlegacyplus:cosmic_cake" } }
+		{
+			command: "/execute summon minecraft:end_crystal summon minecraft:end_crystal summon minecraft:end_crystal run summon cataclysm:void_howitzer ~ ~8 ~"
+			id: "4AE971D7062DA828"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

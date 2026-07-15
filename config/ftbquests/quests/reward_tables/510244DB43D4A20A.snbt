@@ -1,0 +1,15 @@
+{
+	id: "510244DB43D4A20A"
+	loot_size: 1
+	order_index: 104
+	rewards: [
+		{ id: "6E89680D31F7B58B", item: { count: 1, id: "waystones:waystone" } }
+		{
+			command: "/summon irons_spellbooks:necromancer ~ ~ ~ {active_effects:[{id:\"irons_spellbooks:abyssal_shroud\",amplifier:0b,duration:999999}]}"
+			id: "0B7C76F28FFDE9F2"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

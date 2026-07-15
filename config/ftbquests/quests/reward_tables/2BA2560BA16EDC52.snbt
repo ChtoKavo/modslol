@@ -1,0 +1,146 @@
+{
+	id: "2BA2560BA16EDC52"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{
+			id: "0AD2429271E40BEA"
+			item: {
+				components: {
+					"tiered:tiered_modifier": "tiered:melee_weapons/extraterrestrial"
+				}
+				count: 1
+				id: "minecraft:wooden_sword"
+			}
+			weight: 90.0f
+		}
+		{ id: "21F87D0CDCBF0828", item: { count: 1, id: "minecraft:mace" } }
+		{
+			id: "4EE5EC6E7966A269"
+			item: {
+				count: 1
+				id: "simplyswords:netherite_greataxe"
+			}
+			weight: 35.0f
+		}
+		{
+			id: "690CA01D84BBC08A"
+			item: {
+				count: 1
+				id: "simplyswords:runic_claymore"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "5A366A753DF96B7A"
+			item: {
+				count: 1
+				id: "irons_spellbooks:keeper_flamberge"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "1373E7E372C0C6F8"
+			item: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [{
+							id: "irons_spellbooks:raise_hell"
+							index: 0
+							level: 3
+							locked: 1b
+						}]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 1b
+					}
+				}
+				count: 1
+				id: "irons_spellbooks:hellrazor"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "2F00388E1E184F27"
+			item: {
+				count: 1
+				id: "iceandfire:dragonbone_sword_ice"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "626B4364CA83ACC8"
+			item: {
+				components: {
+					"tiered:tiered_modifier": "tiered:melee_weapons/epic"
+				}
+				count: 1
+				id: "create_ironworks:brass_sword"
+			}
+			weight: 80.0f
+		}
+		{
+			id: "273EBCB1ED57D15A"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:frostbitten_blade"
+			}
+			weight: 40.0f
+		}
+		{
+			id: "65AF79843516F076"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:sharpened_dark_metal_sword"
+			}
+			weight: 100.0f
+		}
+		{
+			id: "39610601727795CA"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:spider_bite_sword"
+			}
+			weight: 30.0f
+		}
+		{
+			id: "371DD2BA69CECA16"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:skullbreaker_hammer"
+			}
+			weight: 5.0f
+		}
+		{
+			id: "42B90DFA98C3469F"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:intoxicating_dagger"
+			}
+			weight: 70.0f
+		}
+		{
+			id: "35E4F46F958FAE73"
+			item: {
+				components: {
+					"minecraft:stored_enchantments": {
+						levels: {
+							"minecraft:sharpness": 5
+						}
+					}
+				}
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "69002AD795E3F45C"
+			item: {
+				count: 1
+				id: "tiered:weaponsmiths_hammer"
+			}
+			weight: 2.0f
+		}
+	]
+}

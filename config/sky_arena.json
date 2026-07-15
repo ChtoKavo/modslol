@@ -1,0 +1,783 @@
+{
+  "arenas": {
+    "sky_arena": {
+      "mobSpawnRadius": 20,
+      "spawnDistanceFromPlayer": 10,
+      "battleLossDistance": 30,
+      "mobTeleportDistance": 25,
+      "mobGriefingProtectionRadius": 30,
+      "fullProtectionRadius": 30,
+      "bossBarHideRadius": 30,
+      "mobCostRatio": 15,
+      "allowDifficultyReset": true,
+      "allowWaterAndAirSpawn": false,
+      "individualPlayerStats": true,
+      "setNight": false,
+      "setRain": true,
+      "disableMobItemDrop": true,
+      "startingPoints": 250,
+      "startingStatMultiplier": 1.0,
+      "difficultyLevelRanges": [
+        {
+          "range": [1, 10],
+          "pointsIncrease": 50,
+          "statMultiplierIncrease": 0.01,
+          "rewardLootTable": "skyarena:battle_rewards/forest_key",
+          "rewardCount": 1,
+          "mobGroupsUsed": ["common"]
+        },
+        {
+          "range": [11, 25],
+          "pointsIncrease": 75,
+          "statMultiplierIncrease": 0.015,
+          "rewardLootTable": "skyarena:battle_rewards/ice_key",
+          "rewardCount": 1,
+          "mobGroupsUsed": ["common", "elite"]
+        },
+        {
+          "range": [26, 50],
+          "pointsIncrease": 100,
+          "statMultiplierIncrease": 0.02,
+          "rewardLootTable": "skyarena:battle_rewards/desert_key",
+          "rewardCount": 1,
+          "mobGroupsUsed": ["common", "elite", "minibosses"]
+        },
+        {
+          "range": [51, 75],
+          "pointsIncrease": 125,
+          "statMultiplierIncrease": 0.025,
+          "rewardLootTable": "skyarena:battle_rewards/crimson_key",
+          "rewardCount": 1,
+          "mobGroupsUsed": ["common", "elite", "minibosses", "bosses"]
+        },
+        {
+          "range": [76, 100],
+          "pointsIncrease": 150,
+          "statMultiplierIncrease": 0.03,
+          "rewardLootTable": "skyarena:battle_rewards/ender_key",
+          "rewardCount": 1,
+          "mobGroupsUsed": ["common", "elite", "minibosses", "bosses", "super_bosses"]
+        },
+        {
+          "range": [101, 99999],
+          "pointsIncrease": 175,
+          "statMultiplierIncrease": 0.035,
+          "rewardLootTable": "skyarena:battle_rewards/ender_key",
+          "rewardCount": 2,
+          "mobGroupsUsed": ["common","elite", "minibosses", "bosses", "super_bosses"]
+        }
+      ],
+      "mobGroups": {
+        "common": {
+          "squadSpawnChance": 0.5,
+          "squadSpawnSize": 5,
+          "statMultiplierCoefficient": 1.0,
+          "mobSpawnChance": 1,
+          "mobValues": {
+            "minecraft:silverfish": 10,
+            "minecraft:zombie": 20,
+            "minecraft:slime": 20,
+            "minecraft:magma_cube": 25,
+            "minecraft:husk": 25,
+            "minecraft:skeleton": 20,
+            "minecraft:bogged": 30,
+            "minecraft:creeper": 40,
+            "minecraft:witch": 40,
+            "minecraft:pillager": 30,
+            "minecraft:stray": 35,
+            "minecraft:zombified_piglin": 35,
+            "minecraft:breeze": 50,
+            "minecraft:wither_skeleton": 45,
+            "minecraft:vindicator": 60,
+            "minecraft:zoglin": 55,
+            "born_in_chaos_v1:maggot": 5,
+            "born_in_chaos_v1:baby_skeleton": 10,
+            "born_in_chaos_v1:baby_spider": 10,
+            "born_in_chaos_v1:bone_imp": 20,
+            "born_in_chaos_v1:decrepit_skeleton": 15,
+            "born_in_chaos_v1:corpse_fly": 10,
+            "born_in_chaos_v1:diamond_termite": 20,
+            "born_in_chaos_v1:bloody_gadfly": 25,
+            "born_in_chaos_v1:decaying_zombie": 30,
+            "born_in_chaos_v1:dread_hound": 25,
+            "born_in_chaos_v1:zombie_fisherman": 25,
+            "born_in_chaos_v1:siamese_skeletons": 25,
+            "born_in_chaos_v1:barrel_zombie": 35,
+            "born_in_chaos_v1:zombie_lumberjack": 35,
+            "born_in_chaos_v1:skeleton_demoman": 35,
+            "born_in_chaos_v1:bonescaller": 40,
+            "born_in_chaos_v1:door_knight": 50,
+            "born_in_chaos_v1:spirit_guide": 45,
+            "born_in_chaos_v1:scarlet_persecutor": 45,
+            "born_in_chaos_v1:dark_vortex": 60,
+            "born_in_chaos_v1:zombie_clown": 55,
+            "born_in_chaos_v1:swarmer": 70,
+            "born_in_chaos_v1:spiritof_chaos": 90,
+            "born_in_chaos_v1:phantom_creeper": 70,
+            "born_in_chaos_v1:krampus_henchman": 50,
+            "born_in_chaos_v1:thornshell_crab": 35,
+            "irons_spellbooks:catacombs_zombie": 30,
+            "irons_spellbooks:summoned_claymore": 60,
+            "irons_spellbooks:summoned_sword": 60,
+            "irons_spellbooks:summoned_rapier": 60,
+            "irons_spellbooks:necromancer": 60,
+            "cataclysm:endermaptera": 15,
+            "cataclysm:urchinkin": 20,
+            "cataclysm:draugr": 30,
+            "cataclysm:elite_draugr": 50,
+            "cataclysm:royal_draugr": 80,
+            "cataclysm:the_watcher": 40,
+            "cataclysm:deepling_angler": 45,
+            "cataclysm:koboleton": 45,
+            "cataclysm:deepling": 50,
+            "cataclysm:deepling_priest": 70,
+            "cataclysm:deepling_warlock": 70,
+            "cataclysm:cindaria": 75,
+            "cataclysm:drowned_host": 50,
+            "mowziesmobs:naga": 100,
+            "takesapillage:archer": 30,
+            "takesapillage:skirmisher": 40,
+            "block_factorys_bosses:soul_skeleton": 30,
+            "block_factorys_bosses:soul_knight_wither_skeleton": 60,
+            "block_factorys_bosses:dragon_guard_sword": 40,
+            "block_factorys_bosses:flaming_skeleton_guard_sword": 50,
+            "block_factorys_bosses:flaming_skeleton_guard_fireball": 60
+          }
+        },
+        "elite": {
+          "squadSpawnChance": 0.35,
+          "squadSpawnSize": 3,
+          "statMultiplierCoefficient": 1.0,
+          "mobSpawnChance": 1,
+          "mobValues": {
+            "minecraft:evoker": 70,
+            "minecraft:ravager": 130,
+            "minecraft:piglin_brute": 100,
+            "minecraft:phantom": 100,
+            "born_in_chaos_v1:felsteed": 80,
+            "born_in_chaos_v1:fallen_chaos_knight": 80,
+            "born_in_chaos_v1:zombie_bruiser": 80,
+            "born_in_chaos_v1:skeleton_thrasher": 100,
+            "born_in_chaos_v1:nightmare_stalker": 150,
+            "born_in_chaos_v1:supreme_bonescaller": 200,
+            "cataclysm:deepling_brute": 100,
+            "cataclysm:hippocamtus": 200,
+            "cataclysm:ignited_berserker": 150,
+            "cataclysm:coral_golem": 200,
+            "cataclysm:ignited_revenant": 500,
+            "mowziesmobs:bluff": 90,
+            "irons_spellbooks:citadel_keeper": 200,
+            "irons_spellbooks:archevoker": 150,
+            "irons_spellbooks:cryomancer": 150,
+            "irons_spellbooks:pyromancer": 150,
+            "irons_spellbooks:apothecarist": 150,
+            "irons_spellbooks:priest": 150,
+            "irons_spellbooks:cultist": 150,
+            "takesapillage:legioner": 60
+          }
+        },
+        "minibosses": {
+          "squadSpawnChance": 0.35,
+          "squadSpawnSize": 2,
+          "statMultiplierCoefficient": 1.0,
+          "mobSpawnChance": 1,
+          "mobValues": {
+            "born_in_chaos_v1:mother_spider": 200,
+            "born_in_chaos_v1:dire_hound_leader": 250,
+            "born_in_chaos_v1:lifestealer_true_form": 400,
+            "born_in_chaos_v1:missioner": 300,
+            "born_in_chaos_v1:krampus": 800,
+            "irons_spellbooks:ice_spider": 250,
+            "mutantmonsters:mutant_zombie": 200,
+            "mutantmonsters:mutant_skeleton": 250,
+            "mutantmonsters:mutant_enderman": 300,
+            "cataclysm:coralssus": 250,
+            "cataclysm:amethyst_crab": 400,
+            "cataclysm:wadjet": 250,
+            "cataclysm:the_prowler": 500,
+            "cataclysm:kobolediator": 300,
+            "fdbosses:fire_malkuth_warrior": 800,
+            "fdbosses:ice_malkuth_warrior": 800
+          }
+        },
+        "bosses": {
+          "squadSpawnChance": 0.0,
+          "squadSpawnSize": 1,
+          "statMultiplierCoefficient": 1.0,
+          "mobSpawnChance": 0.75,
+          "mobValues": {
+            "minecraft:warden": 1000,
+            "minecraft:wither": 1000,
+            "irons_spellbooks:dead_king": 1500,
+            "cataclysm:ancient_remnant": 2500,
+            "cataclysm:netherite_monstrosity": 3000,
+            "cataclysm:the_harbinger": 3500,
+            "cataclysm:aptrgangr": 3000,
+            "cataclysm:clawdian": 4000,
+            "cataclysm:ender_golem": 5000,
+            "mowziesmobs:ferrous_wroughtnaut": 2000,
+            "mowziesmobs:frostmaw": 2000,
+            "mowziesmobs:umvuthi": 2000
+          }
+        },
+        "super_bosses": {
+          "squadSpawnChance": 0.0,
+          "squadSpawnSize": 1,
+          "statMultiplierCoefficient": 1.0,
+          "mobSpawnChance": 0.75,
+          "mobValues": {
+            "irons_spellbooks:fire_boss": 3500,
+            "bosses_of_mass_destruction:gauntlet": 4000,
+            "gametechbcs_spellbooks:hard_dead_king": 4500,
+            "cataclysm:ignis": 5000,
+            "cataclysm:maledictus": 6000,
+            "cataclysm:scylla": 7000,
+            "cataclysm:ender_guardian": 8000
+          }
+        }
+      }
+    },
+    "ice_arena": {
+      "mobSpawnRadius": 36,
+      "spawnDistanceFromPlayer": 15,
+      "battleLossDistance": 50,
+      "mobTeleportDistance": 45,
+      "mobGriefingProtectionRadius": 50,
+      "fullProtectionRadius": 50,
+      "bossBarHideRadius": 50,
+      "mobCostRatio": 15,
+      "allowDifficultyReset": true,
+      "allowWaterAndAirSpawn": false,
+      "individualPlayerStats": true,
+      "setNight": false,
+      "setRain": true,
+      "disableMobItemDrop": true,
+      "startingPoints": 250,
+      "startingStatMultiplier": 1.0,
+      "difficultyLevelRanges": [
+        {
+          "range": [1, 10],
+          "pointsIncrease": 50,
+          "statMultiplierIncrease": 0.01,
+          "rewardLootTable": "skyarena:battle_rewards/forest_key",
+          "rewardCount": 1,
+          "mobGroupsUsed": ["common"]
+        },
+        {
+          "range": [11, 25],
+          "pointsIncrease": 75,
+          "statMultiplierIncrease": 0.015,
+          "rewardLootTable": "skyarena:battle_rewards/ice_key",
+          "rewardCount": 1,
+          "mobGroupsUsed": ["common", "elite"]
+        },
+        {
+          "range": [26, 50],
+          "pointsIncrease": 100,
+          "statMultiplierIncrease": 0.02,
+          "rewardLootTable": "skyarena:battle_rewards/desert_key",
+          "rewardCount": 1,
+          "mobGroupsUsed": ["common", "elite", "minibosses"]
+        },
+        {
+          "range": [51, 75],
+          "pointsIncrease": 125,
+          "statMultiplierIncrease": 0.025,
+          "rewardLootTable": "skyarena:battle_rewards/crimson_key",
+          "rewardCount": 1,
+          "mobGroupsUsed": ["common", "elite", "minibosses", "bosses"]
+        },
+        {
+          "range": [76, 100],
+          "pointsIncrease": 150,
+          "statMultiplierIncrease": 0.03,
+          "rewardLootTable": "skyarena:battle_rewards/ender_key",
+          "rewardCount": 1,
+          "mobGroupsUsed": ["common", "elite", "minibosses", "bosses", "super_bosses"]
+        },
+        {
+          "range": [101, 99999],
+          "pointsIncrease": 175,
+          "statMultiplierIncrease": 0.035,
+          "rewardLootTable": "skyarena:battle_rewards/ender_key",
+          "rewardCount": 2,
+          "mobGroupsUsed": ["common","elite", "minibosses", "bosses", "super_bosses"]
+        }
+      ],
+      "mobGroups": {
+        "common": {
+          "squadSpawnChance": 0.5,
+          "squadSpawnSize": 5,
+          "statMultiplierCoefficient": 1.0,
+          "mobSpawnChance": 1,
+          "mobValues": {
+            "minecraft:silverfish": 10,
+            "minecraft:zombie": 20,
+            "minecraft:slime": 20,
+            "minecraft:magma_cube": 25,
+            "minecraft:husk": 25,
+            "minecraft:skeleton": 20,
+            "minecraft:bogged": 30,
+            "minecraft:creeper": 40,
+            "minecraft:witch": 40,
+            "minecraft:pillager": 30,
+            "minecraft:stray": 35,
+            "minecraft:zombified_piglin": 35,
+            "minecraft:breeze": 50,
+            "minecraft:wither_skeleton": 45,
+            "minecraft:vindicator": 60,
+            "minecraft:zoglin": 55,
+            "born_in_chaos_v1:maggot": 5,
+            "born_in_chaos_v1:baby_skeleton": 10,
+            "born_in_chaos_v1:baby_spider": 10,
+            "born_in_chaos_v1:bone_imp": 20,
+            "born_in_chaos_v1:decrepit_skeleton": 15,
+            "born_in_chaos_v1:corpse_fly": 10,
+            "born_in_chaos_v1:diamond_termite": 20,
+            "born_in_chaos_v1:bloody_gadfly": 25,
+            "born_in_chaos_v1:decaying_zombie": 30,
+            "born_in_chaos_v1:dread_hound": 25,
+            "born_in_chaos_v1:zombie_fisherman": 25,
+            "born_in_chaos_v1:siamese_skeletons": 25,
+            "born_in_chaos_v1:barrel_zombie": 35,
+            "born_in_chaos_v1:zombie_lumberjack": 35,
+            "born_in_chaos_v1:skeleton_demoman": 35,
+            "born_in_chaos_v1:bonescaller": 40,
+            "born_in_chaos_v1:door_knight": 50,
+            "born_in_chaos_v1:spirit_guide": 45,
+            "born_in_chaos_v1:scarlet_persecutor": 45,
+            "born_in_chaos_v1:dark_vortex": 60,
+            "born_in_chaos_v1:zombie_clown": 55,
+            "born_in_chaos_v1:swarmer": 70,
+            "born_in_chaos_v1:spiritof_chaos": 90,
+            "born_in_chaos_v1:phantom_creeper": 70,
+            "born_in_chaos_v1:krampus_henchman": 50,
+            "born_in_chaos_v1:thornshell_crab": 35,
+            "irons_spellbooks:catacombs_zombie": 30,
+            "irons_spellbooks:summoned_claymore": 60,
+            "irons_spellbooks:summoned_sword": 60,
+            "irons_spellbooks:summoned_rapier": 60,
+            "irons_spellbooks:necromancer": 60,
+            "cataclysm:endermaptera": 15,
+            "cataclysm:urchinkin": 20,
+            "cataclysm:draugr": 30,
+            "cataclysm:elite_draugr": 50,
+            "cataclysm:royal_draugr": 80,
+            "cataclysm:the_watcher": 40,
+            "cataclysm:deepling_angler": 45,
+            "cataclysm:koboleton": 45,
+            "cataclysm:deepling": 50,
+            "cataclysm:deepling_priest": 70,
+            "cataclysm:deepling_warlock": 70,
+            "cataclysm:cindaria": 75,
+            "cataclysm:drowned_host": 50,
+            "mowziesmobs:naga": 100,
+            "takesapillage:archer": 30,
+            "takesapillage:skirmisher": 40,
+            "block_factorys_bosses:soul_skeleton": 30,
+            "block_factorys_bosses:soul_knight_wither_skeleton": 60,
+            "block_factorys_bosses:dragon_guard_sword": 40,
+            "block_factorys_bosses:flaming_skeleton_guard_sword": 50,
+            "block_factorys_bosses:flaming_skeleton_guard_fireball": 60
+          }
+        },
+        "elite": {
+          "squadSpawnChance": 0.35,
+          "squadSpawnSize": 3,
+          "statMultiplierCoefficient": 1.0,
+          "mobSpawnChance": 1,
+          "mobValues": {
+            "minecraft:evoker": 70,
+            "minecraft:ravager": 130,
+            "minecraft:piglin_brute": 100,
+            "minecraft:phantom": 100,
+            "born_in_chaos_v1:felsteed": 80,
+            "born_in_chaos_v1:fallen_chaos_knight": 80,
+            "born_in_chaos_v1:zombie_bruiser": 80,
+            "born_in_chaos_v1:skeleton_thrasher": 100,
+            "born_in_chaos_v1:nightmare_stalker": 150,
+            "born_in_chaos_v1:supreme_bonescaller": 200,
+            "cataclysm:deepling_brute": 100,
+            "cataclysm:hippocamtus": 200,
+            "cataclysm:ignited_berserker": 150,
+            "cataclysm:coral_golem": 200,
+            "cataclysm:ignited_revenant": 500,
+            "mowziesmobs:bluff": 90,
+            "irons_spellbooks:citadel_keeper": 200,
+            "irons_spellbooks:archevoker": 150,
+            "irons_spellbooks:cryomancer": 150,
+            "irons_spellbooks:pyromancer": 150,
+            "irons_spellbooks:apothecarist": 150,
+            "irons_spellbooks:priest": 150,
+            "irons_spellbooks:cultist": 150,
+            "takesapillage:legioner": 60
+          }
+        },
+        "minibosses": {
+          "squadSpawnChance": 0.35,
+          "squadSpawnSize": 2,
+          "statMultiplierCoefficient": 1.0,
+          "mobSpawnChance": 1,
+          "mobValues": {
+            "born_in_chaos_v1:mother_spider": 200,
+            "born_in_chaos_v1:dire_hound_leader": 250,
+            "born_in_chaos_v1:lifestealer_true_form": 400,
+            "born_in_chaos_v1:missioner": 300,
+            "born_in_chaos_v1:krampus": 800,
+            "irons_spellbooks:ice_spider": 250,
+            "mutantmonsters:mutant_zombie": 200,
+            "mutantmonsters:mutant_skeleton": 250,
+            "mutantmonsters:mutant_enderman": 300,
+            "cataclysm:coralssus": 250,
+            "cataclysm:amethyst_crab": 400,
+            "cataclysm:wadjet": 250,
+            "cataclysm:the_prowler": 500,
+            "cataclysm:kobolediator": 300,
+            "fdbosses:fire_malkuth_warrior": 800,
+            "fdbosses:ice_malkuth_warrior": 800
+          }
+        },
+        "bosses": {
+          "squadSpawnChance": 0.0,
+          "squadSpawnSize": 1,
+          "statMultiplierCoefficient": 1.0,
+          "mobSpawnChance": 0.75,
+          "mobValues": {
+            "minecraft:warden": 1000,
+            "minecraft:wither": 1000,
+            "irons_spellbooks:dead_king": 1500,
+            "cataclysm:ancient_remnant": 2500,
+            "cataclysm:netherite_monstrosity": 3000,
+            "cataclysm:the_harbinger": 3500,
+            "cataclysm:aptrgangr": 3000,
+            "cataclysm:clawdian": 4000,
+            "cataclysm:ender_golem": 5000,
+            "mowziesmobs:ferrous_wroughtnaut": 2000,
+            "mowziesmobs:frostmaw": 2000,
+            "mowziesmobs:umvuthi": 2000
+          }
+        },
+        "super_bosses": {
+          "squadSpawnChance": 0.0,
+          "squadSpawnSize": 1,
+          "statMultiplierCoefficient": 1.0,
+          "mobSpawnChance": 0.75,
+          "mobValues": {
+            "irons_spellbooks:fire_boss": 3500,
+            "bosses_of_mass_destruction:gauntlet": 4000,
+            "gametechbcs_spellbooks:hard_dead_king": 4500,
+            "cataclysm:ignis": 5000,
+            "cataclysm:maledictus": 6000,
+            "cataclysm:scylla": 7000,
+            "cataclysm:ender_guardian": 8000
+          }
+        }
+      }
+    },
+    "additional_unused_mobs": {
+      "mobSpawnRadius": 36,
+      "spawnDistanceFromPlayer": 18,
+      "battleLossDistance": 60,
+      "mobTeleportDistance": 50,
+      "mobGriefingProtectionRadius": 0,
+      "fullProtectionRadius": 0,
+      "bossBarHideRadius": 60,
+      "mobCostRatio": 20,
+      "allowDifficultyReset": true,
+      "allowWaterAndAirSpawn": false,
+      "individualPlayerStats": true,
+      "setNight": true,
+      "setRain": false,
+      "disableMobItemDrop": true,
+      "startingPoints": 500,
+      "startingStatMultiplier": 1.0,
+      "difficultyLevelRanges": [
+        {
+          "range": [1, 9999],
+          "pointsIncrease": 100,
+          "statMultiplierIncrease": 0.05,
+          "rewardLootTable": "skyarena:battle_rewards/ice_key",
+          "rewardCount": 1,
+          "mobGroupsUsed": ["common", "elite", "minibosses", "bosses"]
+        }
+      ],
+      "mobGroups": {
+        "common": {
+          "squadSpawnChance": 0.5,
+          "squadSpawnSize": 5,
+          "statMultiplierCoefficient": 1.0,
+          "mobSpawnChance": 1,
+          "mobValues": {
+
+          }
+        },
+        "elite": {
+          "squadSpawnChance": 0.35,
+          "squadSpawnSize": 3,
+          "statMultiplierCoefficient": 1.0,
+          "mobSpawnChance": 1,
+          "mobValues": {
+
+          }
+        },
+        "minibosses": {
+          "squadSpawnChance": 0.35,
+          "squadSpawnSize": 2,
+          "statMultiplierCoefficient": 1.0,
+          "mobSpawnChance": 1,
+          "mobValues": {
+            "luminous_beasts:tree_ent": 200,
+            "luminous_beasts:hermit_king": 210,
+            "luminous_beasts:mummy": 210,
+            "luminous_beasts:yeti": 210,
+            "luminous_beasts:witch_doctor": 230,
+            "luminous_beasts:bone_stalker": 240,
+            "luminous_beasts:piglin_executioner": 250,
+            "luminous_beasts:phoenixbird": 300,
+            "luminous_beasts:horseless_headsman": 350,
+            "luminousworld:treant": 200,
+            "luminousworld:king_crab": 210,
+            "luminousworld:mummy": 210,
+            "luminousworld:yeti": 210,
+            "luminousworld:witch_doctor": 230,
+            "luminousworld:bone_stalker": 240,
+            "luminousworld:pheonix": 300,
+            "legendary_monsters:ambusher": 70,
+            "legendary_monsters:chorusling": 60,
+            "legendary_monsters:dune_sentinel": 250,
+            "legendary_monsters:endersent": 270,
+            "legendary_monsters:frostbitten_golem": 250,
+            "legendary_monsters:guard": 90,
+            "legendary_monsters:haunted_guard": 50,
+            "legendary_monsters:haunted_knight": 60,
+            "legendary_monsters:hovering_hurricane": 70,
+            "legendary_monsters:knights_armor": 90,
+            "legendary_monsters:lava_eater": 250,
+            "legendary_monsters:mossy_golem": 100,
+            "legendary_monsters:posessed_paladin": 260,
+            "legendary_monsters:shulker_mimic": 260,
+            "legendary_monsters:skeletosaurus": 270,
+            "legendary_monsters:warped_fungussus": 130,
+            "legendary_monsters:overgrown_colossus": 300,
+            "legendary_monsters:withered_abomination": 270
+          }
+        },
+        "bosses": {
+          "squadSpawnChance": 0.0,
+          "squadSpawnSize": 1,
+          "statMultiplierCoefficient": 0.75,
+          "mobSpawnChance": 0.5,
+          "mobValues": {
+
+          }
+        }
+      }
+    }
+  },
+  "keys": {
+    "skyarena:forest_key": [
+      "minecraft:chests/abandoned_mineshaft",
+      "minecraft:chests/ruined_portal",
+      "minecraft:chests/buried_treasure",
+      "minecraft:chests/desert_pyramid",
+      "minecraft:chests/chest_level_1",
+      "minecraft:chests/jungle_temple",
+      "minecraft:chests/pillager_outpost",
+      "minecraft:chests/illager_mansion/smithing_room",
+      "minecraft:chests/shipwreck_treasure",
+      "minecraft:chests/simple_dungeon",
+      "minecraft:chests/stronghold/generic",
+      "minecraft:chests/stronghold/nether_portal",
+      "minecraft:chests/village/village_armorer",
+      "minecraft:chests/village/village_temple",
+      "dungeons_arise:chests/kisegi_sanctuary/kisegi_sanctuary_normal",
+      "dungeons_arise:chests/mechanical_nest/mechanical_nest_supply",
+      "nova_structures:chests/bunker_altar",
+      "nova_structures:chests/end_castle/treasure_lighthouse",
+      "nova_structures:chests/illager_hideout_raw_ores",
+      "irons_spellbooks:chests/ice_spider_den/dungeon",
+      "nova_structures:chests/shrine/combat_treasure_1",
+      "nova_structures:chests/toxic_lair/toxic_vault",
+      "adventuredungeons:chests/bygone_pot_food1",
+      "adventuredungeons:chests/coldlair/coldlair_chest_miner1",
+      "adventuredungeons:chests/murkydungeon/murky_chest_reward",
+      "alshanex_familiars:chests/origin_island/workshop/stone",
+      "u_sea:ship/iron",
+      "u_sea:ship/gold",
+      "mss:rare",
+      "mss:cathedral_rare",
+      "betterdeserttemples:chests/storage",
+      "kaisyn:outpost/common/food",
+      "realmrpg_skeletons:blocks/corrupted_skeleton",
+      "dungeons_arise:chests/bandit_village/bandit_village_normal",
+      "dungeons_arise:chests/mining_system/mining_system_barrels",
+      "nova_structures:chests/jungle_ruins/jungle_ruins_main_temple_wild",
+      "nova_structures:chests/stray_fort_tresure",
+      "nova_structures:chests/toxic_lair/kitchen",
+      "takesapillage:chests/bastille/church"
+
+    ],
+    "skyarena:ice_key": [
+      "minecraft:chests/illager_mansion/evoker_chest",
+      "minecraft:chests/woodland_mansion",
+      "minecraft:chests/chest_level_2",
+      "minecraft:chests/chest_level_3",
+      "minecraft:chests/nether_bridge",
+      "minecraft:chests/bastion_bridge",
+      "dungeons_arise:chests/bandit_towers/bandit_towers_normal",
+      "alshanex_familiars:chests/origin_island/workshop/scrolls",
+      "dungeons_arise:chests/infested_temple/infested_temple_top_treasure",
+      "dungeons_arise:chests/infested_temple/infested_temple_vault_ominous",
+      "dungeons_arise:chests/mechanical_nest/mechanical_nest_equipment",
+      "dungeons_arise_seven_seas:chests/corsair_corvette/corsair_corvette_treasure",
+      "dungeons_arise_seven_seas:chests/pirate_junk/pirate_junk_normal",
+      "dungeons_arise_seven_seas:chests/small_yacht/small_yacht_treasure",
+      "nova_structures:chests/illager_hideout_heart_loot",
+      "nova_structures:chests/illager_hideout_lesser_tresure",
+      "irons_spellbooks:chests/ice_spider_den/basement",
+      "irons_spellbooks:chests/ice_spider_den/tower",
+      "artifacts:chests/campsite_barrel/ores",
+      "irons_spellbooks:entities/pyromancer",
+      "irons_spellbooks:entities/priest",
+      "irons_spellbooks:entities/cryomancer",
+      "irons_spellbooks:entities/archevoker",
+      "irons_spellbooks:entities/apothecarist",
+      "irons_spellbooks:entities/cultist",
+      "born_in_chaos_v1:entities/supreme_bonescaller_stage_2",
+      "realmrpg_skeletons:blocks/dragon_burnt_skeleton",
+      "aquaculture:box/neptunes_bounty",
+      "lavafishing:box/prometheus_bounty",
+      "stellarity:end_city/ship_treasure",
+      "dungeons_arise:chests/mushroom_mines/mushroom_mines_treasure",
+      "dungeons_arise:chests/keep_kayra/keep_kayra_treasure",
+      "dungeons_arise:chests/keep_kayra/keep_kayra_garden_treasure"
+    ],
+    "skyarena:desert_key": [
+      "minecraft:chests/ancient_city",
+      "minecraft:chests/bastion_hoglin_stable",
+      "minecraft:chests/bastion_other",
+      "irons_spellbooks:chests/catacombs/coffin_loot",
+      "irons_spellbooks:chests/catacombs/crypt_loot",
+      "irons_spellbooks:chests/generic_magic_treasure",
+      "irons_spellbooks:chests/citadel/rampart_chest",
+      "nova_structures:chests/toxic_lair/toxic_boss_vault",
+      "dungeons_arise:chests/aviary/aviary_barrels",
+      "dungeons_arise:chests/bandit_towers/bandit_towers_treasure",
+      "alshanex_familiars:chests/origin_island/workshop/rings",
+      "hopo:chests/portal/piglin_ruin",
+      "nova_structures:chests/toxic_lair/toxic_ominous_vault",
+      "nova_structures:chests/trident_trial_monument/ttm_boss_vault_trident",
+      "nova_structures:chests/trident_trial_monument/ttm_boss_vault_heart",
+      "nova_structures:chests/lone_citadel/c_vault_boss",
+      "dungeons_arise:chests/kisegi_sanctuary/kisegi_sanctuary_vault_ominous_treasure",
+      "dungeons_arise:chests/foundry/foundry_lava_pit",
+      "dungeons_arise:chests/heavenly_rider/heavenly_rider_treasure",
+      "dungeons_arise:chests/mechanical_nest/mechanical_nest_treasure",
+      "nova_structures:chests/shrine/vault_shrine_ominous",
+      "nova_structures:chests/piglin_donjon/vault_piglin_donjon",
+      "born_in_chaos_v1:entities/lifestealer_true_form",
+      "nova_structures:chests/hamlet/hamlet",
+      "alshanex_familiars:chests/graveyard/treasure",
+      "alshanex_familiars:chests/summoner_lab/treasure"
+    ],
+    "skyarena:crimson_key": [
+      "minecraft:chests/bastion_treasure",
+      "minecraft:chests/end_city_treasure",
+      "dungeons_arise:chests/aviary/aviary_normal",
+      "dungeons_arise:chests/aviary/aviary_treasure",
+      "dungeons_arise:chests/foundry/foundry_normal",
+      "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_treasure",
+      "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_treasure",
+      "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_treasure",
+      "nova_structures:chests/end_castle/vault_galleon",
+      "irons_spellbooks:entities/dead_king",
+      "bosses_of_mass_destruction:entities/lich",
+      "cataclysm:entities/ancient_remnant",
+      "bosses_of_mass_destruction:entities/void_blossom",
+      "cataclysm:entities/the_harbinger",
+      "born_in_chaos_v1:entities/lord_pumpkinhead_head",
+      "dungeons_arise:chests/scorched_mines/scorched_mines_treasure",
+      "dungeons_arise:chests/shiraz_palace/shiraz_palace_treasure",
+      "dungeons_arise:chests/shiraz_palace/shiraz_palace_elite",
+      "dungeons_arise:chests/shiraz_palace/shiraz_palace_normal",
+      "alshanex_familiars:chests/end_laboratory/treasure",
+      "mns:chests/treasure"
+    ],
+    "skyarena:ender_key": [
+      "dungeons_arise:chests/foundry/foundry_treasure",
+      "irons_spellbooks:chests/citadel/citadel_vault",
+      "irons_spellbooks:entities/fire_boss",
+      "cataclysm:entities/the_leviathan",
+      "fdbosses:entities/chesed",
+      "cataclysm:entities/ignis",
+      "cataclysm:entities/maledictus",
+      "cataclysm:entities/scylla",
+      "mes:mega_ship_treasure",
+      "apothic_enchanting:blocks/endshelf",
+      "iceandfire:blocks/dragonsteel_fire_block",
+      "iceandfire:blocks/dragonsteel_ice_block",
+      "iceandfire:blocks/dragonsteel_lightning_block",
+      "gametechbcs_spellbooks:entities/hard_dead_king"
+    ]
+  },
+  "trophies": {
+    "oak_trophy": {
+      "cooldown": 1200,
+      "effects": {
+        "minecraft:night_vision": {
+          "duration": 300,
+          "amplifier": 0
+        }
+      }
+    },
+    "stone_trophy": {
+      "cooldown": 1200,
+      "effects": {
+        "minecraft:absorption": {
+          "duration": 300,
+          "amplifier": 4
+        }
+      }
+    },
+    "iron_trophy": {
+      "cooldown": 1200,
+      "effects": {
+        "born_in_chaos_v1:light_rampage": {
+          "duration": 300,
+          "amplifier": 0
+        }
+      }
+    },
+    "gold_trophy": {
+      "cooldown": 1200,
+      "effects": {
+        "minecraft:resistance": {
+          "duration": 300,
+          "amplifier": 0
+        }
+      }
+    },
+    "diamond_trophy": {
+      "cooldown": 1200,
+      "effects": {
+        "born_in_chaos_v1:stimulation": {
+          "duration": 300,
+          "amplifier": 0
+        },
+        "born_in_chaos_v1:dark_ward": {
+          "duration": 300,
+          "amplifier": 0
+        }
+      }
+    },
+    "netherite_trophy": {
+      "cooldown": 1200,
+      "effects": {
+        "born_in_chaos_v1:obsession": {
+          "duration": 300,
+          "amplifier": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+	id: "64FC6C2FF3FDD518"
+	loot_size: 1
+	order_index: 117
+	rewards: [
+		{ id: "0E75FCCFA83BACD0", item: { count: 1, id: "quest_items:supercooled_core" } }
+		{
+			command: "/curios remove charm @s 1"
+			id: "60AF1E4336914AB8"
+			permission_level: 2
+			type: "command"
+		}
+	]
+}

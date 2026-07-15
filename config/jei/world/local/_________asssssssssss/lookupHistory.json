@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"hybrid-aquatic:anglerfish"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"hybrid-aquatic:snailfish"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

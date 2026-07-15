@@ -1,0 +1,22 @@
+{
+	id: "3CA23F2670C51F28"
+	loot_size: 1
+	order_index: 76
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "1B7EFF3CE27C4F91"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "10D38EF13F896C6A", item: { components: { "simplyswords:gem_power": { has_nether_power: 1b, has_runic_power: 1b, nether_power: "simplyswords:empty_power", runic_power: "simplyswords:empty_power" }, "tiered:tiered_modifier": "tiered:melee_weapons/legendary" }, count: 1, id: "simplyswords:caelestis" } }
+		{
+			command: "/execute summon born_in_chaos_v1:krampus summon born_in_chaos_v1:spiritof_chaos summon born_in_chaos_v1:lifestealer summon born_in_chaos_v1:nightmare_stalker summon born_in_chaos_v1:spiritof_chaos summon born_in_chaos_v1:missioner summon born_in_chaos_v1:skeleton_thrasher summon born_in_chaos_v1:spiritof_chaos summon born_in_chaos_v1:supreme_bonescaller summon born_in_chaos_v1:mother_spider summon born_in_chaos_v1:swarmer summon born_in_chaos_v1:spiritof_chaos summon born_in_chaos_v1:spiritof_chaos run summon born_in_chaos_v1:spiritof_chaos"
+			id: "795D7A5F2363C430"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

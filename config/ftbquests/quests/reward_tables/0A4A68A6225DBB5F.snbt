@@ -1,0 +1,32 @@
+{
+	hide_tooltip: true
+	id: "0A4A68A6225DBB5F"
+	loot_size: 1
+	order_index: 39
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "79FED63334E2118A"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			command: "/xp set @s 0 levels"
+			id: "77248D5C000CFE21"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			command: "/xp add @s 20 levels"
+			id: "24F4C800D47E1DB2"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

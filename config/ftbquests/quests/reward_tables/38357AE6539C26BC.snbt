@@ -1,0 +1,22 @@
+{
+	id: "38357AE6539C26BC"
+	loot_size: 1
+	order_index: 126
+	rewards: [
+		{
+			command: "/curios replace ring 2 @s with enigmaticlegacyplus:cursed_ring 64"
+			id: "738F552B5C103B64"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			count: 7
+			id: "4FDBD3E800B84D09"
+			item: {
+				count: 1
+				id: "skyarena:ender_key"
+			}
+		}
+	]
+}

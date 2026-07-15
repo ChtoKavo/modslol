@@ -1,0 +1,66 @@
+{
+	"lichConfig": {
+		"eternalNighttime": true,
+		"experienceDrop": 2000,
+		"idleHealingPerTick": 0.0,
+		"health": 300.0,
+		"missile": {
+			"mobEffectId": "minecraft:slowness",
+			"mobEffectDuration": 100,
+			"mobEffectAmplifier": 1,
+			"damage": 9.0
+		},
+		"comet": {
+			"explosionStrength": 3.0
+		},
+		"summonMechanic": {
+			"isEnabled": true,
+			"entitiesThatCountToSummonCounter": [
+				"minecraft:skeleton",
+				"minecraft:giant",
+				"minecraft:phantom",
+				"minecraft:zoglin",
+				"minecraft:zombified_piglin",
+				"minecraft:wither_skeleton",
+				"minecraft:husk",
+				"minecraft:skeleton_horse",
+				"minecraft:stray",
+				"minecraft:zombie_horse",
+				"minecraft:zombie",
+				"minecraft:drowned",
+				"minecraft:wither",
+				"minecraft:zombie_villager"
+			],
+			"numEntitiesKilledToDropSoulStar": 999999
+		}
+	},
+	"obsidilithConfig": {
+		"health": 10000.0,
+		"armor": 24.0,
+		"attack": 75.0,
+		"idleHealingPerTick": 1.0,
+		"experienceDrop": 5000,
+		"spawnPillarOnDeath": true,
+		"anvilAttackExplosionStrength": 10.0
+	},
+	"gauntletConfig": {
+		"health": 2000.0,
+		"armor": 24.0,
+		"attack": 25.0,
+		"idleHealingPerTick": 0.5,
+		"experienceDrop": 4000,
+		"spawnAncientDebrisOnDeath": true,
+		"energizedPunchExplosionSize": 6.0,
+		"normalPunchExplosionMultiplier": 2.0
+	},
+	"voidBlossomConfig": {
+		"health": 1000.0,
+		"armor": 20.0,
+		"attack": 20.0,
+		"idleHealingPerTick": 0.5,
+		"experienceDrop": 3000
+	},
+	"generalConfig": {
+		"tableOfElevationRadius": 3
+	}
+}

@@ -1,0 +1,15 @@
+{
+	id: "1EC6B0366E09F0D5"
+	loot_size: 1
+	order_index: 119
+	rewards: [
+		{ id: "53F3F89DDBA3BFB2", item: { components: { "irons_jewelry:jewelry_data": { parts: { "irons_jewelry:chain_rhinestone": "irons_spellbooks:pyrium", "irons_jewelry:gem_rhinestone_a": "irons_jewelry:lapis", "irons_jewelry:gem_rhinestone_b": "irons_jewelry:lapis", "irons_jewelry:gem_rhinestone_c": "irons_jewelry:lapis" }, pattern: "irons_jewelry:rhinestone_amulet" }, "minecraft:item_name": "\"Лазуритовое хрустальный амулет\"" }, count: 1, id: "irons_jewelry:necklace" } }
+		{
+			command: "/execute summon cataclysm:ignited_revenant summon cataclysm:ignited_revenant summon cataclysm:ignited_revenant summon cataclysm:ignited_revenant summon cataclysm:ignited_revenant summon cataclysm:ignited_revenant run summon cataclysm:ignited_revenant"
+			id: "0C9931FA042EE64D"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

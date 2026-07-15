@@ -1,0 +1,22 @@
+{
+	id: "52EBE16A73900FE7"
+	loot_size: 1
+	order_index: 105
+	rewards: [
+		{
+			count: 2
+			id: "45BD6C3D8A14E939"
+			item: {
+				count: 1
+				id: "skyarena:crimson_key"
+			}
+		}
+		{
+			command: "/summon mutantmonsters:mutant_zombie ~ ~ ~ {active_effects:[{id:\"invisibility\",amplifier:0b,duration:999999}]}"
+			id: "4187571DAB02613D"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

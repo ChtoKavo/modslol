@@ -1,0 +1,15 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"launchers_and_arrows:freezing_arrow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"launchers_and_arrows:reverberating_arrow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"launchers_and_arrows:lightning_arrow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"launchers_and_arrows:homing_arrow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enigmaticlegacyplus:desolation_ring","components":{"enigmaticlegacyplus:eldritch_timer":0.0}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enigmaticlegacyplus:chaos_elytra","components":{"enigmaticlegacyplus:eldritch_timer":0.0}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enigmaticlegacyplus:the_twist"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enigmaticlegacyplus:the_infinitum","components":{"enigmaticlegacyplus:eldritch_timer":0.0}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enigmaticlegacyplus:eldritch_amulet","components":{"enigmaticlegacyplus:eldritch_timer":0.0}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enigmaticlegacyplus:abyssal_heart"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enigmaticlegacyplus:earth_heart_fragment"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enigmaticlegacyplus:abyssal_heart","components":{"enigmaticlegacyplus:taintable":true,"enigmaticlegacyplus:eldritch_timer":1.0}},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,30 @@
+{
+	hide_tooltip: true
+	id: "6EA828599A70609A"
+	loot_size: 1
+	order_index: 18
+	rewards: [
+		{
+			count: 64
+			id: "73103733E8C6DB34"
+			item: {
+				count: 1
+				id: "create:experience_nugget"
+			}
+		}
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "7530E8BF860E8C76"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/effect give @s minecraft:hunger 10 255"
+			id: "74992F1327AB7D5F"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

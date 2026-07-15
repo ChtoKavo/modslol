@@ -1,0 +1,22 @@
+{
+	id: "638CB5A87C04A1CB"
+	loot_size: 1
+	order_index: 101
+	rewards: [
+		{
+			command: "/execute summon born_in_chaos_v1:maggot summon born_in_chaos_v1:maggot summon born_in_chaos_v1:maggot summon born_in_chaos_v1:corpse_fly summon born_in_chaos_v1:corpse_fly summon born_in_chaos_v1:corpse_fly summon born_in_chaos_v1:corpse_fly summon born_in_chaos_v1:maggot summon born_in_chaos_v1:maggot summon born_in_chaos_v1:bloody_gadfly summon born_in_chaos_v1:bloody_gadfly summon born_in_chaos_v1:bloody_gadfly summon born_in_chaos_v1:bloody_gadfly summon born_in_chaos_v1:bloody_gadfly summon born_in_chaos_v1:bloody_gadfly summon born_in_chaos_v1:maggot summon born_in_chaos_v1:maggot summon born_in_chaos_v1:corpse_fly summon born_in_chaos_v1:corpse_fly run summon born_in_chaos_v1:corpse_fly"
+			id: "2FA59CF9B86D0970"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			count: 3
+			id: "5A4EF72FEAD805D9"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:potion_of_rampage"
+			}
+		}
+	]
+}

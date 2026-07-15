@@ -1,0 +1,266 @@
+{
+	id: "729CA066650D7B67"
+	loot_size: 1
+	order_index: 8
+	rewards: [
+		{
+			id: "5747860C12BE3484"
+			item: {
+				components: {
+					"relics:charge": 10
+					"relics:data": {
+						abilities: {
+							abilities: {
+								autophagy: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										feed: {
+											initialValue: 1.48379d
+										}
+									}
+								}
+								infusion: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 0
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										duration: {
+											initialValue: 2.14294d
+										}
+									}
+								}
+								marinade: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 0
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										duration: {
+											initialValue: 2.58863d
+										}
+									}
+								}
+								meat_bat: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 0
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										damage: {
+											initialValue: 0.86115d
+										}
+										stun: {
+											initialValue: 0.23029d
+										}
+									}
+								}
+								regeneration: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										cooldown: {
+											initialValue: 15.56785d
+										}
+										feed: {
+											initialValue: 1.64806d
+										}
+									}
+								}
+							}
+						}
+						leveling: {
+							experience: 0
+							level: 0
+							luck: 0
+							points: 0
+						}
+					}
+				}
+				count: 1
+				id: "relics:infinity_ham"
+			}
+			weight: 0.01f
+		}
+		{
+			id: "02513D91963DFD7B"
+			item: {
+				count: 1
+				id: "artifacts:everlasting_beef"
+			}
+			weight: 0.03f
+		}
+		{
+			command: "/effect give @s minecraft:hunger 10 255"
+			icon: {
+				id: "minecraft:rotten_flesh"
+			}
+			id: "24A9BF7C95E2EB58"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "3841CA5683CBFA7E"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:eternal_candy"
+			}
+			weight: 0.02f
+		}
+		{
+			count: 8
+			id: "2B3F3C2E3FA0C6FB"
+			item: {
+				count: 1
+				id: "minersdelight:baked_cave_carrot"
+			}
+			weight: 75.0f
+		}
+		{
+			id: "297566C170A81CB5"
+			item: {
+				count: 1
+				id: "minersdelight:stuffed_squid"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "38083E27819B5BBD"
+			item: {
+				count: 1
+				id: "mynethersdelight:roast_stuffed_hoglin"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 5
+			id: "1B9473DAAF560331"
+			item: {
+				count: 1
+				id: "crabbersdelight:squid_kebab"
+			}
+			weight: 80.0f
+		}
+		{
+			id: "63EE4207B46FEB3C"
+			item: {
+				count: 1
+				id: "minersdelight:glazed_arachnid_limbs"
+			}
+			weight: 60.0f
+		}
+		{
+			count: 4
+			id: "710C88437C49BF85"
+			item: {
+				count: 1
+				id: "mynethersdelight:hotdog_with_mixed_salad"
+			}
+			weight: 100.0f
+		}
+		{
+			id: "3D452C162911366C"
+			item: {
+				count: 1
+				id: "oceansdelight:guardian_soup"
+			}
+			weight: 30.0f
+		}
+		{
+			count: 5
+			id: "0D80D05BB52B6EBA"
+			item: {
+				count: 1
+				id: "mynethersdelight:crimson_stroganoff"
+			}
+			weight: 40.0f
+		}
+		{
+			count: 4
+			id: "7EA5F454C5CA1612"
+			item: {
+				count: 1
+				id: "mynethersdelight:chilidog"
+			}
+			weight: 70.0f
+		}
+		{
+			count: 8
+			id: "2E1B3DF8A59544C7"
+			item: {
+				count: 1
+				id: "farmersdelight:bacon_and_eggs"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "18B061ECF2B8C5EA"
+			item: {
+				count: 1
+				id: "delighto_flight:thunder_fruit_stew_block"
+			}
+			weight: 45.0f
+		}
+		{
+			count: 6
+			id: "71061221622893B7"
+			item: {
+				count: 1
+				id: "ends_delight:ender_bamboo_rice"
+			}
+			weight: 15.0f
+		}
+	]
+}

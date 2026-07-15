@@ -1,0 +1,15 @@
+{
+	id: "4AA1BADC315F98D7"
+	loot_size: 1
+	order_index: 97
+	rewards: [
+		{
+			command: "/summon born_in_chaos_v1:swarmer"
+			id: "374ED144E252E5F2"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "5E99686F29CF6AC3", item: { count: 1, id: "delighto_flight:mushroom_hotpot_block" } }
+	]
+}

@@ -1,0 +1,22 @@
+{
+	id: "6DFE05981735F598"
+	loot_size: 1
+	order_index: 61
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "0FCA683CAE590865"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "7A243DF14DE941EB", item: { components: { "tiered:tiered_modifier": "tiered:standard_armors/legendary" }, count: 1, id: "cataclysm:cursium_leggings" } }
+		{
+			command: "/summon bosses_of_mass_destruction:void_blossom ~ ~ ~ {Health:2500f,PersistenceRequired:1b,CustomName:'{\"text\":\"ЦВЕТОК ПУСТОТЫ ХАОСА\",\"color\":\"dark_purple\",\"bold\":true}',CustomNameVisible:1b,attributes:[{id:\"minecraft:generic.max_health\",base:2500}]}"
+			id: "72E48FBF9A71BE2B"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

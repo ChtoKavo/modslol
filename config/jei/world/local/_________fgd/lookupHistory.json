@@ -1,0 +1,10 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"hybrid-aquatic:sunfish"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"hybrid-aquatic:triggerfish"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"hybrid-aquatic:blue_spotted_stingray"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"hybrid-aquatic:needlefish"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"hybrid-aquatic:tuna"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"hybrid-aquatic:yeti_crab_claw"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"hybrid-aquatic:giant_green_anemone"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

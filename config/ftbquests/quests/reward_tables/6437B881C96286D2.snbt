@@ -1,0 +1,22 @@
+{
+	id: "6437B881C96286D2"
+	loot_size: 1
+	order_index: 68
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "029838D255FEADBB"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/summon amendments:medium_dragon_fireball"
+			id: "4CEF459F24F2505C"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "3FFA6F8F88CF01D1", item: { components: { "relics:data": { abilities: { abilities: { heart: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 10, research: { links: { }, researched: 1b }, stats: { amount: { initialValue: 4.0d } } } } }, leveling: { experience: 0, level: 10, luck: 0, points: 0 } } }, count: 1, id: "artifacts:crystal_heart" } }
+	]
+}

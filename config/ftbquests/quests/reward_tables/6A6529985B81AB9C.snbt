@@ -1,0 +1,170 @@
+{
+	id: "6A6529985B81AB9C"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			id: "4D7827EBAF0A0A36"
+			item: {
+				count: 1
+				id: "irons_spellbooks:common_ink"
+			}
+			weight: 100.0f
+		}
+		{
+			id: "5DB84EE6916D2D4D"
+			item: {
+				count: 1
+				id: "irons_spellbooks:uncommon_ink"
+			}
+			weight: 70.0f
+		}
+		{
+			id: "7993C9C54545D741"
+			item: {
+				count: 1
+				id: "irons_spellbooks:rare_ink"
+			}
+			weight: 30.0f
+		}
+		{
+			id: "14B8CB6E66ADC478"
+			item: {
+				count: 1
+				id: "irons_spellbooks:epic_ink"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "14BF6AB9914C24EF"
+			item: {
+				count: 1
+				id: "irons_spellbooks:legendary_ink"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "194EBC0F651C4A19"
+			item: {
+				count: 1
+				id: "irons_spellbooks:eldritch_manuscript"
+			}
+			weight: 5.0f
+		}
+		{
+			id: "3267B844FC279F02"
+			item: {
+				count: 1
+				id: "irons_spellbooks:lesser_spell_slot_upgrade"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "4AE0C0DC0A787568"
+			item: {
+				count: 1
+				id: "irons_spellbooks:upgrade_orb"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "53636253A669CC7C"
+			item: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [{
+							id: "irons_spellbooks:black_hole"
+							index: 0
+							level: 6
+							locked: 1b
+						}]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+				count: 1
+				id: "irons_spellbooks:scroll"
+			}
+			weight: 0.1f
+		}
+		{
+			id: "5C2E4B4E1BB8E671"
+			item: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [{
+							id: "irons_spellbooks:abyssal_shroud"
+							index: 0
+							level: 3
+							locked: 1b
+						}]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+				count: 1
+				id: "irons_spellbooks:scroll"
+			}
+			weight: 0.2f
+		}
+		{ id: "5F00971804F3CF84", item: { count: 1, id: "quest_items:tribal_totem" } }
+		{ id: "28D37805B139446C", item: { count: 1, id: "crystal_chronicles:hemalite_shard" } }
+		{ id: "7E12C1AA0F207FDE", item: { count: 1, id: "crystal_chronicles:voidstone_shard" } }
+		{ id: "085AF6099CCC75E9", item: { count: 1, id: "crystal_chronicles:divinite_shard" } }
+		{ id: "185E3C5F56498578", item: { count: 1, id: "crystal_chronicles:voltite_shard" } }
+		{ id: "01DEEE38F6BC24FF", item: { count: 1, id: "crystal_chronicles:floralite_shard" } }
+		{ id: "0020F423B6DFC3D6", item: { count: 1, id: "crystal_chronicles:volcanite_shard" } }
+		{ id: "78BBCD71293AAA25", item: { count: 1, id: "crystal_chronicles:ice_shard" } }
+		{
+			id: "6F12E46044F3C27E"
+			item: {
+				count: 1
+				id: "irons_spellbooks:magic_cloth"
+			}
+			weight: 50.0f
+		}
+		{
+			id: "0E6EF8F76282F670"
+			item: {
+				count: 1
+				id: "irons_spellbooks:blank_rune"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 2
+			id: "519EDD86A8AD8048"
+			item: {
+				count: 1
+				id: "irons_spellbooks:arcane_essence"
+			}
+			weight: 90.0f
+		}
+		{
+			id: "1D26DC7D50777E23"
+			item: {
+				count: 1
+				id: "irons_spellbooks:greater_oakskin_elixir"
+			}
+			weight: 25.0f
+		}
+		{
+			id: "5E445F5A24FC5E2A"
+			item: {
+				count: 1
+				id: "irons_spellbooks:greater_invisibility_elixir"
+			}
+			weight: 21.0f
+		}
+		{
+			id: "304B35874526775F"
+			item: {
+				count: 1
+				id: "irons_spellbooks:greater_evasion_elixir"
+			}
+			weight: 23.0f
+		}
+	]
+}

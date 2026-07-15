@@ -1,0 +1,192 @@
+{
+	id: "2206955850A1DF17"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			count: 5
+			id: "0F458D1D277D1C72"
+			item: {
+				count: 1
+				id: "minecraft:copper_ingot"
+			}
+			weight: 100.0f
+		}
+		{
+			count: 4
+			id: "2998C5E0BC4CC83E"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 90.0f
+		}
+		{
+			count: 2
+			id: "259FC6E8CFC6EE0F"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 60.0f
+		}
+		{
+			id: "385D315F70819365"
+			item: {
+				count: 1
+				id: "minecraft:ancient_debris"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "5EE0F8F091457520"
+			item: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "7F4326C388808D05"
+			item: {
+				count: 1
+				id: "irons_spellbooks:mithril_scrap"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "038412E2C586A0A9"
+			item: {
+				count: 1
+				id: "irons_spellbooks:mithril_ingot"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "3207E177D3A6A504"
+			item: {
+				count: 1
+				id: "irons_jewelry:ruby"
+			}
+			weight: 45.0f
+		}
+		{
+			id: "4A050B7D85ECEDE7"
+			item: {
+				count: 1
+				id: "irons_jewelry:sapphire"
+			}
+			weight: 42.0f
+		}
+		{
+			id: "2B460011CE42EBE8"
+			item: {
+				count: 1
+				id: "irons_jewelry:topaz"
+			}
+			weight: 47.0f
+		}
+		{
+			id: "32B40506ACCF38BC"
+			item: {
+				count: 1
+				id: "irons_jewelry:moonstone"
+			}
+			weight: 46.0f
+		}
+		{
+			id: "0902DC9283EA0045"
+			item: {
+				count: 1
+				id: "irons_jewelry:peridot"
+			}
+			weight: 48.0f
+		}
+		{
+			id: "757A06D6F599EFDF"
+			item: {
+				count: 1
+				id: "irons_jewelry:onyx"
+			}
+			weight: 43.0f
+		}
+		{
+			id: "11E78BFABED9A28E"
+			item: {
+				count: 1
+				id: "irons_jewelry:garnet"
+			}
+			weight: 44.0f
+		}
+		{
+			count: 4
+			id: "5943773203CC6273"
+			item: {
+				count: 1
+				id: "create_ironworks:tin_ingot"
+			}
+			weight: 95.0f
+		}
+		{
+			count: 2
+			id: "3581E08E4A615F33"
+			item: {
+				count: 1
+				id: "create_ironworks:bronze_ingot"
+			}
+			weight: 65.0f
+		}
+		{
+			id: "1E687D37037108B8"
+			item: {
+				count: 1
+				id: "create_ironworks:steel_ingot"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "78367CEFEFA2A5AB"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			weight: 50.0f
+		}
+		{
+			count: 3
+			id: "3B4F6CD431A80509"
+			item: {
+				count: 1
+				id: "create:zinc_ingot"
+			}
+			weight: 85.0f
+		}
+		{
+			count: 3
+			id: "7AB221313DCA5460"
+			item: {
+				count: 1
+				id: "occultism:silver_ingot"
+			}
+			weight: 70.0f
+		}
+		{
+			id: "249C5DAF20237246"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:dark_metal_ingot"
+			}
+			weight: 55.0f
+		}
+		{ id: "1110E14636E6E3D2", item: { count: 1, id: "irons_spellbooks:pyrium_ingot" } }
+		{
+			count: 3
+			id: "511298A6F7AC4205"
+			item: {
+				count: 1
+				id: "irons_spellbooks:arcane_ingot"
+			}
+			weight: 75.0f
+		}
+	]
+}

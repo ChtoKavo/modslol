@@ -1,0 +1,33 @@
+{
+	hide_tooltip: true
+	id: "79E62337CBDF763A"
+	loot_size: 1
+	order_index: 31
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "7904650BEE2FC127"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "75BB1D2CD77B1095"
+			item: {
+				count: 1
+				id: "irons_spellbooks:fireward_ring"
+			}
+			weight: 25.0f
+		}
+		{
+			auto: "invisible"
+			command: "/summon irons_spellbooks:black_hole"
+			id: "5B5F19C15CD18D1E"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

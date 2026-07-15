@@ -1,0 +1,15 @@
+{
+	id: "71BF9FCEFE7AEC18"
+	loot_size: 1
+	order_index: 98
+	rewards: [
+		{ id: "489E1FFAD5787478", item: { count: 1, id: "born_in_chaos_v1:stimulating_bomb" } }
+		{
+			command: "/playsound minecraft:entity.warden.emerge master @s ~ ~ ~ 10 1"
+			id: "3BB4C86B71DC025B"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

@@ -1,0 +1,22 @@
+{
+	id: "37CCF4AB70251E13"
+	loot_size: 1
+	order_index: 125
+	rewards: [
+		{
+			count: 64
+			id: "6E6CD04F0F22EBDD"
+			item: {
+				count: 1
+				id: "irons_spellbooks:blank_rune"
+			}
+		}
+		{
+			command: "/curios replace spellbook 0 @s with irons_spellbooks:copper_spell_book[irons_spellbooks:spell_container={mustEquip:true,maxSpells:1,data:[{index:0,level:1,id:\"irons_spellbooks:wololo\"}],spellWheel:true}]"
+			id: "5CD54A1F4B3B07AC"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

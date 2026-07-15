@@ -1,0 +1,7 @@
+[Configuration]
+	#Enables the mod (Default is true)
+	enabled = true
+	#The level of Lantern Regeneration effect (Default value is 0 = Effect level 1)
+	effect_level = 0.0
+	#Enables the particles of the effect (Default is true)
+	effect_particles = false

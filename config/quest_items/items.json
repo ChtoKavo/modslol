@@ -1,0 +1,106 @@
+{
+  "items": {
+    "quest_items:aether_essence": {
+      "rarity": "EPIC"
+    },
+    "quest_items:ancient_king_scepter": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:black_pearl": {
+      "rarity": "EPIC"
+    },
+    "quest_items:corruption_orb": {
+      "rarity": "EPIC"
+    },
+    "quest_items:corrupted_grail": {
+      "rarity": "EPIC"
+    },
+    "quest_items:cursed_crown": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:deep_see_crystal": {
+      "rarity": "RARE"
+    },
+    "quest_items:desert_rose": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:evil_codex": {
+      "rarity": "RARE"
+    },
+    "quest_items:frozen_grail": {
+      "rarity": "RARE"
+    },
+    "quest_items:frozen_skull": {
+      "rarity": "EPIC"
+    },
+    "quest_items:golden_lantern": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:magnificent_clam_shell": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:molten_tablet": {
+      "rarity": "RARE"
+    },
+    "quest_items:mossy_tablet": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:pharaohs_mask": {
+      "rarity": "RARE"
+    },
+    "quest_items:red_urn": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:rotten_heart": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:sack_of_magic_dust": {
+      "rarity": "RARE"
+    },
+    "quest_items:shackles": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:silver_feather": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:skeletal_hand": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:stone_idol": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:toxic_vial": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:tribal_totem": {
+      "rarity": "COMMON"
+    },
+    "quest_items:undead_essence": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:unholy_candle": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:warden_ears": {
+      "rarity": "RARE"
+    },
+    "quest_items:wildfire_essence": {
+      "rarity": "RARE"
+    },
+    "quest_items:wither_ribcage": {
+      "rarity": "EPIC"
+    },
+    "quest_items:crystal_petal": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:steel_heart": {
+      "rarity": "RARE"
+    },
+    "quest_items:supercooled_core": {
+      "rarity": "UNCOMMON"
+    },
+    "quest_items:wicked_tentacle": {
+      "rarity": "UNCOMMON"
+    }
+  }
+}

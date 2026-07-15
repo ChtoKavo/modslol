@@ -1,0 +1,14 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"mushroomquest:the_sickener"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:deep_see_crystal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:cursed_crown"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:crystal_petal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:potion","components":{"minecraft:potion_contents":{"potion":"apothic_attributes:knowledge"}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:corruption_orb"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:black_pearl"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:frozen_skull"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:golden_lantern"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:magnificent_clam_shell"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"quest_items:molten_tablet"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

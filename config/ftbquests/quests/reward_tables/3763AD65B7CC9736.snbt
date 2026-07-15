@@ -1,0 +1,22 @@
+{
+	id: "3763AD65B7CC9736"
+	loot_size: 1
+	order_index: 113
+	rewards: [
+		{
+			command: "/setblock ~ ~20 ~ spawner{SpawnData:{entity:{id:warden}},SpawnRange:10,SpawnCount:1,MaxNearbyEntities:10,Delay:50,MinSpawnDelay:50,MaxSpawnDelay:100,RequiredPlayerRange:40} replace"
+			id: "65121059E4E798FD"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			count: 20
+			id: "5624FC68A08CC06A"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:dark_atrium"
+			}
+		}
+	]
+}

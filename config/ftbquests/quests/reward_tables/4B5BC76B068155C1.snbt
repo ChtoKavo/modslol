@@ -1,0 +1,32 @@
+{
+	hide_tooltip: true
+	id: "4B5BC76B068155C1"
+	loot_size: 1
+	order_index: 35
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "593A1E7F7A1DE1E6"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "1CEC8B204ACBFFE6"
+			item: {
+				count: 1
+				id: "tiered:armorers_hammer"
+			}
+			weight: 25.0f
+		}
+		{
+			command: "/summon born_in_chaos_v1:lifestealer"
+			id: "01E1FA826EE2C8C3"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

@@ -1,0 +1,3165 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "26B5F37C851FC72E"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/thunderstorm.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "26B5F37C851FC72E"
+	images: [
+		{
+			height: 2.0d
+			image: "relics:item/magma_walker_fire"
+			order: 1
+			rotation: 180.0d
+			width: 2.0d
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			color: 16764413
+			height: 1.0d
+			image: "minecraft:block/campfire_fire"
+			order: -1
+			rotation: 45.0d
+			width: 1.0d
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			color: 16764413
+			height: 1.0d
+			image: "minecraft:block/campfire_fire"
+			order: -1
+			rotation: -45.0d
+			width: 1.0d
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			color: 16754160
+			height: 1.0d
+			image: "minecraft:block/campfire_fire"
+			rotation: 60.0d
+			width: 1.0d
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			color: 16754160
+			height: 1.0d
+			image: "minecraft:block/campfire_fire"
+			rotation: -60.0d
+			width: 1.0d
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			color: 16749038
+			height: 1.0d
+			image: "minecraft:block/campfire_fire"
+			rotation: 75.0d
+			width: 1.0d
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			color: 16749038
+			height: 1.0d
+			image: "minecraft:block/campfire_fire"
+			rotation: -75.0d
+			width: 1.0d
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			height: 2.0d
+			image: "irons_spellbooks:item/upgrade_orb_fire"
+			order: 1
+			rotation: 0.0d
+			width: 2.0d
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			color: 16739059
+			height: 1.0d
+			image: "minecraft:block/campfire_fire"
+			rotation: 95.0d
+			width: 1.0d
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			color: 16739059
+			height: 1.0d
+			image: "minecraft:block/campfire_fire"
+			rotation: -95.0d
+			width: 1.0d
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_a_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_b_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_c_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_d_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_e_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.5d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_g_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_h_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_i_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_k_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_l_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.5d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_m_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.0d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_n_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: -6.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_o_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.0d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_p_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.5d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_q_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_r_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_s_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_t_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: 5.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_u_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.0d
+			y: 4.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_v_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.5d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_x_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_z_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_w_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: -6.5d
+		}
+		{
+			color: 11141120
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/0"
+			rotation: 0.0d
+			width: 1.0d
+			x: 8.5d
+			y: 3.5d
+		}
+		{
+			color: 11141120
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/1"
+			rotation: 0.0d
+			width: 1.0d
+			x: -9.5d
+			y: -0.5d
+		}
+		{
+			color: 11141120
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/10"
+			rotation: 0.0d
+			width: 1.0d
+			x: -8.5d
+			y: -5.0d
+		}
+		{
+			color: 11141120
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/11"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			color: 11141120
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/12"
+			rotation: 0.0d
+			width: 1.0d
+			x: 8.5d
+			y: -5.0d
+		}
+		{
+			color: 11141120
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/2"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.5d
+			y: -0.5d
+		}
+		{
+			color: 11141120
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.5d
+			y: 7.0d
+		}
+		{
+			color: 11141120
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/4"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: 8.5d
+		}
+		{
+			color: 11141120
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/5"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.5d
+			y: 7.0d
+		}
+		{
+			color: 11141120
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/6"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.5d
+			y: -9.0d
+		}
+		{
+			color: 11141120
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/7"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.5d
+			y: -9.0d
+		}
+		{
+			color: 11141120
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/8"
+			rotation: 0.0d
+			width: 1.0d
+			x: -8.5d
+			y: 3.5d
+		}
+		{
+			color: 11141120
+			height: 1.0d
+			image: "occultism:block/chalk_glyph/9"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: 8.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_a_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: 12.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_b_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_c_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_d_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 10.5d
+			y: 7.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_e_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.5d
+			y: 12.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_f_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 12.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_g_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -11.5d
+			y: 5.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_h_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -7.5d
+			y: 10.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_i_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.5d
+			y: 11.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_j_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.0d
+			y: 11.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_k_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 13.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_l_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -10.0d
+			y: 7.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_m_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 12.5d
+			y: 3.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_n_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 12.0d
+			y: -6.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_o_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 10.5d
+			y: -8.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_p_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -12.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_q_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -10.0d
+			y: -8.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_r_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -11.5d
+			y: -6.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_s_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_t_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -12.5d
+			y: 3.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_u_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -13.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_v_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.0d
+			y: -11.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_w_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: -13.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_x_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.0d
+			y: -13.0d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_y_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.5d
+			y: -11.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_z_sculk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -13.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "apothic_enchanting:textures/particle/sga_f_fire.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			color: 16729962
+			height: 1.0d
+			image: "minecraft:block/campfire_fire"
+			rotation: 130.0d
+			width: 1.0d
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			color: 16729962
+			height: 1.0d
+			image: "minecraft:block/campfire_fire"
+			rotation: -130.0d
+			width: 1.0d
+			x: -1.0d
+			y: 0.5d
+		}
+	]
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wall_of_fire.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "692D8F7DB766705D"
+			min_width: 400
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"Что ты наделал... \",\"color\":\"red\"}"
+					id: "2C66ED3AF489846C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:entity.enderman.stare master @s ~ ~ ~ 10 0.5"
+					id: "4F9E93E312F9354C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:entity.wither.spawn master @s ~ ~ ~ 10 0.8"
+					id: "656CEED937AEC912"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:entity.wither.death master @s ~ ~ ~ 10 0.6"
+					id: "50672CC2B832036C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound puresuffering:hyper_invasion_start master @s ~ ~ ~ 10 0.5"
+					id: "07F7E3ADACF3A195"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:entity.warden.sonic_boom master @s ~ ~ ~ 10 0.5"
+					id: "76A82303FADC983C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound irons_spellbooks:entity.dead_king.ambience master @s ~ ~ ~ 10 0.5"
+					id: "4F852677CE8572D8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound cataclysm:harbinger_charge master @s ~ ~ ~ 10 0.5"
+					id: "7B4E5F4EE12C7750"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/effect give @s minecraft:darkness 60 0"
+					id: "54458EA066BCA366"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/effect give @s cataclysm:stun 10 1"
+					id: "1A32A2BF1E3EF28B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/effect give @s minecraft:hunger 5 255"
+					id: "29DDA9DE1246285B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/effect give @s minecraft:wither 4 5"
+					id: "27B328CA9535631E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/effect give @s revamped_phantoms:stunned 10 0"
+					id: "01B76D04A68FE487"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 2.0d
+			tasks: [
+				{
+					disable_toast: true
+					id: "6E0570F796E7D525"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "08A66EECD81D4773"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "6F72CF3CA5B0DA14"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "0CC55702EF7CA533"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "405C39DB2D2E38B8"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "39C1E1B431152E26"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "359971AFD0CA9A63"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "7E0FC916B6B2BADA"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "66D032ED6327DD0C"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["692D8F7DB766705D"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/gust.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "3C8B23F17EBE7826"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "22547B48B6C88906"
+					table_id: 7908797709621812077L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound alshanex_familiars:angel_cast master @s ~ ~ ~ 10"
+					id: "4FBC1A75E50C9A14"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "23A8E5E0F73037C1"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 54000
+			}]
+			x: -3.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3C8B23F17EBE7826"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/summon_vex.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "355292F1300294B6"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "7BADD58C2A0A03DD"
+				table_id: 10966635308521580L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "15EA62DE65EDE28A"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 108000
+			}]
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["355292F1300294B6"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/spectral_hammer.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "6BAB98730B8ED639"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "32D5F17BA258690C"
+					table_id: 947974065054420059L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound alshanex_familiars:harp_laser master @s ~ ~ ~ 10 0.5"
+					id: "620CB3E6AB5D6D60"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "2C9F0C085DBE70C5"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 162000
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6BAB98730B8ED639"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/firecracker.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "67912701D000CB51"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "6C4B468E78375801"
+				table_id: 8419026695520720235L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "75D22514C8E3AF6D"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 216000
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["67912701D000CB51"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/angel_wing.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "737E2C76924F3FF6"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "2E5E8A7C3DB4B9BC"
+					table_id: 7652502811590398787L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound alshanex_familiars:clef master @s ~ ~ ~ 10 0.5"
+					id: "4B15F92555DCEABA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "10655045BFE753C4"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 270000
+			}]
+			x: 3.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["737E2C76924F3FF6"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/heal.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "0AEA317F34026216"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "7EDC1578B5336C99"
+				table_id: 7973667505567719578L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "61D581808C5528A7"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 324000
+			}]
+			x: 3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0AEA317F34026216"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/guiding_bolt.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "135B098B8DF6BDA5"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "676536AE75BB1293"
+					table_id: 1080414049477742227L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound alshanex_familiars:harp_explosion_cast master @s ~ ~ ~ 10 0.5"
+					id: "06D45A1476F7C6B2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "325B886DED02B19F"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 378000
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["135B098B8DF6BDA5"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/fortify.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "162227DBABD02768"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "290F94E7957EB806"
+				table_id: 4328968332174011361L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "2C1F59678EB29576"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 432000
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["162227DBABD02768"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/sunbeam.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "41E5927BEB1C66A5"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "57A10FE365FC9F1A"
+					table_id: 7222976692361719565L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound ambientsounds:animals.crow master @s ~ ~ ~ 10 0.5"
+					id: "6BB4D74F008ED1CC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "24A5EB40500E960B"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 486000
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["41E5927BEB1C66A5"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/bloodlust.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "40453BB2B7D4AB49"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "52E6F44D708AB6D1"
+				table_id: 7604859754450929805L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4BF46F4B1BBEAF59"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 540000
+			}]
+			x: -7.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["40453BB2B7D4AB49"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/divine_smite.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "0A4E8496293F51B9"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "0780F98B212DDFC5"
+					table_id: 4964980673930629431L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound artifacts:entity.mimic.death master @s ~ ~ ~ 10 0.5"
+					id: "41C247A47A1F52FD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "07E27136883F8CFF"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 594000
+			}]
+			x: -7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0A4E8496293F51B9"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/cloud_of_regeneration.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "0E43B947D1EF96B1"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "5DEE10DC3DB475E1"
+				table_id: 3072554874107049797L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "765090B329864D04"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 648000
+			}]
+			x: -7.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0E43B947D1EF96B1"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/healing_circle.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "05ECEEDC138BA162"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "3022094A6F3E7616"
+					table_id: 4146929208217370831L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound wither_spawn_animation:tremble"
+					id: "72FD91600D33F6A2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "257E910F246D1909"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 702000
+			}]
+			x: -3.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["05ECEEDC138BA162"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/blessing_of_life.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "71375C544765E832"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "72625BF2296CAE8D"
+				table_id: 7708087578716591872L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "3E2A506DD2E9D19A"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 756000
+			}]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["71375C544765E832"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wisp.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "48B936D8D800040B"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "05D9B81E5342C502"
+					table_id: 1631791095593695064L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:brute_zombie_attack master @s ~ ~ ~ 10 0.5"
+					id: "084F32EF25A2A0E5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "327A22C713538AF7"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 810000
+			}]
+			x: 3.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["48B936D8D800040B"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/airborne.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "78DBD8C83DCA31B1"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "640DD856103942E3"
+				table_id: 3066336538131728678L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "6E67DB22504BF9B2"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 864000
+			}]
+			x: 7.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["78DBD8C83DCA31B1"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/ball_lightning.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "71F8DD7AC92AB5A0"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "00B4060C89FDBE9A"
+					table_id: 3257380314280149279L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:chaos_spirit_haunt master @s ~ ~ ~ 10"
+					id: "1307EE9259064A31"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "56728EA9AACBEB7F"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 918000
+			}]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["71F8DD7AC92AB5A0"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/ascension.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "5B3169042072C368"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "361642582E6374FA"
+				table_id: 8329867579521550388L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "02977A5B312CDC6F"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 972000
+			}]
+			x: 7.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5B3169042072C368"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/chain_lightning.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "3AE7E0973818CBF8"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "2E02901BE57C9D9C"
+					table_id: 8783746845783324218L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:charm_of_rage_use master @s ~ ~ ~ 10 0.5"
+					id: "04A036696E89A72D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "4DDAD9B773357F86"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1026000
+			}]
+			x: 7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3AE7E0973818CBF8"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/lightning_bolt.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "45F1438016D04647"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "06DA004122EE9555"
+				table_id: 5643897645485306479L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "411D445FD5D1C406"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1080000
+			}]
+			x: 7.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["45F1438016D04647"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/thunderstorm.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "1EE2B8EAD93E8DBB"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "206A7C16E700DFBC"
+					table_id: 4004776082812536244L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:crab_death master @s ~ ~ ~ 10 0.5"
+					id: "1778D62EB5EBADA2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "672A2A6B31F7A976"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1134000
+			}]
+			x: 3.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1EE2B8EAD93E8DBB"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/lightning_lance.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "18B1F5006A9D28EA"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "5C05F330D6D0F7B8"
+				table_id: 3720034212902945501L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "77008CD8A9A02A4F"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1188000
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["18B1F5006A9D28EA"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/charge.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "3F9746D39C4D7D9D"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "75BD20AF0164E7E8"
+					table_id: 5430153038209832385L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:fallen_attack master @s ~ ~ ~ 10 0.5"
+					id: "1D50A5A13870F6E4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "62C42868A7C28154"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1242000
+			}]
+			x: -3.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["3F9746D39C4D7D9D"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/flaming_strike.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "150A65B7102779DA"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "5CF95C6345151537"
+				table_id: 7234681126359475111L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "5542DFD01772C664"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1296000
+			}]
+			x: -7.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["150A65B7102779DA"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/flaming_barrage.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "397677CCE364BDB1"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "702C4FE5026AD46A"
+					table_id: 8077557654194469498L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:fallen_death master @s ~ ~ ~ 10 0.5"
+					id: "4CA34B42C1D4A96A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "60FF3ECE671DE31D"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1350000
+			}]
+			x: -10.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["397677CCE364BDB1"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/firebolt.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "4A60378CF87C689D"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "133EEACB5478B47D"
+				table_id: 2813419785898537162L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "56FBBAEA70D93735"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1404000
+			}]
+			x: -10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4A60378CF87C689D"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/fireball.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "6220A5EA1A555B71"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "3D2B0C63BB3D4BBA"
+					table_id: 741520151406295903L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:haha_lord master @s ~ ~ ~ 10 0.5"
+					id: "64E1BAADFF9D4D13"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "00417E082FD22342"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1458000
+			}]
+			x: -10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6220A5EA1A555B71"]
+			disable_toast: true
+			hide_lock_icon: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/fire_breath.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "50280ADC8665126D"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "7738F87507CB7680"
+				table_id: 2538974160638735718L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "39226DF633BAB4E0"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1512000
+			}]
+			x: -10.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["50280ADC8665126D"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/magma_bomb_3.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "28341FCAC79F5DA4"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "3372D977F6D8B071"
+					table_id: 207600555398621633L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:houndtrap master @s ~ ~ ~ 10 0.5"
+					id: "7FE78D628BDBD0F2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "2A84F844F5D8F30A"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1566000
+			}]
+			x: -10.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["4F9AED79E2E27B08"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/none.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "07545E891FDDD43B"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"Ты прошёл абсолютный хаос. Это конец...\",\"color\":\"light_purple\"}"
+					id: "44B63EBB25EBC7C6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:haha master @s ~ ~ ~ 10 0.5"
+					id: "0A429608DEE8C5A3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "0D47292EAD36CDF3"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 4325000
+			}]
+			x: 14.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["28341FCAC79F5DA4"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/magma_bomb.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "4EA97054EC7B5FE9"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "76A0F7A977E614CB"
+				table_id: 3287681514868766478L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "34CD17BF9BDBA807"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1620000
+			}]
+			x: -10.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4EA97054EC7B5FE9"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/scorch.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "53E520375BDF929C"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "4312E4F9A80DF04E"
+					table_id: 4469958342307005555L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:hound_ambient master @s ~ ~ ~ 10 1"
+					id: "675F565B832A87EE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "469370C4C7CC3AD9"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1674000
+			}]
+			x: -7.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["53E520375BDF929C"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/blaze_storm.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "1B9105B89253EB4F"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "3E54A020F594A451"
+				table_id: 2843912073531514922L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "502CE5DB284E4D1E"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1728000
+			}]
+			x: -3.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1B9105B89253EB4F"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/raise_hell.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "42346FAA4C9B95C2"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "090CFC23B81EF6C7"
+					table_id: 1046158323684425238L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:krampus_alert master @s ~ ~ ~ 10 0.5"
+					id: "0F197BFC9F2A6E41"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "764FC3567677F610"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1782000
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["42346FAA4C9B95C2"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/fire_arrow.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "03908204E069C87B"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "2FAB1EA24ADAAC18"
+				table_id: 3532630528983770726L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "541673D5EA350C52"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1836000
+			}]
+			x: 3.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["03908204E069C87B"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "gametechbcs_spellbooks:textures/gui/spell_icons/flames_reborn.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "79240DD66BB04C48"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "2A37DF1719391A15"
+					table_id: 7707370320619251056L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:krampus_idle master @s ~ ~ ~ 10 0.5"
+					id: "5F7AC5C2C7A28D8E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "5648514047E11933"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1890000
+			}]
+			x: 7.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["79240DD66BB04C48"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/echoing_strikes.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "0F98495BA0582BB9"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "1010FF5AF177B980"
+				table_id: 7825359367308538978L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "38960D00CCA67FCB"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1944000
+			}]
+			x: 10.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0F98495BA0582BB9"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/eldritch_blast.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "1BB331DCB4CB32B5"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "7FBDB1D20907CB9B"
+					table_id: 3643946406549865953L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:krampus_alert_close"
+					id: "0DCDD57337A832A2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "6BB0BB250F87FD46"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1998000
+			}]
+			x: 10.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1BB331DCB4CB32B5"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/magic_arrow.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "7BD5DCE1B26C739C"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "71FFC5650A78D424"
+				table_id: 98984568119708678L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "41CB0222ABBF850B"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2052000
+			}]
+			x: 10.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7BD5DCE1B26C739C"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/void_tentacles.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "2C66F64DDEA7AA91"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "094388AB889C8C0E"
+					table_id: 6355154736536074996L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:missionary_teleport master @s ~ ~ ~ 10 0.5"
+					id: "63ADB0BDE374168D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "68D5CE913D129348"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2106000
+			}]
+			x: 10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2C66F64DDEA7AA91"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/starfall.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "4F71FEE3D9159300"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "3925CE3C58FBEF0C"
+				table_id: 4261927436236564661L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4E3F708D7DDE1C88"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2160000
+			}]
+			x: 10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4F71FEE3D9159300"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/counterspell.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "0EF573476DC30BCA"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "7BAE79AD0D8A546E"
+					table_id: 6241646157222931026L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound alshanex_familiars:harp_explosion master @s ~ ~ ~ 10"
+					id: "2CA6718D00E33FBB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "563DBDB9E3F8321B"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2214000
+			}]
+			x: 10.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0EF573476DC30BCA"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/planar_sight.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "7CD512F331E00EF9"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "1DD459CB59EFF98B"
+				table_id: 7925778545001231768L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "16EB238E43285E03"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2268000
+			}]
+			x: 10.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["7CD512F331E00EF9"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/abyssal_shroud.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "6132189B2C488D87"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "0CADB06E0270D107"
+					table_id: 5198519204465829047L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:lifestealer_idle"
+					id: "07B8CEB01B865E65"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "0031CC4FC71531EE"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2322000
+			}]
+			x: 7.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["6132189B2C488D87"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/evasion.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "1EFC7941016170E9"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "30B73945CC1C8317"
+				table_id: 8964443637502893584L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4ACE7A7BD423C81D"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2376000
+			}]
+			x: 3.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["1EFC7941016170E9"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/black_hole.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "7A15662070BAE882"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "1B71AA2508B0C9A5"
+					table_id: 1152521501366208139L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:lifestealer_scream_ap master @s ~ ~ ~ 10 1"
+					id: "26CCAD3B1180ADEA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "43784C199B64E7D4"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2430000
+			}]
+			x: 0.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["7A15662070BAE882"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/slow.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "6762BF89B9E8E375"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "7310E5442E6A6767"
+				table_id: 7221443395080849106L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "51B74B773802CBBE"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2484000
+			}]
+			x: -3.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["6762BF89B9E8E375"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/earthquake.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "445E80A6307766FC"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "2E38472394FB2BE8"
+					table_id: 5716685760290085031L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:stalker_roar master @s ~ ~ ~ 10 1"
+					id: "73C335A25E3E9A0D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "265B68ADECFA7FDA"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2538000
+			}]
+			x: -7.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["445E80A6307766FC"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/acid_orb.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "1BCC6DD8A288644A"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "39E2BE0DB90E4326"
+				table_id: 6779346715516284734L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "435ACEE43389EBE9"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2592000
+			}]
+			x: -10.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["1BCC6DD8A288644A"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/firefly_swarm.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "77C0419B4F2D2D98"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "12506533FD83B676"
+					table_id: 3969127833062038161L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:stalker_death master @s ~ ~ ~ 10 0.5"
+					id: "521EECA594D3AFBD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "13B5F196E90EC19A"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2646000
+			}]
+			x: -14.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["77C0419B4F2D2D98"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/poison_splash.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "2FA1F01B2D36AE80"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "5CDFA56339AF0274"
+				table_id: 3289251279455034115L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "33EECA6191082437"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2700000
+			}]
+			x: -14.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["2FA1F01B2D36AE80"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/poison_breath.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "52527A8ADD22296A"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "2116364336D44518"
+					table_id: 7912503062611808134L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound born_in_chaos_v1:persecutor_scream master @s ~ ~ ~ 10 0.5"
+					id: "0CCFEA6351CED577"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "2AF3F3C9D995245D"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2754000
+			}]
+			x: -14.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["52527A8ADD22296A"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/poison_arrow.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "0A22A37705BC0ECB"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "663EEE7D40C8F704"
+				table_id: 2498143212969087194L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0794CCABB3C1A869"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2808000
+			}]
+			x: -14.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0A22A37705BC0ECB"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/spider_aspect.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "1A627D1BF1055B40"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "1CB76E2250A189A6"
+					table_id: 7966281613143850606L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound cataclysm:abyss_blast master @s ~ ~ ~ 10 0.5"
+					id: "279D03A4A03AB800"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "435A21A19C7551D0"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2862000
+			}]
+			x: -14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1A627D1BF1055B40"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/root.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "6F9FBE70CC4741E2"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "1256F4B9C0A56CFD"
+				table_id: 5424435084832694202L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "379DDBEF58D1E46C"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2916000
+			}]
+			x: -14.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["6F9FBE70CC4741E2"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/greater_heal.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "1D304E60B32BB219"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "0A58511765FDB98A"
+					table_id: 4369124022836076328L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound cataclysm:black_hole_closing master @s ~ ~ ~ 10 1"
+					id: "4CE64117A2FAEAAF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "7FB0BDF9C7C7D6A0"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2970000
+			}]
+			x: -14.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1D304E60B32BB219"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/stomp.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "2C75450FAA8D7094"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "34537CCFEBF3B19E"
+				table_id: 3061574825241850242L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1C7DD695EF36857F"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3024000
+			}]
+			x: -14.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["2C75450FAA8D7094"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/blight.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "4EC3AE954F18C499"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "7B1B23A904736CB7"
+					table_id: 7408474107769948022L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound cataclysm:harbinger_charge master @s ~ ~ ~ 10 0.8"
+					id: "4D103EFC39F8AA89"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "00684717C29B377A"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3078000
+			}]
+			x: -10.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["4EC3AE954F18C499"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/oakskin.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "4B2C92703245A122"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "1AE04BEA8AEDA4FB"
+				table_id: 8739462860482920601L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "7903E66D0B475C56"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3132000
+			}]
+			x: -7.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["4B2C92703245A122"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "gametechbcs_spellbooks:textures/gui/spell_icons/acid_rain.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "3DC5374BA0D3E18A"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "0C21D8FEFA07D85E"
+					table_id: 4622874093863993280L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound cataclysm:super_lightning_strike master @s ~ ~ ~ 10 1"
+					id: "23DD1F505EAE42AC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "2E4F3FBAEEF6166E"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3186000
+			}]
+			x: -3.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["3DC5374BA0D3E18A"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/arrow_volley.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "7F2F5BD208F71294"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "391F1CAFEC117DC8"
+				table_id: 7452867659832558065L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "51D622710535D604"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3240000
+			}]
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["7F2F5BD208F71294"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/magic_missile.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "5EBA3919563F86E0"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "6B4EECD572768D9C"
+					table_id: 6702953238328502368L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound darkdoppelganger:boss_stun"
+					id: "5225ABE4B4F54781"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "2425366E81700490"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3348000
+			}]
+			x: 3.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["5EBA3919563F86E0"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/chilled.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "7A86CE04D5865E2F"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "7168AF45FBED7937"
+				table_id: 2016363120802744042L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "7A138C1FE3BA30A2"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3456000
+			}]
+			x: 7.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["7A86CE04D5865E2F"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/ice_block.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "1EC0F3FEFDDAC8BB"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "5D241665AFB3A405"
+					table_id: 525606031321277119L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound mutantmonsters:entity.mutant_zombie.roar master @s ~ ~ ~ 10 0.5"
+					id: "3232AE2A08C59365"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "7BF80FC21DAAACD8"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3564000
+			}]
+			x: 10.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["1EC0F3FEFDDAC8BB"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/icicle.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "51A7A3E0A322764A"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "7A3435083399FF33"
+				table_id: 7619331901251404220L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0ADDB49228BBECBF"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3672000
+			}]
+			x: 14.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["51A7A3E0A322764A"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/frostwave.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "76811D0395FBD04C"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "4867717C2B136761"
+					table_id: 2759495657020870355L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound puresuffering:cancel_invasion master @s ~ ~ ~ 10 1"
+					id: "6B6080F096547F43"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "28B08164418E17E3"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3780000
+			}]
+			x: 14.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["76811D0395FBD04C"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/summon_polar_bear.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "52956B485EE268E3"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "6CEA12F0E3817D9C"
+				table_id: 3818495862572972966L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "02D625DC563582B4"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3888000
+			}]
+			x: 14.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["52956B485EE268E3"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/ice_tomb.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "4F0524625EF0ECC0"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "69EF032A95C4B2DC"
+					table_id: 1261822418428147833L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound puresuffering:hyper_invasion_start master @s ~ ~ ~ 10 1"
+					id: "41E46B69219FE243"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "4E98E6FA556505CA"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3996000
+			}]
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4F0524625EF0ECC0"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/ice_spikes.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "529093F738CA04B6"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "5F764C5F9D533415"
+				table_id: 1564004882373353623L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "2859DF7211BD8809"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 4104000
+			}]
+			x: 14.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["529093F738CA04B6"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/frost_step.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "1E7F514D2D4FD45C"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					id: "6E12E89924EBD823"
+					table_id: 6454465189064935388L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound fdbosses:chesed_boom_explosion_bigger master @s ~ ~ ~ 10 0.5"
+					id: "27E0F2D176B4DE57"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "55F934925488560A"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 4212000
+			}]
+			x: 14.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1E7F514D2D4FD45C"]
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/cone_of_cold.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "4F9AED79E2E27B08"
+			invisible: true
+			rewards: [{
+				auto: "invisible"
+				id: "6FC3771322B45F19"
+				table_id: 670294449018256503L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4F2A9017D1CF3671"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 4320000
+			}]
+			x: 14.0d
+			y: -7.5d
+		}
+	]
+}

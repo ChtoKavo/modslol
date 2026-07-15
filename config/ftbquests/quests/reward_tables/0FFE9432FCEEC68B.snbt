@@ -1,0 +1,29 @@
+{
+	id: "0FFE9432FCEEC68B"
+	loot_size: 1
+	order_index: 63
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "471B14F313D620EF"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/summon husk ~ ~1 ~ {PersistenceRequired:1,CanBreakDoors:1b,HandItems:[{count:1,id:\"iceandfire:dragonsteel_ice_sword\",components:{\"minecraft:enchantments\":{levels:{\"minecraft:sharpness\":12}}}},{count:64,id:\"minecraft:totem_of_undying\"}],ArmorItems:[{count:1,id:\"iceandfire:dragonsteel_ice_boots\",components:{\"minecraft:enchantments\":{levels:{\"minecraft:protection\":15,\"minecraft:thorns\":5,\"minecraft:mending\":1}}}},{count:1,id:\"iceandfire:dragonsteel_ice_leggings\",components:{\"minecraft:enchantments\":{levels:{\"minecraft:protection\":15,\"minecraft:thorns\":5,\"minecraft:mending\":1}}}},{count:1,id:\"iceandfire:dragonsteel_ice_chestplate\",components:{\"minecraft:enchantments\":{levels:{\"minecraft:protection\":15,\"minecraft:thorns\":5,\"minecraft:mending\":1}}}},{count:1,id:\"iceandfire:dragonsteel_ice_helmet\",components:{\"minecraft:enchantments\":{levels:{\"minecraft:protection\":15,\"minecraft:thorns\":5,\"minecraft:mending\":1}}}}],ArmorDropChances:[0.0f,0.0f,0.0f,0.0f]}"
+			id: "6DCCC9BE9C8A0E81"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			count: 2
+			id: "3F6D049493FD0967"
+			item: {
+				count: 1
+				id: "skyarena:ender_key"
+			}
+		}
+	]
+}

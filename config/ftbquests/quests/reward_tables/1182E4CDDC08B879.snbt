@@ -1,0 +1,22 @@
+{
+	id: "1182E4CDDC08B879"
+	loot_size: 1
+	order_index: 85
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "6ABAC72772BE3A61"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			command: "/summon fdbosses:chesed_kinetic_field"
+			id: "0095AD147E528400"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "407039906EADC0C4", item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 26.0d, id: "minecraft:1763385285829", operation: "add_value", slot: "feet", type: "minecraft:generic.armor" }, { amount: 8.0d, id: "minecraft:1763385285830", operation: "add_value", slot: "feet", type: "minecraft:generic.armor_toughness" }, { amount: 0.1d, id: "minecraft:1763385285831", operation: "add_multiplied_total", slot: "feet", type: "minecraft:generic.attack_damage" }, { amount: 0.1d, id: "minecraft:1763385285832", operation: "add_multiplied_total", slot: "feet", type: "apothic_attributes:arrow_damage" }, { amount: 0.1d, id: "minecraft:1763385285833", operation: "add_multiplied_total", slot: "feet", type: "irons_spellbooks:spell_power" }, { amount: 200.0d, id: "minecraft:1763385285834", operation: "add_value", slot: "feet", type: "irons_spellbooks:max_mana" } ] }, "minecraft:custom_name": "{\"extra\":[{\"bold\":true,\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Ботинки Хаоса\"}],\"text\":\"\"}", "minecraft:lore": [ "{\"extra\":[{\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Данные ботинки защитят своего владельца от всех опасностей этого мира...\"}],\"text\":\"\"}", "\"\"", "{\"extra\":[{\"color\":\"#FF0000\",\"italic\":false,\"text\":\"Предмет Абсолютного Хаоса\"}],\"text\":\"\"}" ], "minecraft:max_damage": 4096, "minecraft:rarity": "epic", "tiered:tiered_modifier": "tiered:standard_armors/common" }, count: 1, id: "crystal_chronicles:rogue_boots" } }
+	]
+}

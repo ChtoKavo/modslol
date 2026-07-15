@@ -1,0 +1,22 @@
+{
+	id: "22AB3004371350DA"
+	loot_size: 1
+	order_index: 73
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "25A3DC2E0BACEB55"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "4D7633A89094C386", item: { count: 1, id: "skyarena:netherite_trophy" } }
+		{
+			command: "/summon cataclysm:clawdian"
+			id: "1F71F742B1E7F571"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

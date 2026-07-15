@@ -1,0 +1,31 @@
+{
+	hide_tooltip: true
+	id: "7399A26E176CC834"
+	loot_size: 1
+	order_index: 30
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "38C9B5010BD3D702"
+			permission_level: 2
+			silent: true
+			type: "command"
+			weight: 25.0f
+		}
+		{
+			id: "6247967C5817CADC"
+			item: {
+				count: 1
+				id: "apothic_enchanting:infused_hellshelf"
+			}
+			weight: 25.0f
+		}
+		{
+			command: "/effect give @s born_in_chaos_v1:detonation 60"
+			id: "229B8F25A79C0E78"
+			permission_level: 2
+			type: "command"
+			weight: 25.0f
+		}
+	]
+}

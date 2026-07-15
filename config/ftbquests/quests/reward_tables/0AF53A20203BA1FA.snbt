@@ -1,0 +1,15 @@
+{
+	id: "0AF53A20203BA1FA"
+	loot_size: 1
+	order_index: 112
+	rewards: [
+		{
+			command: "/summon irons_spellbooks:fireball ~ ~1000 ~ {NoGravity:0b,Damage:1000.0f,ExplosionRadius:200.0f,LeftOwner:1b,HasBeenShot:1b,Motion:[0.0d,-0.01d,0.0d]}"
+			id: "6692FE5CFB03BDE3"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{ id: "016A8213616BBEBC", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:protection": 14 } } }, count: 1, id: "minecraft:enchanted_book" } }
+	]
+}

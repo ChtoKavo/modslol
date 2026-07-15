@@ -1,0 +1,5517 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7E0778FCCAC61EE0"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/gust.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "7E0778FCCAC61EE0"
+	images: [
+		{
+			dependency: "45A0CF902C4DE0C2"
+			height: 1.0d
+			image: "minecraft:block/sculk_sensor_tendril_inactive"
+			rotation: 180.0d
+			width: 1.0d
+			x: -0.9734693877552445d
+			y: 22.35170068027211d
+		}
+		{
+			dependency: "45A0CF902C4DE0C2"
+			height: 1.0d
+			image: "minecraft:block/sculk_sensor_tendril_inactive"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.9734693877552445d
+			y: 20.67823129251701d
+		}
+		{
+			dependency: "45A0CF902C4DE0C2"
+			height: 1.0d
+			image: "minecraft:block/sculk_sensor_tendril_inactive"
+			rotation: 90.0d
+			width: 1.0d
+			x: -0.136734693877699d
+			y: 21.514965986394564d
+		}
+		{
+			dependency: "45A0CF902C4DE0C2"
+			height: 1.0d
+			image: "minecraft:block/sculk_sensor_tendril_inactive"
+			rotation: -90.0d
+			width: 1.0d
+			x: -1.8102040816328042d
+			y: 21.514965986394564d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["150F38549F75A4D9"]
+			id: "72DBB4DA9C448B24"
+			rewards: [{
+				auto: "enabled"
+				id: "2038D5530EB6F8DB"
+				item: {
+					count: 1
+					id: "minecraft:wooden_axe"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "56D01F44DFB7D3F7"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7B854667875047F4"]
+			id: "78BBC962E012C985"
+			rewards: [{
+				id: "451688A0A4C15AFD"
+				item: {
+					count: 1
+					id: "minersdelight:baked_cave_carrot"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "394FDD80A6D4901F"
+				item: { count: 1, id: "minecraft:crafting_table" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["78BBC962E012C985"]
+			id: "6579FA4CB0F3DBA6"
+			rewards: [{
+				id: "7D01102DAD74833A"
+				item: {
+					count: 1
+					id: "minersdelight:tentacles_on_a_stick"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4E18504AC863E4EC"
+				item: { count: 1, id: "minecraft:wooden_pickaxe" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6579FA4CB0F3DBA6"]
+			id: "603AEAC2595C236D"
+			rewards: [{
+				id: "09E06CF14872CB49"
+				item: {
+					count: 1
+					id: "minersdelight:baked_spider_leg"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "5B03664437AA64BD"
+				item: { count: 1, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["603AEAC2595C236D"]
+			id: "6628177557AE46DD"
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "54F7D1DF956F36EE"
+				item: {
+					count: 1
+					id: "minecraft:torch"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2839C80155877180"
+				item: { count: 1, id: "minecraft:stone_pickaxe" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["603AEAC2595C236D"]
+			id: "3728A40E65B2AED7"
+			shape: "diamond"
+			tasks: [{
+				id: "52F5B2BE533EC14F"
+				item: { count: 1, id: "minecraft:furnace" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["4298AEA63A8405AF"]
+			icon: {
+				id: "ironfurnaces:upgrade_silver"
+			}
+			id: "186173B2138014C8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "335217AFB9CB32AF"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "07ABC946C6BE6895"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ironfurnaces:iron_furnace)item(ironfurnaces:upgrade_silver)item(ironfurnaces:upgrade_iron))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["186173B2138014C8"]
+			icon: {
+				id: "ironfurnaces:upgrade_gold"
+			}
+			id: "2398DFCBFB27D3F1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "473809C55A7429E9"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "02CC05F13E5E33FF"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ironfurnaces:gold_furnace)item(ironfurnaces:upgrade_gold)item(ironfurnaces:upgrade_gold2))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2398DFCBFB27D3F1"]
+			icon: {
+				id: "ironfurnaces:upgrade_diamond"
+			}
+			id: "14525768A6D091C3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3838F0B9C7915F59"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "133F0C67074D6F8D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ironfurnaces:diamond_furnace)item(ironfurnaces:upgrade_diamond))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["14525768A6D091C3"]
+			icon: {
+				id: "ironfurnaces:upgrade_emerald"
+			}
+			id: "611174522A64AEF0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "283CE7333B5D12D6"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "02962E322402D964"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ironfurnaces:emerald_furnace)item(ironfurnaces:upgrade_emerald))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["611174522A64AEF0"]
+			icon: {
+				id: "ironfurnaces:upgrade_obsidian"
+			}
+			id: "263DB21931560E08"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5420214CD345F955"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "658B6FC11DBB7064"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ironfurnaces:obsidian_furnace)item(ironfurnaces:upgrade_obsidian))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["263DB21931560E08"]
+			icon: {
+				id: "ironfurnaces:upgrade_netherite"
+			}
+			id: "6C42A7C66D7CBD12"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B2ED5A4461AA241"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "6203577BB545162A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ironfurnaces:netherite_furnace)item(ironfurnaces:upgrade_netherite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6C42A7C66D7CBD12"]
+			id: "3ACF33DBA426E924"
+			rewards: [
+				{
+					id: "7A1C8929682361B5"
+					table_id: 5583988742291394154L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7C8929889C397A85"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1A7A490FC9717A58"
+					table_id: 7666579675015130012L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "21931A3215076072"
+					table_id: 1203952687614121009L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "291A668F3E9AEBBF"
+					table_id: 6572916814824322596L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2AC429BE910F2AC0"
+					table_id: 7370580252253006697L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "47E87090330B2362"
+					table_id: 4506871596701879392L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "1F6983FF3F7AE25C"
+				item: { components: { "minecraft:custom_name": "{\"extra\":[{\"color\":\"aqua\",\"text\":\"Р\"},{\"color\":\"aqua\",\"text\":\"а\"},{\"color\":\"yellow\",\"text\":\"д\"},{\"color\":\"yellow\",\"text\":\"у\"},{\"color\":\"blue\",\"text\":\"ж\"},{\"color\":\"green\",\"text\":\"н\"},{\"color\":\"aqua\",\"text\":\"а\"},{\"color\":\"yellow\",\"text\":\"я\"},{\"color\":\"blue\",\"text\":\" \"},{\"color\":\"aqua\",\"text\":\"п\"},{\"color\":\"light_purple\",\"text\":\"е\"},{\"color\":\"red\",\"text\":\"ч\"},{\"color\":\"aqua\",\"text\":\"ь\"}],\"text\":\"\"}" }, count: 1, id: "ironfurnaces:million_furnace" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["57002C11B3E14FE0"]
+			hide_until_deps_complete: true
+			id: "558EB081455B49FE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "007B45CA7F67F0AB"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7A2BE57FB1AF73CF"
+				item: { count: 1, id: "minecraft:iron_pickaxe" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["558EB081455B49FE"]
+			id: "22B87FDBBA238919"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A5EB6735485629C"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "071F9BCDF3D3BBA3"
+				item: { count: 1, id: "minecraft:diamond_pickaxe" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["18CBC1FC9C37932C"]
+			dependency_requirement: "one_started"
+			id: "2FA3A32F67794D27"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23CE38D2BF3C4AFA"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					count: 64L
+					id: "2B2316554E6C5414"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "785E7E5CA33AA35A"
+					item: { count: 1, id: "minecraft:cobblestone" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "686BFB54A5A3CCD9"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:glass_blocks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "77604B2E6D9A175C"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:wooden_doors)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3D7731C7A4FFEF43"
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+				{
+					id: "1B94F4FADE00BA94"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:beds)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["2FA3A32F67794D27"]
+			id: "0AA22F807331CDE1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1B10A82F358EFCC3"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "397A80E9B9736747"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:foods/raw_meat)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "48BBFDA77CEADAB2"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:foods/vegetable)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4A3CACAE04B5999D"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:foods/raw_fish)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["0839C0827AADFC7C"]
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:block/sculk_shrieker_can_summon_inner_top"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.42d
+			id: "45A0CF902C4DE0C2"
+			invisible: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6D3BA6CA3BBF14E7"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				icon: {
+					id: "minecraft:sculk"
+				}
+				id: "3A83E86C0880F4ED"
+				structure: "minecraft:ancient_city"
+				type: "structure"
+			}]
+			x: -1.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["45A0CF902C4DE0C2"]
+			id: "4A422D24CBA429BE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3ADC2A8C14634361"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "60EE9CB5A52472F7"
+				item: { count: 1, id: "minecraft:echo_shard" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4A422D24CBA429BE"]
+			id: "4D3B4196352FE47A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0B5A03EA7BCF92DC"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6F10804458481E8D"
+					table_id: 5583988742291394154L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "2916CCB6DDFB2AD1"
+				item: { count: 1, id: "taxwl:warden_scale" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 21.5d
+		}
+		{
+			id: "2FA092A3CE3FF1AC"
+			rewards: [{
+				id: "779458C7D9742630"
+				item: {
+					count: 1
+					id: "minersdelight:vegan_hamburger"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "minecraft:adventure/kill_a_mob"
+				criterion: ""
+				id: "33E8E3497CE1CE60"
+				type: "advancement"
+			}]
+			x: 11.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4D3B4196352FE47A"]
+			id: "2F6C57095F31F37B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1317D71E46086E7B"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2143F427D1C38C1F"
+				item: { count: 1, id: "taxwl:warden_armor_helmet" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4D3B4196352FE47A"]
+			id: "378BD6CF8540765F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "360860DE5248ACC9"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3BE3A138A37E4927"
+				item: { count: 1, id: "taxwl:warden_armor_chestplate" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["4D3B4196352FE47A"]
+			id: "01AE75DEC7F814DF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "50159921AC07D630"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3917CC899A7F2FB6"
+				item: { count: 1, id: "taxwl:warden_armor_leggings" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 23.0d
+		}
+		{
+			dependencies: ["4D3B4196352FE47A"]
+			id: "0D9EBEB7F640B926"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3EEDFB376534C1E0"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "57A748909B2C36F4"
+				item: { count: 1, id: "taxwl:warden_armor_boots" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["4D3B4196352FE47A"]
+			id: "7B155311C232CD2C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "00EA66A035D75783"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0345DCE37100725A"
+				item: { count: 1, id: "taxwl:warden_sword" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 20.5d
+		}
+		{
+			dependencies: ["4D3B4196352FE47A"]
+			id: "47D76F2D6EB0FA9B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "56BDEB2F4832937D"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6E6FEFE6685D9A5D"
+				item: { count: 1, id: "taxwl:warden_axe" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 20.5d
+		}
+		{
+			dependencies: ["5D1857D190B2D427"]
+			id: "3E396F61092B0D83"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "03D6963288C80961"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "39305E132A4EFE4B"
+					item: { count: 1, id: "minecraft:dragon_breath" }
+					type: "item"
+				}
+				{
+					id: "4EA604D7D81BC1EC"
+					item: { count: 1, id: "ends_delight:dragon_leg" }
+					type: "item"
+				}
+				{
+					id: "1B14C6E80F058966"
+					item: { count: 1, id: "ends_delight:dragon_tooth" }
+					type: "item"
+				}
+				{
+					id: "1B0925754139BD6C"
+					item: { count: 1, id: "ends_delight:chorus_succulent" }
+					type: "item"
+				}
+				{
+					id: "1FCF4135AA1DC340"
+					item: { count: 1, id: "minecraft:chorus_fruit" }
+					type: "item"
+				}
+				{
+					id: "4152779B646A9E71"
+					item: { count: 1, id: "ends_delight:shulker_meat" }
+					type: "item"
+				}
+				{
+					id: "4454EAB10ADFCA55"
+					item: { count: 1, id: "ends_delight:raw_ender_mite_meat" }
+					type: "item"
+				}
+				{
+					id: "665A41C73C753141"
+					item: { count: 1, id: "ends_delight:enderman_gristle" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 33.5d
+		}
+		{
+			dependencies: ["082132377562044A"]
+			id: "77591173BD443B5E"
+			rewards: [{
+				id: "41FF938F3EC608D9"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:story/mine_diamond"
+				criterion: ""
+				id: "609A1C2FB2CF70A8"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["77591173BD443B5E"]
+			id: "2DCD17527C0A4302"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2B6CB32AC2C8DD54"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:story/shiny_gear"
+				criterion: ""
+				id: "027769FCC35C1937"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["78BBC962E012C985"]
+			id: "135E1BBB0C5492FE"
+			shape: "square"
+			tasks: [{
+				id: "53298D6F47F81A3E"
+				item: { count: 1, id: "minecraft:chest" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["135E1BBB0C5492FE"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "ironchest:wood_to_copper_chest_upgrade"
+			}
+			id: "3E6E3D0B27C69044"
+			rewards: [{
+				id: "7E6C48CECAF0480A"
+				item: {
+					count: 1
+					id: "mynethersdelight:hotdog"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1E76E7300434D594"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ironchest:copper_chest)item(ironchest:wood_to_copper_chest_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3E6E3D0B27C69044"]
+			icon: {
+				id: "ironchest:copper_to_iron_chest_upgrade"
+			}
+			id: "58688BD8C72D453D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "761FB66735F36FDE"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "65982CAE553EB418"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ironchest:iron_chest)item(ironchest:wood_to_iron_chest_upgrade)item(ironchest:copper_to_iron_chest_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["58688BD8C72D453D"]
+			icon: {
+				id: "ironchest:iron_to_gold_chest_upgrade"
+			}
+			id: "2AD4FCF8C3CB3FCF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2FDD02CFE41526A9"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1F489396114336D0"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ironchest:gold_chest)item(ironchest:iron_to_gold_chest_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2AD4FCF8C3CB3FCF"]
+			icon: {
+				id: "ironchest:gold_to_diamond_chest_upgrade"
+			}
+			id: "06876A53AB740C2B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "141A676C872BF085"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "3DE2AEF850F5D9A7"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ironchest:diamond_chest)item(ironchest:gold_to_diamond_chest_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["06876A53AB740C2B"]
+			icon: {
+				id: "ironchest:diamond_to_obsidian_chest_upgrade"
+			}
+			id: "7F28F07855F37165"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14D001EFDB520519"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "30B58FC6737116EA"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ironchest:obsidian_chest)item(ironchest:diamond_to_obsidian_chest_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["78BBC962E012C985"]
+			id: "346D7D3760E1322B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3E53C2E1F5F861C1"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6C7F1A3C7A30209D"
+				item: { count: 1, id: "minecraft:crafter" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "120A38AC14A7B81F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "446A35A9AA297C5A"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					entity: "endermanoverhaul:mushroom_fields_enderman"
+					id: "3B54C5484C9717EE"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "endermanoverhaul:cave_enderman"
+					id: "742CEFB3AE512AB4"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "endermanoverhaul:swamp_enderman"
+					id: "6AAEA9FF9E3442A1"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "endermanoverhaul:snowy_enderman"
+					id: "0EE9A1FB7D717B13"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "endermanoverhaul:ice_spikes_enderman"
+					id: "11472267F1A8FC02"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "endermanoverhaul:savanna_enderman"
+					id: "15E1E0CB8DE2CC80"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "endermanoverhaul:crimson_forest_enderman"
+					id: "45CFB16211DE7529"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "endermanoverhaul:windswept_hills_enderman"
+					id: "3998153541F8D205"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "endermanoverhaul:nether_wastes_enderman"
+					id: "5EB8B3C26097F19D"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "endermanoverhaul:desert_enderman"
+					id: "77CE3665694B52F2"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "endermanoverhaul:coral_enderman"
+					id: "24042D62213CC31C"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "endermanoverhaul:badlands_enderman"
+					id: "2F21155EDCB9DA41"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "endermanoverhaul:end_enderman"
+					id: "1705A94E51A07495"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "endermanoverhaul:end_islands_enderman"
+					id: "548761B432D2F836"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "endermanoverhaul:warped_forest_enderman"
+					id: "26E03025B0B5542D"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "endermanoverhaul:flower_fields_enderman"
+					id: "2A6DB60350281DD5"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "endermanoverhaul:dark_oak_enderman"
+					id: "03695DC204E306DA"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "mutantmonsters:mutant_enderman"
+					id: "6B0619359394FB8B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 14.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6628177557AE46DD"]
+			id: "72FD9311B0107E3B"
+			tasks: [
+				{
+					count: 4L
+					id: "09FE1D6BDFC975C7"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "70E191BB38C65BA2"
+					item: { count: 1, id: "minecraft:raw_copper" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4359D96F4097A17A"
+					item: { count: 1, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["72FD9311B0107E3B"]
+			dependency_requirement: "one_started"
+			id: "06D2F55394351E8B"
+			tasks: [{
+				id: "44A50F7AFA508965"
+				item: { count: 1, id: "minecraft:lantern" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["77591173BD443B5E"]
+			id: "761ACB0DF22128F9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "557635A5B2C7640E"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1F0EA5A6E129459A"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["3728A40E65B2AED7"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "ironfurnaces:upgrade_copper"
+			}
+			id: "4298AEA63A8405AF"
+			rewards: [{
+				id: "70AAD8CA760DC595"
+				item: {
+					count: 1
+					id: "ends_delight:ender_noodle"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7A0D864BAD37A618"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ironfurnaces:copper_furnace)item(ironfurnaces:upgrade_copper))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["72DBB4DA9C448B24"]
+			id: "7B854667875047F4"
+			tasks: [{
+				count: 4L
+				id: "2B75A0E256EE8023"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:planks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["614A308FAAE36120"]
+			id: "5CF53D583F4332D2"
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				id: "2861C6156C605E02"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(waystones:waystones)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["3347B8584F8AB6B3"]
+			id: "10185DAE93A47F53"
+			invisible: true
+			rewards: [
+				{
+					count: 2
+					id: "67D4601052BE1613"
+					item: {
+						count: 1
+						id: "minersdelight:seasoned_arthropods"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound symrak:task_complete player @s ~ ~ ~ 0.6"
+					id: "3CCA5ABB551583F3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "create_ironworks:copper_sword"
+				}
+				id: "6100CB483654CB8A"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 72000
+			}]
+			x: 1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["10185DAE93A47F53"]
+			id: "6108395DAA005A7D"
+			invisible: true
+			rewards: [
+				{
+					count: 4
+					id: "263D4253E7401488"
+					item: {
+						count: 1
+						id: "supplementaries:bomb"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound symrak:task_complete player @s ~ ~ ~ 0.6"
+					id: "34A77097475DDBF1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "iceandfire:silver_sword"
+				}
+				id: "7D10846905684193"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 216000
+			}]
+			x: 3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["6108395DAA005A7D"]
+			id: "17E23A4A0B538310"
+			invisible: true
+			rewards: [
+				{
+					id: "4114EE53E1267662"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:dark_atrium"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound symrak:task_complete player @s ~ ~ ~ 0.6"
+					id: "6E5B23ABDE27386D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:iron_sword"
+				}
+				id: "640760D8C778D22C"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 360000
+			}]
+			x: 4.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["17E23A4A0B538310"]
+			id: "42C7C3656F0249EA"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/playsound symrak:task_complete player @s ~ ~ ~ 0.6"
+					id: "6832591CF91ABB81"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					id: "6CADC8BDC92A0E7B"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					type: "item"
+				}
+				{
+					id: "3FD90F842FD0609E"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:death_totem"
+					}
+					type: "item"
+				}
+				{
+					id: "77A8792658EA4ECB"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:hound_trap"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "create_ironworks:bronze_sword"
+				}
+				id: "448D6A2F130D617B"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 720000
+			}]
+			x: 6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["42C7C3656F0249EA"]
+			id: "140D3289EC83A5C9"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/playsound symrak:task_complete player @s ~ ~ ~ 0.6"
+					id: "5509C627D98686C6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					count: 4
+					id: "3A720BD7D4E1E1AB"
+					item: {
+						count: 1
+						id: "irons_spellbooks:epic_ink"
+					}
+					type: "item"
+				}
+				{
+					id: "0A373CFF6D5E88F6"
+					item: {
+						count: 1
+						id: "irons_spellbooks:lesser_spell_slot_upgrade"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:golden_sword"
+				}
+				id: "6431647A2D83A957"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1080000
+			}]
+			x: 7.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["4A482ECC150B59A0"]
+			id: "3CA3843EF6CDEF9B"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/playsound symrak:goal_complete master @s ~ ~ ~ 0.6"
+					id: "69A9EE2CD67C65D8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					id: "073003121755BA33"
+					item: {
+						count: 1
+						id: "alshanex_familiars:healing_curio"
+					}
+					type: "item"
+				}
+				{
+					id: "608BFC9B8BE9669A"
+					item: {
+						count: 1
+						id: "alshanex_familiars:cleric_trinket"
+					}
+					type: "item"
+				}
+				{
+					id: "1BEC27F963A85C71"
+					item: {
+						components: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 10
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+						count: 1
+						id: "irons_spellbooks:villager_spell_book"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:netherite_sword"
+				}
+				id: "2124980388D67FC8"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1728000
+			}]
+			x: 10.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3CA3843EF6CDEF9B"]
+			id: "5FF9E0665BB138D6"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/playsound symrak:goal_complete master @s ~ ~ ~ 0.6"
+					id: "431B3A9F2CA732B0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					id: "7B5666667E5B8DF8"
+					item: {
+						components: {
+							"minecraft:stored_enchantments": {
+								levels: {
+									"minecraft:protection": 12
+								}
+							}
+						}
+						count: 1
+						id: "minecraft:enchanted_book"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "taxwl:warden_sword"
+				}
+				id: "3EB3CE7C28691AAF"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2160000
+			}]
+			x: 12.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["5DBB28805EA2B7C4"]
+			id: "3347B8584F8AB6B3"
+			invisible: true
+			rewards: [
+				{
+					id: "60618730E04EC629"
+					item: {
+						count: 1
+						id: "farmersdelight:pasta_with_meatballs"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound symrak:task_complete player @s ~ ~ ~ 0.6"
+					id: "1B1ED61D71FF63BE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:stone_sword"
+				}
+				id: "2FF9E3558AFE5C53"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 36000
+			}]
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["5FF9E0665BB138D6"]
+			id: "6191C2B75F27D16B"
+			invisible: true
+			rewards: [
+				{
+					count: 3
+					id: "49E4C0C9C2D1C728"
+					item: {
+						count: 1
+						id: "irons_spellbooks:legendary_ink"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound symrak:goal_complete master @s ~ ~ ~ 0.6"
+					id: "09302D040A1C684B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "iceandfire:dragonbone_sword_lightning"
+				}
+				id: "745C7C05DD8F4A41"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 2880000
+			}]
+			x: 13.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["6191C2B75F27D16B"]
+			icon: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [{
+							id: "irons_spellbooks:counterspell"
+							index: 0
+							level: 1
+							locked: 1b
+						}]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 1b
+					}
+				}
+				id: "irons_spellbooks:spellbreaker"
+			}
+			id: "6D408E5617822543"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:ui.toast.challenge_complete"
+					id: "55485B2285E4076F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					count: 5
+					id: "114EB311BFA0F6D7"
+					item: {
+						count: 1
+						id: "iceandfire:dragonsteel_fire_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "187FB2ECF26DC16E"
+					item: {
+						count: 1
+						id: "iceandfire:dragonsteel_ice_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "78355480F78228BF"
+					item: {
+						count: 1
+						id: "iceandfire:dragonsteel_lightning_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			tasks: [{
+				icon: {
+					id: "iceandfire:dragonsteel_fire_sword"
+				}
+				id: "3BB3AD4B463D9079"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 3456000
+			}]
+			x: 15.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["6D408E5617822543"]
+			icon: {
+				id: "simplyswords:toxic_longsword"
+			}
+			id: "71F8AE5ABA013C6D"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:ui.toast.challenge_complete"
+					id: "676CDCB794978FB3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					count: 32
+					id: "2D62706FC50BB3C0"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:dark_atrium"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					components: {
+						"irons_spellbooks:spell_container": {
+							data: [{
+								id: "irons_spellbooks:counterspell"
+								index: 0
+								level: 1
+								locked: 1b
+							}]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+					id: "irons_spellbooks:spellbreaker"
+				}
+				id: "7FC869E8077F0DC8"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 4320000
+			}]
+			x: 16.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["71F8AE5ABA013C6D"]
+			icon: {
+				id: "iceandfire:dragonsteel_fire_sword"
+			}
+			id: "26FBA6BA5830D2CC"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:ui.toast.challenge_complete"
+					id: "404A41934FEEF16E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					id: "63B8042F61B627A9"
+					item: {
+						count: 1
+						id: "sophisticatedbuilding:building_upgrade_omega"
+					}
+					type: "item"
+				}
+				{
+					id: "499A540806A45002"
+					item: {
+						count: 1
+						id: "sophisticatedbuilding:reach_upgrade3"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "70C37DDA7E6C7DEA"
+					item: {
+						count: 1
+						id: "create:builders_tea"
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.25d
+			tasks: [{
+				icon: {
+					components: {
+						"irons_spellbooks:spell_container": {
+							data: [{
+								id: "irons_spellbooks:echoing_strikes"
+								index: 0
+								level: 5
+								locked: 1b
+							}]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+					id: "irons_spellbooks:amethyst_rapier"
+				}
+				id: "4A8884D1DDC3A54C"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 5184000
+			}]
+			x: 18.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["26FBA6BA5830D2CC"]
+			icon: {
+				id: "simplyswords:awakened_lichblade"
+			}
+			id: "6AD80AB3738940F7"
+			invisible: true
+			rewards: [
+				{
+					id: "1C2A6063EF4C8CA0"
+					item: {
+						count: 1
+						id: "iceandfire:godly_dragon_seeker"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:ui.toast.challenge_complete"
+					id: "2BD986D8F22426CA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					id: "2A131C51E4B5D298"
+					item: {
+						count: 1
+						id: "iceandfire:creative_dragon_meal"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				icon: {
+					id: "cataclysm:the_incinerator"
+				}
+				id: "55B64EC6CF95C6BF"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 7200000
+			}]
+			x: 21.0d
+			y: -6.5d
+		}
+		{
+			id: "5DBB28805EA2B7C4"
+			invisible: true
+			rewards: [
+				{
+					count: 2
+					id: "31ED2B8AEA06B730"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:chocolate_heart"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound symrak:task_complete player @s ~ ~ ~ 0.6"
+					id: "075E14EB55EA6882"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:wooden_sword"
+				}
+				id: "6D4CAC96A222896D"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 12000
+			}]
+			x: -1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["140D3289EC83A5C9"]
+			id: "4A482ECC150B59A0"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/playsound symrak:goal_complete master @s ~ ~ ~ 0.6"
+					id: "26F6012147752FA9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					id: "3AB32E471B390D6A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:mana_upgrade_orb"
+					}
+					type: "item"
+				}
+				{
+					id: "18FE3229A60A97C1"
+					item: {
+						count: 1
+						id: "irons_spellbooks:protection_upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:diamond_sword"
+				}
+				id: "62ACEFE70BEA820F"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1440000
+			}]
+			x: 9.0d
+			y: -6.5d
+		}
+		{
+			icon_scale: 1.4d
+			id: "03313F8740855931"
+			invisible: true
+			rewards: [{
+				id: "540A76774F56C57B"
+				item: {
+					count: 1
+					id: "ends_delight:chorus_flower_tea"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/gluttony.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "5C2EB655B8EDD974"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 1
+			}]
+			x: -16.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["10F086B0065C41C3"]
+			icon_scale: 1.4d
+			id: "1E04A6F18AE5E0A5"
+			invisible: true
+			rewards: [{
+				count: 2
+				id: "37657DB06C066750"
+				item: {
+					count: 1
+					id: "ends_delight:dragon_leg_with_sauce"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/blood_slash.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "329031EF6EE2F56A"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 10
+			}]
+			x: -14.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["1E04A6F18AE5E0A5"]
+			icon_scale: 1.4d
+			id: "2BB3EC9113760201"
+			invisible: true
+			rewards: [{
+				id: "1A7AB7736C21EA83"
+				item: {
+					count: 1
+					id: "born_in_chaos_v1:death_totem"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/blood_needles.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "0D4B7D09C2CEEACC"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 25
+			}]
+			x: -13.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["2BB3EC9113760201"]
+			icon_scale: 1.4d
+			id: "130DB57DBEAC9821"
+			invisible: true
+			rewards: [{
+				id: "765D5A191DBF01FD"
+				item: {
+					count: 1
+					id: "resptoken:respawn_token"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/sacrifice.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "02138A6FFEC719ED"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 50
+			}]
+			x: -12.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["08E3CC63363E637A"]
+			icon_scale: 1.4d
+			id: "5407386E2DE1BB93"
+			invisible: true
+			rewards: [{
+				count: 4
+				id: "5C6DCEF926C82FD0"
+				item: {
+					count: 1
+					id: "ends_delight:steamed_dragon_egg"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/acupuncture.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "44B6A6BD5355DF4A"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 100
+			}]
+			x: -10.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["70026422724236B8"]
+			icon_scale: 1.4d
+			id: "5A62D1185900677B"
+			invisible: true
+			rewards: [{
+				count: 8
+				id: "651352DF1B1A2157"
+				item: {
+					count: 1
+					id: "born_in_chaos_v1:elixir_of_vampirism"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/raise_dead.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "5E62D306DB34666C"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 250
+			}]
+			x: -8.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["5A62D1185900677B"]
+			icon_scale: 1.4d
+			id: "74A795B828452D05"
+			invisible: true
+			rewards: [{
+				count: 64
+				id: "268EC7F8DC99C916"
+				item: {
+					count: 1
+					id: "minecraft:enchanted_golden_apple"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/ray_of_siphoning.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "1ABFA7C1095FA96F"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 500
+			}]
+			x: -7.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["427AEDF440C086E4"]
+			icon_scale: 1.4d
+			id: "090234D998228B26"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"Ты умер уже 1000 раз. Ты точно делаешь всё так?\",\"color\":\"red\"}"
+					id: "4348CE7391BC24D8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					id: "6BDB54243B09DA58"
+					item: {
+						components: {
+							"minecraft:custom_name": "\"Ботинки Второго Шанса\""
+							"relics:data": {
+								abilities: {
+									abilities: {
+										fall: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
+											}
+											lock: {
+												breaks: 5
+											}
+											points: 10
+											research: {
+												links: { }
+												researched: 1b
+											}
+											stats: {
+												modifier: {
+													initialValue: 4.0d
+												}
+											}
+										}
+										passive: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
+											}
+											lock: {
+												breaks: 5
+											}
+											points: 0
+											research: {
+												links: { }
+												researched: 1b
+											}
+											stats: { }
+										}
+										resurrected: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
+											}
+											lock: {
+												breaks: 5
+											}
+											points: 10
+											research: {
+												links: { }
+												researched: 1b
+											}
+											stats: {
+												chance: {
+													initialValue: 0.1d
+												}
+											}
+										}
+									}
+								}
+								leveling: {
+									experience: 0
+									level: 15
+									luck: 0
+									points: 0
+								}
+							}
+						}
+						count: 1
+						id: "artifacts:kitty_slippers"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/blessing_of_life.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "6FAE521A398AB9A2"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 1000
+			}]
+			x: -5.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["03313F8740855931"]
+			icon_scale: 1.4d
+			id: "10F086B0065C41C3"
+			invisible: true
+			rewards: [{
+				id: "719AEFC0D33A16D0"
+				item: {
+					count: 1
+					id: "ends_delight:ender_sausage"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/healing_circle.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "201846200B07E0B7"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 5
+			}]
+			x: -15.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["135E1BBB0C5492FE"]
+			id: "4ED53EE0585478B7"
+			shape: "gear"
+			tasks: [
+				{
+					count: 6L
+					id: "63F73CB7044F1261"
+					item: { count: 1, id: "toms_storage:inventory_cable" }
+					type: "item"
+				}
+				{
+					id: "5BE3C5A491AF2302"
+					item: { count: 1, id: "toms_storage:inventory_cable_connector" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4ED53EE0585478B7"]
+			id: "7CF01A6F9EC12A3F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "562E1A247DF6C3A6"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "556F073A16BCA479"
+				item: { count: 1, id: "toms_storage:inventory_connector" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7CF01A6F9EC12A3F"]
+			id: "54EE56E9F3C6E4EB"
+			shape: "gear"
+			tasks: [{
+				id: "39C47A111F041B86"
+				item: { count: 1, id: "toms_storage:storage_terminal" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["54EE56E9F3C6E4EB"]
+			id: "72E69994D6878560"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1A22A0F8D2A3449C"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "3C41EED6182351B4"
+				item: { count: 1, id: "toms_storage:crafting_terminal" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["72FD9311B0107E3B"]
+			dependency_requirement: "one_started"
+			id: "30C72F705AC73761"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2875CB02FA4371F4"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				count: 6L
+				id: "0D79C6DB3070F71E"
+				item: { count: 1, id: "supplementaries:bomb" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["72FD9311B0107E3B"]
+			dependency_requirement: "one_started"
+			id: "19BB6FE96351E0BF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6BF04C664BCBBCB2"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "47B84578363D803C"
+					item: { count: 1, id: "supplementaries:cannon" }
+					type: "item"
+				}
+				{
+					id: "385EBBB38A98B098"
+					item: { count: 1, id: "supplementaries:cannonball" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0B10E31C43116ACA"]
+			icon: {
+				components: {
+					"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/blood_step.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "1312756D7402E55E"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/say Уважаемый @p! Благодарю вас за 150 часов игры в сборку Enigma. А теперь я вас попрошу об услуге. ВЫЙДИ ПОТРОГАЙ ТРАВУ!!!!!"
+					id: "17A0428DB0C2F349"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					id: "1337A37637CD8F7A"
+					item: {
+						count: 1
+						id: "create:handheld_worldshaper"
+					}
+					type: "item"
+				}
+				{
+					id: "353FB28809D0F350"
+					item: {
+						count: 1
+						id: "create:creative_motor"
+					}
+					type: "item"
+				}
+				{
+					id: "6A0B4A70FB95A5DC"
+					item: {
+						count: 1
+						id: "create:creative_fluid_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "46C8CBC7EF0EE69B"
+					item: {
+						count: 1
+						id: "create:creative_crate"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound cataclysm:black_hole_closing master @s ~ ~ ~ 100 0.5"
+					id: "45CB836C1E9259AB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					id: "3F095267EF4AAB0D"
+					item: {
+						count: 1
+						id: "create_sa:creative_filling_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "3B0CF0D715994094"
+					item: {
+						count: 1
+						id: "create:creative_blaze_cake"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 6.0d
+			tasks: [{
+				id: "327CD00F97B471E5"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 10800000
+			}]
+			x: 30.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["6AD80AB3738940F7"]
+			icon: {
+				components: {
+					"ftbquests:icon": "biomesoplenty:block/anomaly"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.5d
+			id: "0B10E31C43116ACA"
+			invisible: true
+			rewards: [
+				{
+					id: "0AEF4C64C6479A66"
+					item: {
+						components: {
+							"relics:data": {
+								abilities: {
+									abilities: {
+										cloning: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
+											}
+											lock: {
+												breaks: 5
+											}
+											points: 10
+											research: {
+												links: { }
+												researched: 1b
+											}
+											stats: {
+												chance: {
+													initialValue: 0.1d
+												}
+											}
+										}
+										mayhem: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
+											}
+											lock: {
+												breaks: 5
+											}
+											points: 10
+											research: {
+												links: { }
+												researched: 1b
+											}
+											stats: {
+												bounces: {
+													initialValue: 4.0d
+												}
+												chance: {
+													initialValue: 0.15d
+												}
+												damage: {
+													initialValue: 0.2d
+												}
+											}
+										}
+									}
+								}
+								leveling: {
+									experience: 0
+									level: 15
+									luck: 0
+									points: 0
+								}
+							}
+						}
+						count: 1
+						id: "relics:shadow_glaive"
+					}
+					type: "item"
+				}
+				{
+					id: "1805B420907886F6"
+					item: {
+						components: {
+							"relics:data": {
+								abilities: {
+									abilities: {
+										backstab: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
+											}
+											lock: {
+												breaks: 5
+											}
+											points: 10
+											research: {
+												links: { }
+												researched: 1b
+											}
+											stats: {
+												damage: {
+													initialValue: 1.5d
+												}
+												distance: {
+													initialValue: 15.0d
+												}
+											}
+										}
+										vanish: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 1b
+											}
+											lock: {
+												breaks: 5
+											}
+											points: 10
+											research: {
+												links: { }
+												researched: 1b
+											}
+											stats: {
+												light: {
+													initialValue: 2.0d
+												}
+												speed: {
+													initialValue: 0.35d
+												}
+											}
+										}
+									}
+								}
+								leveling: {
+									experience: 0
+									level: 10
+									luck: 0
+									points: 0
+								}
+							}
+						}
+						count: 1
+						id: "relics:midnight_robe"
+					}
+					type: "item"
+				}
+				{
+					id: "478F4A142B3BBB9D"
+					item: {
+						components: {
+							"relics:data": {
+								abilities: {
+									abilities: {
+										runner: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
+											}
+											lock: {
+												breaks: 5
+											}
+											points: 10
+											research: {
+												links: { }
+												researched: 1b
+											}
+											stats: {
+												speed: {
+													initialValue: 0.5d
+												}
+											}
+										}
+									}
+								}
+								leveling: {
+									experience: 0
+									level: 10
+									luck: 0
+									points: 0
+								}
+							}
+						}
+						count: 1
+						id: "artifacts:running_shoes"
+					}
+					type: "item"
+				}
+				{
+					id: "6DC00C3CA4229882"
+					item: {
+						components: {
+							"relics:data": {
+								abilities: {
+									abilities: {
+										phlebotomy: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
+											}
+											lock: {
+												breaks: 5
+											}
+											points: 10
+											research: {
+												links: { }
+												researched: 1b
+											}
+											stats: {
+												attack_speed: {
+													initialValue: 0.01d
+												}
+												heal: {
+													initialValue: 2.5E-4d
+												}
+												movement_speed: {
+													initialValue: 0.025d
+												}
+											}
+										}
+										rage: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
+											}
+											lock: {
+												breaks: 5
+											}
+											points: 10
+											research: {
+												links: { }
+												researched: 1b
+											}
+											stats: {
+												dealt_damage: {
+													initialValue: 0.005d
+												}
+												duration: {
+													initialValue: 2.0d
+												}
+												incoming_damage: {
+													initialValue: 0.005d
+												}
+											}
+										}
+										spurt: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
+											}
+											lock: {
+												breaks: 5
+											}
+											points: 10
+											research: {
+												links: { }
+												researched: 1b
+											}
+											stats: {
+												cooldown: {
+													initialValue: 15.0d
+												}
+												damage: {
+													initialValue: 0.25d
+												}
+												distance: {
+													initialValue: 8.0d
+												}
+											}
+										}
+									}
+								}
+								leveling: {
+									experience: 0
+									level: 20
+									luck: 0
+									points: 0
+								}
+							}
+						}
+						count: 1
+						id: "relics:rage_glove"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:ui.toast.challenge_complete"
+					id: "61BF8202DD280459"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 3.0d
+			tasks: [{
+				id: "205EE23CBDA75DB9"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 8640000
+			}]
+			x: 25.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["72FD9311B0107E3B"]
+			dependency_requirement: "one_started"
+			id: "026A8EBE80C18C36"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B268553FE31714F"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "1982537DB6CD63FA"
+					item: { count: 1, id: "chimes:iron_chimes" }
+					type: "item"
+				}
+				{
+					id: "0D0FE5AB049D7D46"
+					item: { count: 1, id: "chimes:copper_chimes" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["090234D998228B26"]
+			icon_scale: 1.4d
+			id: "07CAF52A7763EB4B"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"Хватит уже умирать...\",\"color\":\"dark_red\"}"
+					id: "13B090EFC85E2EE9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					id: "0F40D1F32B5ED821"
+					item: {
+						components: {
+							"minecraft:custom_name": "\"Амулет Бессмертия\""
+							"relics:data": {
+								abilities: {
+									abilities: {
+										ascension: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
+											}
+											lock: {
+												breaks: 5
+											}
+											points: 5
+											research: {
+												links: { }
+												researched: 1b
+											}
+											stats: {
+												duration: {
+													initialValue: 1.0d
+												}
+												max_duration: {
+													initialValue: 15.0d
+												}
+											}
+										}
+										faith: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
+											}
+											lock: {
+												breaks: 5
+											}
+											points: 10
+											research: {
+												links: { }
+												researched: 1b
+											}
+											stats: {
+												damage: {
+													initialValue: 0.75d
+												}
+												health: {
+													initialValue: 0.25d
+												}
+												radius: {
+													initialValue: 10.0d
+												}
+											}
+										}
+										penitence: {
+											extender: {
+												cooldown: 0
+												cooldownCap: 0
+												ticking: 0b
+											}
+											lock: {
+												breaks: 5
+											}
+											points: 10
+											research: {
+												links: { }
+												researched: 1b
+											}
+											stats: {
+												amount: {
+													initialValue: 0.5d
+												}
+											}
+										}
+									}
+								}
+								leveling: {
+									experience: 0
+									level: 20
+									luck: 0
+									points: 0
+								}
+							}
+						}
+						count: 1
+						id: "relics:holy_locket"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/burning_dash.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "1612A85CAF84BC61"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 1666
+			}]
+			x: -4.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["761ACB0DF22128F9"]
+			id: "06F5F554997F1786"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3854C3C3AF09923C"
+				table_id: 6928075770322552152L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0047BE32FC0A26C2"
+				item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["06F5F554997F1786"]
+			id: "3EAB17FC3948C00B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "173F867CF7E2FC55"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3F7907B843F074F9"
+				item: { count: 1, id: "sophisticatedbackpacks:gold_backpack" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["3EAB17FC3948C00B"]
+			id: "2AF2BFCEB9C677D8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "703589D3450E991C"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "671383818A7A4A39"
+				item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["2AF2BFCEB9C677D8"]
+			id: "4958296C6DCC1BA7"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1F44D89FB8550E55"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5648A16971CBF712"
+					table_id: 6928075770322552152L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "18577234FA283ADE"
+					table_id: 6572916814824322596L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5AB6ED2FFD88CE1A"
+					table_id: 7666579675015130012L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "232D9FCBF46152B1"
+					table_id: 7370580252253006697L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3BB46943347882EC"
+				item: { count: 1, id: "sophisticatedbackpacks:netherite_backpack" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["29D15F38DF1E24E2"]
+			id: "5B0BC235A74C35AE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1A73DB45F5CFC640"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "3748CE684767A51F"
+					item: { count: 1, id: "mynethersdelight:hoglin_loin" }
+					type: "item"
+				}
+				{
+					id: "599CC0FB2394D35B"
+					item: { count: 1, id: "mynethersdelight:ghasta" }
+					type: "item"
+				}
+				{
+					id: "274D284A5D12E3AA"
+					item: { count: 1, id: "mynethersdelight:strider_slice" }
+					type: "item"
+				}
+				{
+					id: "295A9955D2E58697"
+					item: { count: 1, id: "mynethersdelight:bullet_pepper" }
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 28.5d
+		}
+		{
+			dependencies: ["5B0BC235A74C35AE"]
+			id: "46B7A1F5644DE749"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "50C72FD39D087244"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7E8C45E489BBD1C7"
+				item: { count: 1, id: "mynethersdelight:striderloaf" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 29.5d
+		}
+		{
+			dependencies: ["6628177557AE46DD"]
+			hide_until_deps_complete: true
+			id: "57002C11B3E14FE0"
+			rewards: [{
+				id: "3981BC3288A4159F"
+				item: {
+					count: 1
+					id: "mynethersdelight:fried_hoglin_chop"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3EDF09E92AE307F7"
+				item: { count: 1, id: "create_ironworks:copper_pickaxe" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["57002C11B3E14FE0"]
+			hide_until_deps_complete: true
+			id: "675E0C488E61FAF4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "144C7A5A54FA202B"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4C39E96396B181D0"
+				item: { count: 1, id: "create_ironworks:bronze_pickaxe" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["558EB081455B49FE"]
+			id: "2055B7E7ACCD65C7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "26BFC3F1C0046302"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "04ACE4BA141D48D3"
+				item: { count: 1, id: "create_ironworks:brass_pickaxe" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["22B87FDBBA238919"]
+			id: "791BEF5E57ED9913"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7E1CFB0539703E71"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7535FF96C0AD1393"
+				item: { count: 1, id: "create_ironworks:steel_pickaxe" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6628177557AE46DD"]
+			hide_until_deps_complete: true
+			id: "58E56E0C3C959AAC"
+			rewards: [{
+				id: "319E877299B78594"
+				item: {
+					count: 1
+					id: "minersdelight:insect_sandwich"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "59282B27F56903E6"
+				item: { count: 1, id: "create_ironworks:copper_hammer" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["58E56E0C3C959AAC"]
+			hide_until_deps_complete: true
+			id: "5289D620E9E839F5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7A4C063E82F538F1"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "22319BD1EBEE8C25"
+				item: { count: 1, id: "create_ironworks:iron_hammer" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["58E56E0C3C959AAC"]
+			hide_until_deps_complete: true
+			id: "501717F9554DF0F6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "498EE8F0EDA6AB70"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1993BF3077FA118A"
+				item: { count: 1, id: "create_ironworks:bronze_hammer" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5289D620E9E839F5"]
+			id: "464F983563B93871"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "153950D2E3ABE3E4"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3B84F8361E8357D2"
+				item: { count: 1, id: "create_ironworks:diamond_hammer" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["558EB081455B49FE"]
+			id: "70662AF36FE2825D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "47902A260C76D937"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7A976CBFED84D17A"
+				item: { count: 1, id: "minecraft:netherite_pickaxe" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["464F983563B93871"]
+			id: "0E90B0B896F0D23B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2DD0A33CBB672170"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2D36DE3B440CEF63"
+				item: { count: 1, id: "create_ironworks:netherite_hammer" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["464F983563B93871"]
+			id: "0A7CCACA67514803"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "11ED5CFBCD70E73B"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7C0B925B767CE34E"
+				item: { count: 1, id: "create_ironworks:steel_hammer" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5289D620E9E839F5"]
+			id: "6BAA95837C22849A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A629AE827AA76FC"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "188E4D4F0E3EFF56"
+				item: { count: 1, id: "create_ironworks:brass_hammer" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["6628177557AE46DD"]
+			hide_until_deps_complete: true
+			id: "0116EEDAB73DC6E8"
+			rewards: [{
+				count: 2
+				id: "1A58457CF4012F85"
+				item: {
+					count: 1
+					id: "mynethersdelight:hot_wings"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "400090B7F9C25B0C"
+				item: { count: 1, id: "minecraft:raw_copper" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0116EEDAB73DC6E8"]
+			id: "11D01BD2CAC3D9E3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "31A4371EB824A96E"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "4FD3AE61BC9AD158"
+				item: { count: 1, id: "minecraft:raw_iron" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["507D71DE5EAF192D"]
+			id: "6F05155BD7815F34"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "116973999E85DBF6"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "58A476D0F7D188DE"
+				item: { count: 1, id: "minecraft:raw_gold" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["11D01BD2CAC3D9E3"]
+			id: "21C332BD7CF21364"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3D7E8FF5CF6EEB10"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "5B2943DBD4105E44"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:raw_materials/silver)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1EAC369AEE8B80CD"]
+			id: "37DA68686A381D64"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "78ADC07D153B414D"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				count: 16L
+				id: "5BC9F8A7409FD9FF"
+				item: { count: 1, id: "minecraft:emerald" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0E97EF776BB64301"]
+			id: "279CD405BF2DF977"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "65BEED2B0A41D02F"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				count: 32L
+				id: "45FF1590FFB7E9A2"
+				item: { count: 1, id: "minecraft:lapis_lazuli" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["37DA68686A381D64"]
+			id: "0E97EF776BB64301"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "05BB3803B7FE5EB6"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "138249689DCAFE2E"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["279CD405BF2DF977"]
+			id: "5AC80378D6985B7F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3251D36EE9652806"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "2FA42F7A8666BA77"
+				item: { count: 1, id: "minecraft:amethyst_shard" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6F05155BD7815F34"]
+			id: "3660213F6CA13BD2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "149A43DD3082EFB8"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "27D3023903EAE323"
+				item: { count: 1, id: "minecraft:ancient_debris" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0116EEDAB73DC6E8"]
+			id: "14D0BA8139DE13D4"
+			rewards: [{
+				count: 3
+				id: "3CE8C5E69301C530"
+				item: {
+					count: 1
+					id: "ends_delight:end_barbecue_stick"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 64L
+				id: "241E5438FA6875D4"
+				item: { count: 1, id: "minecraft:copper_ingot" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["11D01BD2CAC3D9E3"]
+			id: "5582AF99A3E8E07D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "532100C27D6EE29B"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				count: 64L
+				id: "1F34B26174220D04"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["21C332BD7CF21364"]
+			id: "40CC8006C9DD4211"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "63D2044115C4C5C2"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				count: 64L
+				id: "5C6793895E8D13E6"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/silver)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["6F05155BD7815F34"]
+			id: "5CCC4CF5E847A17E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0D4D33F0EE7D02A0"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				count: 64L
+				id: "719EDEB2D4DC6EAE"
+				item: { count: 1, id: "minecraft:gold_ingot" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["3660213F6CA13BD2"]
+			id: "7FEB2B048D10E1EA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3BA1475C1235E78C"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "0577F869A23A2DF3"
+				item: { count: 1, id: "minecraft:netherite_ingot" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5AC80378D6985B7F"]
+			id: "722A1E6CE1EDC182"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A82CD2BB7B80C0E"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				count: 32L
+				id: "138FE18500071617"
+				item: { count: 1, id: "minecraft:quartz" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6628177557AE46DD"]
+			hide_until_deps_complete: true
+			id: "1EAC369AEE8B80CD"
+			rewards: [{
+				count: 2
+				id: "5F06884102296157"
+				item: {
+					count: 1
+					id: "ends_delight:enderman_gristle_stew"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "4F7F3040307B1EC5"
+				item: { count: 1, id: "minecraft:flint" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["21C332BD7CF21364"]
+			id: "507D71DE5EAF192D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "004F7764BCDB6FA8"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "3CA1ECA544DE8786"
+				item: { count: 1, id: "create_ironworks:raw_tin" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["507D71DE5EAF192D"]
+			id: "205F379202601814"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "17BBA2723EA27541"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				count: 64L
+				id: "12027EE0EF4687D9"
+				item: { count: 1, id: "create_ironworks:tin_ingot" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["78BBC962E012C985"]
+			id: "785D7A73006CF236"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A4B487D740258FE"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4A43B4A92CDF6F37"
+				item: { count: 1, id: "dummmmmmy:target_dummy" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["18CBC1FC9C37932C"]
+			id: "4E73B8A172791921"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4F853D3B4BF38068"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "237CA8D12326AA34"
+				item: { count: 1, id: "tiered:toolsmiths_hammer" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["6628177557AE46DD"]
+			hide_until_deps_complete: true
+			id: "5AD8D0EAEED1871B"
+			rewards: [{
+				count: 3
+				id: "11C631CC012CEFAC"
+				item: {
+					count: 1
+					id: "oceansdelight:baked_tentacle_on_a_stick"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "75FBD7A9B85F82C3"
+				item: { count: 1, id: "create_ironworks:copper_paxel" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5AD8D0EAEED1871B"]
+			hide_until_deps_complete: true
+			id: "77CBFBFFB066C715"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A4CB83FB4AA207F"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4C807C3E24C9672F"
+				item: { count: 1, id: "create_ironworks:bronze_paxel" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5AD8D0EAEED1871B"]
+			hide_until_deps_complete: true
+			id: "03D865C93A7C690C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12FDE49D3969FA2B"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "775DDE5AA4EF5F57"
+				item: { count: 1, id: "create_ironworks:iron_paxel" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["03D865C93A7C690C"]
+			id: "203FB5391E203C4C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "411A93F05BA27FAA"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7DFF4757763B0F3A"
+				item: { count: 1, id: "create_ironworks:diamond_paxel" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["203FB5391E203C4C"]
+			id: "78F9D77E1FE2DEA5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5B90CFCD4E00979F"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6F8774BF12025CDD"
+				item: { count: 1, id: "create_ironworks:steel_paxel" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["03D865C93A7C690C"]
+			id: "689BB02E8D20437F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "50876012F6414923"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1221732D6743628E"
+				item: { count: 1, id: "create_ironworks:brass_paxel" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["203FB5391E203C4C"]
+			id: "2D327EAD6DF272E1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "01CFCC92FA8303E2"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5F34FAE2CE50CF81"
+				item: { count: 1, id: "create_ironworks:netherite_paxel" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["614A308FAAE36120"]
+			id: "37CB91DC865A5BD6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2CCF5AC93E94C416"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6EDCB962365E4A74"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(smallships:cogs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["614A308FAAE36120"]
+			id: "7EFD903EF932AAF8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5C339496A0A4D92E"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5F0F1EBB05446FF4"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(smallships:briggs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["614A308FAAE36120"]
+			id: "222FC155E0E45755"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "377777539F383542"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0D4A52B8D42C71B3"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(smallships:galleys)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["614A308FAAE36120"]
+			id: "03BAC8F3A2C9BAB6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0D35857BAD53E2EE"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4357FC521C1B7105"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(smallships:drakkars)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["130DB57DBEAC9821"]
+			icon_scale: 1.4d
+			id: "08E3CC63363E637A"
+			invisible: true
+			rewards: [{
+				count: 2
+				id: "6842818222A9EEE4"
+				item: {
+					count: 1
+					id: "born_in_chaos_v1:transforming_easter_cake"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/devour.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "2FFE666640C7BA3F"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 75
+			}]
+			x: -11.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["5407386E2DE1BB93"]
+			icon_scale: 1.4d
+			id: "70026422724236B8"
+			invisible: true
+			rewards: [{
+				count: 5
+				id: "033F3F2E53EA1F66"
+				item: {
+					count: 1
+					id: "born_in_chaos_v1:dark_atrium"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/heartstop.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "697A587703C08CFE"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 150
+			}]
+			x: -9.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["74A795B828452D05"]
+			icon_scale: 1.4d
+			id: "427AEDF440C086E4"
+			invisible: true
+			rewards: [{
+				id: "30DC5EAC7D78CF3F"
+				item: {
+					count: 1
+					id: "heart_lantern:heart_lantern"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "irons_spellbooks:textures/gui/spell_icons/wither_skull.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "03B4D6675125862E"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 750
+			}]
+			x: -6.5d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"0E2872892F14A647"
+				"2FA3A32F67794D27"
+			]
+			dependency_requirement: "one_started"
+			id: "614A308FAAE36120"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3B5616965D54070D"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "4E3D5BF7B3EC403D"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:boats)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "03BF33AE12919533"
+					item: { count: 1, id: "minecraft:water_bucket" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1B8C9E2B8B44D65E"
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"3728A40E65B2AED7"
+				"72FD9311B0107E3B"
+			]
+			dependency_requirement: "one_started"
+			id: "18CBC1FC9C37932C"
+			tasks: [{
+				advancement: "minecraft:story/smelt_iron"
+				criterion: ""
+				id: "439CA3C9BFEB8F97"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["18CBC1FC9C37932C"]
+			id: "0E2872892F14A647"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7E70DF22A85DDD68"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:story/obtain_armor"
+				criterion: ""
+				id: "2EEB46134016C662"
+				type: "advancement"
+			}]
+			x: -3.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["614A308FAAE36120"]
+			id: "082132377562044A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4F3312C37346B14E"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "lootr:1chest"
+				criterion: ""
+				id: "038C32D1D0DBC835"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["082132377562044A"]
+			id: "1250A9AD8AD48116"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "73FFE8ADBF502D10"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "lootr:10loot"
+				criterion: ""
+				id: "2C54D13AC6D1B990"
+				type: "advancement"
+			}]
+			x: -5.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["1E286D60E4D0AC3D"]
+			id: "3AE017A4DC7F152E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7CA5CA4193A7590A"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "lootr:50loot"
+				criterion: ""
+				id: "25A8EEC7B8E87CD1"
+				type: "advancement"
+			}]
+			x: -9.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["1250A9AD8AD48116"]
+			id: "1E286D60E4D0AC3D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "243DE08D997A0501"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "lootr:25loot"
+				criterion: ""
+				id: "0C1945605229F626"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["3AE017A4DC7F152E"]
+			id: "54694A9D1E2056E1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5CFA9706E248112F"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "lootr:100loot"
+				criterion: ""
+				id: "67BD6C0FE4CB752B"
+				type: "advancement"
+			}]
+			x: -11.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["0839C0827AADFC7C"]
+			id: "1DC0C468C2AEB216"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2BA2C4CA09358034"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:story/form_obsidian"
+				criterion: ""
+				id: "304F52E360EC620B"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["1DC0C468C2AEB216"]
+			id: "4044B15FF6360E0F"
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "23214B9FBBA3999C"
+				type: "dimension"
+			}]
+			x: -3.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4044B15FF6360E0F"]
+			id: "46B5E945FBC16B48"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1B8B8F3DB3D57C57"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:nether/find_fortress"
+				criterion: ""
+				id: "33C1EC45A04A5439"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 27.5d
+		}
+		{
+			dependencies: ["46B5E945FBC16B48"]
+			id: "506B8416FD961F53"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6D43FD897D4FC576"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:nether/get_wither_skull"
+				criterion: ""
+				id: "49CF85BF4EF6FA51"
+				type: "advancement"
+			}]
+			x: -3.5d
+			y: 29.5d
+		}
+		{
+			dependencies: ["46B5E945FBC16B48"]
+			id: "26F4B3D026E1C8A2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7D1993D587BC2D0C"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:nether/obtain_blaze_rod"
+				criterion: ""
+				id: "3C18546A59F9C294"
+				type: "advancement"
+			}]
+			x: -2.5d
+			y: 29.5d
+		}
+		{
+			dependencies: ["2DCD17527C0A4302"]
+			id: "0839C0827AADFC7C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4323419DD827E144"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "endrem:main/root"
+				criterion: ""
+				id: "778F9FA601313DD3"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 21.5d
+		}
+		{
+			dependencies: [
+				"26F4B3D026E1C8A2"
+				"506B8416FD961F53"
+			]
+			id: "795879CE67C3A626"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "210C357FBC092F60"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:story/follow_ender_eye"
+				criterion: ""
+				id: "07487ACE1F368798"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 31.5d
+		}
+		{
+			dependencies: ["4044B15FF6360E0F"]
+			id: "007F64DA172C5641"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7678EBAE2353B25C"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:nether/return_to_sender"
+				criterion: ""
+				id: "47883C147159F22E"
+				type: "advancement"
+			}]
+			x: -5.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["795879CE67C3A626"]
+			id: "7905CE68C3C78BDE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "70F15C64BD8E2C9D"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:story/enter_the_end"
+				criterion: ""
+				id: "0830593FCAE3450B"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 33.5d
+		}
+		{
+			dependencies: ["7905CE68C3C78BDE"]
+			id: "34B54D536E285466"
+			tasks: [{
+				advancement: "minecraft:end/kill_dragon"
+				criterion: ""
+				id: "069729FD7B19FE8E"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 35.5d
+		}
+		{
+			dependencies: ["34B54D536E285466"]
+			id: "7D86D72A0968E141"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "59232E350FF45CDD"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:end/respawn_dragon"
+				criterion: ""
+				id: "0BB1FED5B8BABCB4"
+				type: "advancement"
+			}]
+			x: -1.0d
+			y: 35.5d
+		}
+		{
+			dependencies: ["34B54D536E285466"]
+			id: "660F0DAA6C85C3D6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4E3B965DD20D1A83"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:end/enter_end_gateway"
+				criterion: ""
+				id: "20584409830D0F36"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 37.5d
+		}
+		{
+			dependencies: ["660F0DAA6C85C3D6"]
+			id: "6D140DDF52DA7EAA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F977F6D8E88DEBE"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:end/find_end_city"
+				criterion: ""
+				id: "45BB11547816ACB9"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 39.5d
+		}
+		{
+			dependencies: ["6D140DDF52DA7EAA"]
+			id: "6ECBBC7BCDC6D141"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0CC50F37630FCBF0"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:end/elytra"
+				criterion: ""
+				id: "11E7905323D8DBF5"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 41.5d
+		}
+		{
+			dependencies: ["4044B15FF6360E0F"]
+			id: "1DBACE1BC200C07C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D39058A88B42037"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:nether/obtain_ancient_debris"
+				criterion: ""
+				id: "132AC8CC8B2AEF54"
+				type: "advancement"
+			}]
+			x: -1.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["1DBACE1BC200C07C"]
+			id: "7B0F9BD1FDCA075D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5BB80A7B49500CF1"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:nether/netherite_armor"
+				criterion: ""
+				id: "6B5EB50EB3BFF976"
+				type: "advancement"
+			}]
+			x: 1.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4044B15FF6360E0F"]
+			id: "7E0F29EF6BC0DBA6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0E0DB4AF8FA4CC0B"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:nether/find_bastion"
+				criterion: ""
+				id: "6CD444DE98DCA52A"
+				type: "advancement"
+			}]
+			x: -1.5d
+			y: 27.0d
+		}
+		{
+			dependencies: ["4044B15FF6360E0F"]
+			id: "7F9F041CFF0498E8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "30A663060F64E1E3"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:nether/obtain_crying_obsidian"
+				criterion: ""
+				id: "346B41D91F4FC8DC"
+				type: "advancement"
+			}]
+			x: -4.5d
+			y: 24.0d
+		}
+		{
+			dependencies: ["7E0F29EF6BC0DBA6"]
+			id: "350EC609808895D2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7106F1FE7C22541C"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:nether/loot_bastion"
+				criterion: ""
+				id: "50D93056568E5EEA"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 28.5d
+		}
+		{
+			dependencies: ["4044B15FF6360E0F"]
+			id: "47B1B0E052714805"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3B2BBA77401AFC23"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:nether/distract_piglin"
+				criterion: ""
+				id: "79957FA032B2A843"
+				type: "advancement"
+			}]
+			x: -1.5d
+			y: 24.0d
+		}
+		{
+			dependencies: ["007F64DA172C5641"]
+			id: "6BD838108A514021"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "69BB684599CA7A1E"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:nether/uneasy_alliance"
+				criterion: ""
+				id: "2D2F2A556ED8FAA7"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["6ECBBC7BCDC6D141"]
+			id: "4730F0B07DCC919B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5E0D0F2A60B2510B"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "cataclysm:kill_all_bosses"
+				criterion: ""
+				id: "2716540D2A6699D3"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 43.5d
+		}
+		{
+			dependencies: ["4044B15FF6360E0F"]
+			id: "29D15F38DF1E24E2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "118AC3AEC82D60AA"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6B4C050B9E661596"
+				item: { count: 1, id: "mynethersdelight:nether_bricks_stove" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 27.0d
+		}
+		{
+			dependencies: ["5B0BC235A74C35AE"]
+			id: "1A19AEB4FED0F11B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F40872BC3C12F42"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6D687BA2E249AD96"
+				item: { count: 1, id: "mynethersdelight:ghasta_with_cream" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 30.5d
+		}
+		{
+			dependencies: ["5B0BC235A74C35AE"]
+			id: "4DDDC0765DD2373E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2160D2849F6F6280"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0504E0FC79CA2B6B"
+				item: { count: 1, id: "mynethersdelight:roast_stuffed_hoglin" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 30.5d
+		}
+		{
+			dependencies: ["5B0BC235A74C35AE"]
+			id: "3BB23EAF5FD24FB3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "40E54F64B9AA2DD1"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "206D7EBD0A10FC2E"
+				item: { count: 1, id: "mynethersdelight:hot_wings_bucket" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["3E396F61092B0D83"]
+			id: "321ED608663F6F3D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "01185399973921A3"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "69476A6BC90AF7DF"
+				item: { count: 1, id: "ends_delight:dragon_leg_with_sauce_block" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 33.5d
+		}
+		{
+			dependencies: ["3E396F61092B0D83"]
+			id: "135C8766634C7322"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "185FB344CE5B3A7D"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4BD3CC9A4B161215"
+				item: { count: 1, id: "ends_delight:steamed_dragon_egg_block" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 35.0d
+		}
+		{
+			dependencies: ["3E396F61092B0D83"]
+			id: "64F15BF35FDE1DB0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0BA692F9813F83A1"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "719381BA4033593E"
+				item: { count: 1, id: "ends_delight:dragon_meat_stew_block" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 32.0d
+		}
+		{
+			dependencies: ["3E396F61092B0D83"]
+			id: "75288791A379894B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B48E2948AF16FA0"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "10D6728D1FECEAA5"
+				item: { count: 1, id: "ends_delight:assorted_salad" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 35.5d
+		}
+		{
+			dependencies: ["3E396F61092B0D83"]
+			id: "50E49B159BE69427"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "53E2165D2F5C65EC"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6A3D218090595E3C"
+				item: { count: 1, id: "ends_delight:dragon_breath_and_chorus_soup" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 31.5d
+		}
+		{
+			dependencies: ["0AA22F807331CDE1"]
+			id: "422928D278024814"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7D5E270A6171578C"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2889CAB4BDB79E79"
+				item: { count: 1, id: "farmersdelight:roast_chicken_block" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["0AA22F807331CDE1"]
+			id: "44C13D8C17332E18"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A031BD342A27159"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5D10CB6DC0CEFB2B"
+				item: { count: 1, id: "farmersdelight:stuffed_pumpkin_block" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["0AA22F807331CDE1"]
+			id: "52016A3E48998752"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5D87FD318301D3CA"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "45E40AA8064D206F"
+				item: { count: 1, id: "farmersdelight:rice_roll_medley_block" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["0AA22F807331CDE1"]
+			id: "0BEC4CBF34926CAA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "71585010A872E406"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5A8813B1E5F893AE"
+				item: { count: 1, id: "farmersdelight:shepherds_pie_block" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["0AA22F807331CDE1"]
+			id: "3446DD7824D79516"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6E6D90391B7A1305"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1A489D9261997616"
+				item: { count: 1, id: "farmersdelight:honey_glazed_ham_block" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["0AA22F807331CDE1"]
+			id: "7439C3AEB2833C05"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "037B19DE32328D20"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4142383E7F445BDA"
+				item: { count: 1, id: "farmersdelight:hamburger" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0AA22F807331CDE1"]
+			id: "532F8705A4B99596"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "650C96D0FBD000B0"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7C8AF582CDBB8EC2"
+				item: { count: 1, id: "farmersdelight:chicken_soup" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0AA22F807331CDE1"]
+			id: "2BA9EB02CBA011BD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "15FBEE3E25D3CD9A"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4E26E5424D93A17B"
+				item: { count: 1, id: "farmersdelight:grilled_salmon" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["0AA22F807331CDE1"]
+			id: "24E578E65E5CBC7F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D575BC7C475FF0C"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "082BB06125069CC6"
+				item: { count: 1, id: "farmersdelight:roasted_mutton_chops" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["0AA22F807331CDE1"]
+			id: "04FD12B9E7B419F2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7A3243B8DCFF5BD0"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7192B52739B25D21"
+				item: { count: 1, id: "farmersdelight:fruit_salad" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["082132377562044A"]
+			id: "2D9E76C979782476"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4D24995383BFDBC0"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "70E6C25819E7FBA7"
+					item: { count: 1, id: "minersdelight:copper_cup" }
+					type: "item"
+				}
+				{
+					id: "0166027136191CFF"
+					item: { count: 1, id: "minersdelight:copper_pot" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["59A74905669530F8"]
+			id: "1C97D5898AB81001"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "39A10E383798CACD"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4338F8A86D25DEA3"
+				item: { count: 1, id: "minersdelight:fake_meatloaf" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["59A74905669530F8"]
+			id: "11030C9E86857652"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7DDB5B29838AFC16"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6FDA127608FE53DA"
+				item: { count: 1, id: "minersdelight:stuffed_squid" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["59A74905669530F8"]
+			id: "670A142C90AA4CA5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27AE88BA3AC00EBC"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "274C5201FB0EF54A"
+				item: { count: 1, id: "minersdelight:glazed_arachnid_limbs" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["2D9E76C979782476"]
+			id: "59A74905669530F8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B2B45221D8D5639"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "00E5BD122AF9016A"
+					item: { count: 1, id: "minersdelight:bat_wing" }
+					type: "item"
+				}
+				{
+					id: "5D461EB70F550818"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:foods/squid)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "56538CAD55FA4E02"
+					item: { count: 1, id: "minersdelight:silverfish_eggs" }
+					type: "item"
+				}
+				{
+					id: "405FBC62E70DC76E"
+					item: { count: 1, id: "minersdelight:spider_leg" }
+					type: "item"
+				}
+				{
+					id: "62854F1AD60850EE"
+					item: { count: 1, id: "minersdelight:cave_carrot" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["59A74905669530F8"]
+			id: "79EDFDE9C9F4FF36"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "026AB1056CC63B6B"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4063A5ADA142614A"
+				item: { count: 1, id: "minersdelight:cave_hamburger" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["59A74905669530F8"]
+			id: "4EFC3F0636532AB8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "015F7C69004E1460"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1CBC99A4247043B5"
+				item: { count: 1, id: "minersdelight:vegan_hamburger" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["2FA3A32F67794D27"]
+			id: "5E4DFED7FA5746BA"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "461EC62377FCB891"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2A4B85834AE3117F"
+					table_id: 2795803912345680362L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "0EBDEA4261645793"
+					item: { count: 1, id: "farmersdelight:stove" }
+					type: "item"
+				}
+				{
+					id: "558B4960BAEC50EB"
+					item: { count: 1, id: "farmersdelight:cooking_pot" }
+					type: "item"
+				}
+				{
+					id: "6A170C40F9BE3C03"
+					item: { count: 1, id: "farmersdelight:skillet" }
+					type: "item"
+				}
+				{
+					id: "6BFAD4A8FB581B00"
+					item: { count: 1, id: "farmersdelight:cutting_board" }
+					type: "item"
+				}
+				{
+					id: "1489D4E4371C8F5B"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:tools/knife)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["59A74905669530F8"]
+			id: "5DA7139617913D88"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7194104CA9E1DC0E"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "516432C63424DB57"
+				item: { count: 1, id: "minersdelight:insect_stew_cup" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["59A74905669530F8"]
+			id: "7F2C59CF33E55831"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3F8905CF3AB4D4CF"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7ED41B7DD14CF141"
+				item: { count: 1, id: "minersdelight:cave_soup_cup" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["7905CE68C3C78BDE"]
+			id: "5D1857D190B2D427"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "19CA83168FDC91BA"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "531CF66938446EE0"
+				item: { count: 1, id: "ends_delight:end_stove" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 33.5d
+		}
+		{
+			dependencies: ["0AA22F807331CDE1"]
+			id: "47D4B6CAF02FE0A5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4551519CCEFF764C"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/eat_comfort_food"
+				criterion: ""
+				id: "17713D362B397D39"
+				type: "advancement"
+			}]
+			x: 6.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["47D4B6CAF02FE0A5"]
+			id: "45146B834FA2CD86"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "101739D9555CA4AB"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/eat_nourishing_food"
+				criterion: ""
+				id: "6DBA25038BB05959"
+				type: "advancement"
+			}]
+			x: 8.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["45146B834FA2CD86"]
+			id: "236991E7E49BA1A0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14595AA1383D040E"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/place_feast"
+				criterion: ""
+				id: "7B4F739B91C4361F"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["236991E7E49BA1A0"]
+			id: "65B5C71FE6A31118"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "58B88F71835F1514"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/master_chef"
+				criterion: ""
+				id: "72B59A333BBAB606"
+				type: "advancement"
+			}]
+			x: 12.5d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"6B9F3E27581841A0"
+				"2C1A8DDA41C00341"
+				"18781FC41FC54DAF"
+			]
+			id: "7C06D963EF51635E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "29CEF6B0A3C192F2"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/plant_all_crops"
+				criterion: ""
+				id: "4A6F227F28931500"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["093F884C0CF6F479"]
+			id: "2C1A8DDA41C00341"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1EE91C8F348BE40E"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/get_mushroom_colony"
+				criterion: ""
+				id: "077578DE04F0879C"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["78BBC962E012C985"]
+			id: "79261CCD7715A60B"
+			tasks: [{
+				advancement: "farmersdelight:main/get_fd_seed"
+				criterion: ""
+				id: "7C4DB31E45705EF0"
+				type: "advancement"
+			}]
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["093F884C0CF6F479"]
+			id: "18781FC41FC54DAF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2865482424DF352F"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/plant_rice"
+				criterion: ""
+				id: "7FCF525B6E517080"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["236991E7E49BA1A0"]
+			id: "2B7C9BE4D15C01E6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48F8CD88A704A2B8"
+				table_id: 5583988742291394154L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:husbandry/balanced_diet"
+				criterion: ""
+				id: "114DB14F3322974C"
+				type: "advancement"
+			}]
+			x: 12.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["79261CCD7715A60B"]
+			id: "093F884C0CF6F479"
+			tasks: [{
+				advancement: "minecraft:husbandry/plant_seed"
+				criterion: ""
+				id: "07F2F9B9D5A9F820"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["093F884C0CF6F479"]
+			id: "6B9F3E27581841A0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4E51A9644774A16D"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/harvest_ropelogged_tomato"
+				criterion: ""
+				id: "60C81705DFE7CAB9"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4D3B4196352FE47A"]
+			id: "02B27F481A2EA077"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1F779A40606CA5A7"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2E617A3F34803AFE"
+				item: { count: 1, id: "taxwl:warden_pickaxe" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 20.0d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "3F87B9495FF196E0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "20889F4BF7C17240"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:adventure/kill_all_mobs"
+				criterion: ""
+				id: "4081E3F177ABD472"
+				type: "advancement"
+			}]
+			x: 13.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "0BD90D91444FCCC6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22AA19812ACC8822"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "born_in_chaos_v1:fighting_nightmares"
+				criterion: ""
+				id: "395F3049FCA8B8CB"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "43125EBD9B021716"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "575310A853272C52"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "born_in_chaos_v1:arachnophobes_nightmare"
+				criterion: ""
+				id: "0F5DF2ADE0A4EF09"
+				type: "advancement"
+			}]
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "78FC35E0CB983BD6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7A43DE8F864B533E"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "born_in_chaos_v1:wrong_santa"
+				criterion: ""
+				id: "5BF927E728BC2F34"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "622795461CD4F416"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6DD45C860863D38F"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "born_in_chaos_v1:the_wind_darkening"
+				criterion: ""
+				id: "71EB9FEC5E3BDCAD"
+				type: "advancement"
+			}]
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "6E230E01DF1CBE49"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "61C2539CBC2CF8F1"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "born_in_chaos_v1:dark_creator"
+				criterion: ""
+				id: "3DE59C6602121C5F"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "1966BB1A405B06C4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "05F82241356773FE"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "born_in_chaos_v1:lifeturnedouttobeacomedy"
+				criterion: ""
+				id: "331F53706D5B9A35"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "24C1550B760F4654"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "79FC94BA5A7BB1F5"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "born_in_chaos_v1:horror_underthe_mantle"
+				criterion: ""
+				id: "0AB5A561CCFC4E35"
+				type: "advancement"
+			}]
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "0A54C44A75F265B7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "24EFAB77A2D0D40D"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "born_in_chaos_v1:big_boy"
+				criterion: ""
+				id: "79003E40B571EE67"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "77B2C2375CA2A835"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "570BC7A32E8B44F0"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "born_in_chaos_v1:horrorofthe_depths"
+				criterion: ""
+				id: "2F1337181C84E9D6"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "04EE60A3EFB31DE6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0C27829013521EA1"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "born_in_chaos_v1:guidetothenextworld"
+				criterion: ""
+				id: "60DD13955210C55B"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "68A51F6D29A71B9F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6861F561394FB374"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "born_in_chaos_v1:good_demoman"
+				criterion: ""
+				id: "19636272A4F201F3"
+				type: "advancement"
+			}]
+			x: 11.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "466E4F7ACCB21902"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "36DC07D996F718B1"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "born_in_chaos_v1:dismantledto_bones"
+				criterion: ""
+				id: "56BC6D455E22BB10"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "5E07DA938AE3927E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "37BF986C25D6FC9D"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "born_in_chaos_v1:junior_summoner"
+				criterion: ""
+				id: "0D259E2D08B6736B"
+				type: "advancement"
+			}]
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "0A2047960CDE8813"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7414B94A296E8706"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "born_in_chaos_v1:exorcism"
+				criterion: ""
+				id: "34812261B8B8DE26"
+				type: "advancement"
+			}]
+			x: 13.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "14C0846C75ADB81A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3E150E22A2F039AB"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "artifacts:chest_slayer"
+				criterion: ""
+				id: "4A99DBC93F018C0A"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2FA092A3CE3FF1AC"]
+			id: "137661BB795C7068"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2452FB59993E8EA9"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "friendsandfoes:adventure/the_magicians"
+				criterion: ""
+				id: "3A41A79D4F4DD71F"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["77591173BD443B5E"]
+			id: "0CFA317C22BE85D5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "17E1A22949D613AD"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "born_in_chaos_v1:deceived_hopes"
+				criterion: ""
+				id: "2E7EA98406281EB2"
+				type: "advancement"
+			}]
+			x: -1.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["4E73B8A172791921"]
+			id: "470B98BEA84B7B46"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F310560B74926B2"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0F29BF42382FC1F8"
+				item: { count: 1, id: "tiered:weaponsmiths_hammer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["470B98BEA84B7B46"]
+			dependency_requirement: "one_completed"
+			id: "1120E6C34594462B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6AF31095850A2EA9"
+				table_id: 2795803912345680362L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3AACD57EA4D63D7F"
+				item: { count: 1, id: "tiered:armorers_hammer" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 9.5d
+		}
+		{
+			id: "150F38549F75A4D9"
+			tasks: [{
+				id: "2C709FC18C474BBD"
+				item: { count: 1, id: "enigmaticlegacyplus:cursed_ring" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -6.5d
+		}
+	]
+}

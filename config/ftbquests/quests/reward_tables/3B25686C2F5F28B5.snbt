@@ -1,0 +1,29 @@
+{
+	id: "3B25686C2F5F28B5"
+	loot_size: 1
+	order_index: 59
+	rewards: [
+		{
+			command: "/say Тебе повезло @p, ничего не произошло. На этот раз..."
+			id: "36C6F8E313E5A36E"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			count: 16
+			id: "06BDA6D1AF05BE96"
+			item: {
+				count: 1
+				id: "born_in_chaos_v1:stimulating_bomb"
+			}
+		}
+		{
+			command: "/summon zombie ~ ~1 ~ {IsBaby:1,PersistenceRequired:1,CanBreakDoors:1b,HandItems:[{count:1,id:netherite_axe,components:{enchantments:{levels:{'sharpness':5,'unbreaking':3,'mending':1}}}},{count:64,id:totem_of_undying}],ArmorItems:[{count:1,id:netherite_boots,components:{enchantments:{levels:{'soul_speed':3,'protection':4,'feather_falling':4,'thorns':3,'depth_strider':3,'unbreaking':3,'mending':1}}}},{count:1,id:netherite_leggings,components:{enchantments:{levels:{'protection':4,'thorns':3,'unbreaking':3,'mending':1}}}},{count:1,id:netherite_chestplate,components:{enchantments:{levels:{'protection':4,'thorns':3,'unbreaking':3,'mending':1}}}},{count:1,id:netherite_helmet,components:{enchantments:{levels:{'protection':4,'respiration':3,'thorns':3,'unbreaking':3,'mending':1}}}}],ArmorDropChances:[0.0f,0.0f,0.0f,0.0f],active_effects:[{id:strength,amplifier:5,duration:9999},{id:resistance,amplifier:3,duration:9999},{id:fire_resistance,amplifier:2,duration:9999},{id:health_boost,amplifier:5,duration:9999}]}"
+			id: "6D87F15825E9724E"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}
